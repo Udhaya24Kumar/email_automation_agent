@@ -1,154 +1,6 @@
 {
   "items": [
     {
-      "title": "India defeats South Africa in shortest Test match in cricket history",
-      "summary": "India defeated South Africa by seven wickets in Cape Town to win the second Test, which became the shortest match in Test cricket history. India completed the victory in 642 balls, breaking Australia's 1932 record of 656 balls in Melbourne.",
-      "date": "November 23, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/cricket/ind-vs-sa-2nd-test-day-2-match-report-jan-4-2024/article67705562.ece",
-      "importance": 5,
-      "keywords": [
-        "Record: Shortest Test match in history (642 balls)",
-        "Place: Cape Town",
-        "Sport: Cricket"
-      ],
-      "date_added": "2026-11-23"
-    },
-    {
-      "title": "Mumbai Indians defeat Delhi Capitals to win inaugural Women’s Premier League title",
-      "summary": "Mumbai Indians won the inaugural edition of the Women's Premier League by defeating Delhi Capitals by seven wickets. Nat Sciver-Brunt hit an unbeaten 60 and captain Harmanpreet Kaur scored 37 as Mumbai reached 134 for 3 in 19.3 overs.",
-      "date": "November 23, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/cricket/womens-premier-league-wpl-final-delhi-capitals-mumbai-indians-updates-result-march-26-2023/article66664857.ece",
-      "importance": 5,
-      "keywords": [
-        "Event: Women's Premier League",
-        "Winner: Mumbai Indians",
-        "Person: Harmanpreet Kaur"
-      ],
-      "date_added": "2026-11-23"
-    },
-    {
-      "title": "Mandatory second phase of aviation carbon offsetting scheme CORSIA to start in January 2027",
-      "summary": "The mandatory second phase of the Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA) becomes effective from January 2027. Under this scheme, a wider group of international airlines, including Indian carriers, will be brought under binding carbon-offsetting obligations.",
-      "date": "November 23, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/india-readies-to-take-off-on-saf-as-corsia-deadline-approaches/article71733474.ece",
-      "importance": 5,
-      "keywords": [
-        "Scheme: Carbon Offsetting and Reduction Scheme for International Aviation",
-        "Topic: Sustainable Aviation Fuel"
-      ],
-      "date_added": "2026-11-23"
-    },
-    {
-      "title": "Divya defeats Humpy to become India's first women's World Cup winner",
-      "summary": "Teenager Divya outlasted Humpy to emerge as India's first women's World Cup winner.",
-      "date": "November 23, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/teenager-divya-outlasts-humpy-emerges-indias-first-womens-world-cup-winner/article69866143.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Divya",
-        "Award: Women's World Cup"
-      ],
-      "date_added": "2026-11-23"
-    },
-    {
-      "title": "Shrivatri becomes India’s 100th Chess Grandmaster after winning ASEAN Plus Championship",
-      "summary": "Shrivatri became India's 100th Grandmaster after earning the title directly by winning the ASEAN Plus Individual Open Chess Championship. The tournament took place in Ozamiz City, the Philippines.",
-      "date": "November 23, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/hundredth-gm-milestone-underlines-indias-remarkable-growth-in-chess/article71682978.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Shrivatri",
-        "Record: 100th Grandmaster of India",
-        "Event: ASEAN Plus Individual Open Chess Championship",
-        "Place: Ozamiz City, Philippines"
-      ],
-      "date_added": "2026-11-23"
-    },
-    {
-      "title": "DRDO Scientist P.C. Jain Receives Murli Manohar Joshi Award",
-      "summary": "DRDO scientist Prakash Chand Jain received the Murli Manohar Joshi Award. An alumnus of IIT Roorkee and IIT Bombay, his work resulted in substantial weight reductions in missile airframes.",
-      "date": "November 23, 2026",
-      "category": "awards",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/drdo-scientist-pc-jain-receives-murli-manohar-joshi-award/article71731302.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Prakash Chand Jain",
-        "Award: Murli Manohar Joshi Award",
-        "Organisation: DRDO"
-      ],
-      "date_added": "2026-11-23"
-    },
-    {
-      "title": "European Union Refuses to Endorse COP31 Antalya Pact Over Missing Fossil Fuel Language",
-      "summary": "Ireland’s Climate and Energy Minister Darragh O’Brien stated that the European Union will not endorse the COP31 climate draft, termed the Antalya Pact, because it fails to mention fossil fuels. The decision threw the outcome of the UN climate talks into uncertainty during record extra time.",
-      "date": "November 22, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/international/eu-will-not-endorse-climate-deal-throwing-cop31-outcome-into-doubt/article71731355.ece",
-      "importance": 4,
-      "keywords": [
-        "Event: COP31",
-        "Person: Darragh O'Brien",
-        "Place: Antalya"
-      ],
-      "date_added": "2026-11-23"
-    },
-    {
-      "title": "Spacecraft BepiColombo Begins Orbit of Mercury",
-      "summary": "The joint Japan-Europe spacecraft BepiColombo has begun orbiting Mercury. The space mission seeks to investigate Mercury's magnetic field, ice in its polar craters, and surface depressions known as hollows.",
-      "date": "November 23, 2026",
-      "category": "science",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/japan-europe-spacecraft-bepicolombo-begins-orbit-of-mercury-with-a-glitch-reported/article71733234.ece",
-      "importance": 4,
-      "keywords": [
-        "Mission: BepiColombo",
-        "Target: Mercury",
-        "Agencies: Japan and Europe"
-      ],
-      "date_added": "2026-11-23"
-    },
-    {
-      "title": "Shafali Verma and Smriti Mandhana Set Record India T20 Partnership",
-      "summary": "Shafali Verma and Smriti Mandhana shared a 162-run opening stand, recording India's highest partnership for any wicket in Women's T20Is. The pair currently holds all three of India's highest partnerships in the format.",
-      "date": "November 23, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/cricket/ind-w-vs-sl-w-5th-t20-dominant-team-india-targets-a-clean-sweep/article70452003.ece",
-      "importance": 4,
-      "keywords": [
-        "Record: 162-run partnership",
-        "Players: Shafali Verma and Smriti Mandhana",
-        "Event: IND-W vs SL-W 5th T20"
-      ],
-      "date_added": "2026-11-23"
-    },
-    {
-      "title": "India and Nepal to Hold 20th Exercise Suryakiran",
-      "summary": "India and Nepal are set to hold the 20th edition of the joint military exercise Suryakiran.",
-      "date": "November 23, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/india-and-nepal-to-hold-20th-exercise-suryakiran/",
-      "importance": 4,
-      "keywords": [
-        "Defence Exercise: Suryakiran",
-        "Country: Nepal"
-      ],
-      "date_added": "2026-11-23"
-    },
-    {
       "title": "India announces offshore IIT campus in Nepal and ₹15,000 crore development package",
       "summary": "Prime Minister Narendra Modi announced the establishment of an offshore Indian Institute of Technology campus in Nepal during the Nepali Prime Minister's visit to India. A development package exceeding ₹15,000 crore and student scholarships were also announced.",
       "date": "November 23, 2026",
@@ -965,6 +817,150 @@
         "Date: September 20"
       ],
       "date_added": "2026-11-29"
+    },
+    {
+      "title": "India Claims Fourth Women’s Asian Champions Trophy Title",
+      "summary": "India won its fourth Women's Asian Champions Trophy title.",
+      "date": "November 30, 2026",
+      "category": "national",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/india-claim-fourth-womens-asian-champions-trophy-title/",
+      "importance": 5,
+      "keywords": [
+        "Event: Women’s Asian Champions Trophy",
+        "Winner: India"
+      ],
+      "date_added": "2026-11-30"
+    },
+    {
+      "title": "Centre introduces Constitution Amendment bills for Lok Sabha seat expansion and 33% women's reservation",
+      "summary": "The Central Government has introduced three Constitution Amendment bills aimed at expanding Lok Sabha seats and reserving 33% of seats for women. The proposed legislation also freezes delimitation figures until 2051.",
+      "date": "November 30, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/delimitation-bill-2026-who-backs-nda-and-who-does-not-lok-sabha-parliament-bill-update/article71759956.ece",
+      "importance": 5,
+      "keywords": [
+        "Legislation: Constitution Amendment bills",
+        "Organization: Lok Sabha"
+      ],
+      "date_added": "2026-11-30"
+    },
+    {
+      "title": "Semicon India Programme Approves 12 Manufacturing Units with Investments Over ₹1.64 Lakh Crore",
+      "summary": "Under the Semicon India programme, 12 semiconductor manufacturing units have been approved so far. The initiative has attracted investments exceeding ₹1.64 lakh crore to bolster domestic manufacturing and security.",
+      "date": "November 29, 2026",
+      "category": "science",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/late-to-silicon-age-india-faces-long-climb-to-chip-independenc/article71757881.ece",
+      "importance": 5,
+      "keywords": [
+        "Scheme: Semicon India programme",
+        "Investment: Over ₹1.64 lakh crore"
+      ],
+      "date_added": "2026-11-30"
+    },
+    {
+      "title": "Northeast India's first astro tourism observatory established in Anini, Arunachal Pradesh",
+      "summary": "Northeast India has launched its first astro tourism observatory at Anini in Arunachal Pradesh. Situated near the Matu Waterfall, the facility aims to position the state on India's astro-tourism map using its dark skies.",
+      "date": "November 30, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece",
+      "importance": 4,
+      "keywords": [
+        "Place: Anini",
+        "State: Arunachal Pradesh",
+        "Landmark: Matu Waterfall"
+      ],
+      "date_added": "2026-11-30"
+    },
+    {
+      "title": "New Cardinal Fish Species Siphamia Bengalensis Discovered Off Chennai Coast",
+      "summary": "A new cardinal fish species named Siphamia bengalensis was identified from specimens collected at the Kasimedu fish landing centre. The species is named after the Bay of Bengal, where the specimens were gathered.",
+      "date": "November 29, 2026",
+      "category": "environment",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/new-fish-species-found-off-chennai-coast-named-after-bay-of-bengal/article71757274.ece",
+      "importance": 4,
+      "keywords": [
+        "Species: Siphamia bengalensis",
+        "Place: Kasimedu fish landing centre",
+        "Place: Bay of Bengal"
+      ],
+      "date_added": "2026-11-30"
+    },
+    {
+      "title": "Italy Secures Second Consecutive Davis Cup Title After Defeating Spain",
+      "summary": "Italy won its second consecutive Davis Cup title by defeating Spain in the final. Lorenzo Musetti teamed up with Andrea Vavassori to seal the victory with a 6-2, 7-5 win.",
+      "date": "November 30, 2026",
+      "category": "sports",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sport/tennis/musetti-guides-italy-past-alcarazs-spain-to-davis-cup-glory/article71759536.ece",
+      "importance": 4,
+      "keywords": [
+        "Tournament: Davis Cup",
+        "Winner: Italy",
+        "Runner-up: Spain"
+      ],
+      "date_added": "2026-11-30"
+    },
+    {
+      "title": "Department of Land Resources Showcases Bharat Land Stack at OGC Connect Ideas 2026 in Munich",
+      "summary": "The Department of Land Resources showcased the 'Bharat Land Stack' and land governance reforms at the 'OGC Connect Ideas 2026' held in Munich.",
+      "date": "",
+      "category": "national",
+      "source": "pib",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343725",
+      "importance": 4,
+      "keywords": [
+        "Department: Department of Land Resources",
+        "Place: Munich",
+        "Event: OGC Connect Ideas 2026"
+      ],
+      "date_added": "2026-11-30"
+    },
+    {
+      "title": "India and Denmark Adopt Five-Year Green Partnership Plan",
+      "summary": "India and Denmark adopted a five-year plan under their Green Partnership initiative.",
+      "date": "November 30, 2026",
+      "category": "international",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/india-and-denmark-adopt-five-year-green-partnership-plan/",
+      "importance": 4,
+      "keywords": [
+        "Country: India",
+        "Country: Denmark"
+      ],
+      "date_added": "2026-11-30"
+    },
+    {
+      "title": "Rishabh Pant Sets World Test Championship Sixes Record",
+      "summary": "Rishabh Pant set a new record for the most sixes hit in the World Test Championship.",
+      "date": "November 30, 2026",
+      "category": "sports",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/rishabh-pant-sets-world-test-championship-sixes-record/",
+      "importance": 4,
+      "keywords": [
+        "Person: Rishabh Pant",
+        "Tournament: World Test Championship"
+      ],
+      "date_added": "2026-11-30"
+    },
+    {
+      "title": "BPCL Approves ₹1.27 Lakh Crore Refinery Project in Andhra Pradesh",
+      "summary": "Bharat Petroleum Corporation Limited approved a ₹1.27 lakh crore refinery project in Andhra Pradesh.",
+      "date": "November 30, 2026",
+      "category": "national",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/bpcl-approves-%e2%82%b91-27-lakh-crore-andhra-refinery/",
+      "importance": 4,
+      "keywords": [
+        "Organization: BPCL",
+        "State: Andhra"
+      ],
+      "date_added": "2026-11-30"
     }
   ]
 }
