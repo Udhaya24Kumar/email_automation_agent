@@ -1,535 +1,6 @@
 {
   "items": [
     {
-      "title": "India announces offshore IIT campus in Nepal and ₹15,000 crore development package",
-      "summary": "Prime Minister Narendra Modi announced the establishment of an offshore Indian Institute of Technology campus in Nepal during the Nepali Prime Minister's visit to India. A development package exceeding ₹15,000 crore and student scholarships were also announced.",
-      "date": "November 23, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/nepal-pm-india-visit-balen-shah-begins-bilateral-trip-energy-connectivity-on-agenda-live-updates-november-23-2026/article71733252.ece",
-      "importance": 5,
-      "keywords": [
-        "Country: Nepal",
-        "Institution: Indian Institute of Technology",
-        "Amount: ₹15,000 crore"
-      ],
-      "date_added": "2026-11-24"
-    },
-    {
-      "title": "Telangana to launch distribution of one crore Indiramma sarees for women",
-      "summary": "Telangana Chief Minister Revanth Reddy will launch the distribution of one crore Indiramma sarees. Beneficiaries must provide their food security cards and Aadhaar details to receive them.",
-      "date": "November 24, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/one-crore-parrot-green-indiramma-sarees-to-be-distributed-in-telangana-from-november-26/article71737517.ece",
-      "importance": 4,
-      "keywords": [
-        "State: Telangana",
-        "Scheme: Indiramma sarees",
-        "Person: Revanth Reddy"
-      ],
-      "date_added": "2026-11-24"
-    },
-    {
-      "title": "Pakistan's Zeeshan Ali to join China's Shenzhou-24 space mission",
-      "summary": "Pakistani payload specialist Zeeshan Ali will join China's Shenzhou-24 spaceship as its first foreign astronaut. The participation forms part of bilateral cooperation under China's Belt and Road Initiative.",
-      "date": "November 24, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/chinas-shenzhou-24-spaceship-to-include-first-foreign-astronaut-from-pakistan/article71737165.ece",
-      "importance": 4,
-      "keywords": [
-        "Mission: Shenzhou-24",
-        "Person: Zeeshan Ali",
-        "Initiative: Belt and Road Initiative"
-      ],
-      "date_added": "2026-11-24"
-    },
-    {
-      "title": "RBI Retains D-SIB Status for SBI, HDFC Bank, and ICICI Bank",
-      "summary": "The Reserve Bank of India has maintained the Domestic Systemically Important Bank (D-SIB) status for State Bank of India, HDFC Bank, and ICICI Bank. The additional capital requirements are aimed at enhancing the resilience of these institutions.",
-      "date": "November 23, 2026",
-      "category": "economy",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/business/Economy/sbi-hdfc-bank-icici-bank-retain-d-sib-status-rbi-maintains-capital-requirements/article71734757.ece",
-      "importance": 4,
-      "keywords": [
-        "Regulator: Reserve Bank of India",
-        "Status: Domestic Systemically Important Banks",
-        "Banks: SBI, HDFC Bank, and ICICI Bank"
-      ],
-      "date_added": "2026-11-24"
-    },
-    {
-      "title": "USA Joint Bid and UK Confirmed as FIFA Women's World Cup Hosts for 2031 and 2035",
-      "summary": "The USA, in partnership with Mexico, Costa Rica, and Jamaica, has been confirmed to host the 2031 FIFA Women's World Cup, which will feature 48 teams for the first time. The United Kingdom has been confirmed as the host for the 2035 edition.",
-      "date": "November 24, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/football/usa-joint-bid-and-uk-confirmed-as-2031-and-2035-fifa-womens-world-cup-hosts/article71737419.ece",
-      "importance": 4,
-      "keywords": [
-        "Event: FIFA Women's World Cup",
-        "2031 Hosts: USA, Mexico, Costa Rica, and Jamaica",
-        "2035 Host: UK"
-      ],
-      "date_added": "2026-11-24"
-    },
-    {
-      "title": "ICMR SAMPADA Survey Finds Lower Anaemia Prevalence",
-      "summary": "The ICMR SAMPADA survey has reported a lower prevalence of anaemia.",
-      "date": "November 24, 2026",
-      "category": "reports",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/icmrs-sampada-survey-finds-lower-anaemia-prevalence/",
-      "importance": 4,
-      "keywords": [
-        "Organization: ICMR",
-        "Survey: SAMPADA"
-      ],
-      "date_added": "2026-11-24"
-    },
-    {
-      "title": "Pakistan’s First Astronaut to Fly on Shenzhou-24 Mission",
-      "summary": "Pakistan’s first astronaut will fly on China’s Shenzhou-24 mission.",
-      "date": "November 24, 2026",
-      "category": "science",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/pakistans-first-astronaut-to-fly-on-chinas-shenzhou-24/",
-      "importance": 4,
-      "keywords": [
-        "Country: Pakistan",
-        "Mission: Shenzhou-24"
-      ],
-      "date_added": "2026-11-24"
-    },
-    {
-      "title": "Kerala Set to Launch Avalkkoppam Initiative on 25 November",
-      "summary": "Kerala is scheduled to launch the Avalkkoppam initiative on 25 November.",
-      "date": "November 24, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/kerala-to-launch-avalkkoppam-initiative-on-25-november/",
-      "importance": 4,
-      "keywords": [
-        "State: Kerala",
-        "Scheme: Avalkkoppam"
-      ],
-      "date_added": "2026-11-24"
-    },
-    {
-      "title": "CMC Vellore and TIFR Establish India’s First Human Metabolic Chamber",
-      "summary": "CMC Vellore and TIFR have established India’s first Human Metabolic Chamber.",
-      "date": "November 24, 2026",
-      "category": "science",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/cmc-vellore-and-tifr-establish-indias-first-human-metabolic-chamber/",
-      "importance": 4,
-      "keywords": [
-        "Institution: CMC Vellore",
-        "Facility: Human Metabolic Chamber"
-      ],
-      "date_added": "2026-11-24"
-    },
-    {
-      "title": "Pratibha Parkar Accredited as India’s Envoy to Nicaragua",
-      "summary": "Pratibha Parkar has been accredited as India’s envoy to Nicaragua.",
-      "date": "November 24, 2026",
-      "category": "international",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/pratibha-parkar-accredited-as-indias-envoy-to-nicaragua/",
-      "importance": 4,
-      "keywords": [
-        "Person: Pratibha Parkar",
-        "Country: Nicaragua"
-      ],
-      "date_added": "2026-11-24"
-    },
-    {
-      "title": "NSA Ajit Doval Emphasizes Colombo Security Conclave and MAHASAGAR Vision",
-      "summary": "National Security Advisor Ajit Doval called for enhanced regional security cooperation in the Indian Ocean, describing the Colombo Security Conclave as the intersection of India's Neighbourhood First outlook and MAHASAGAR vision.",
-      "date": "November 25, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/nsa-doval-calls-for-closer-regional-security-cooperation-to-counter-challenges-in-indian-ocean/article71741299.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Ajit Doval",
-        "Conclave: Colombo Security Conclave",
-        "Vision: MAHASAGAR vision"
-      ],
-      "date_added": "2026-11-25"
-    },
-    {
-      "title": "ICJ Finds Myanmar Responsible for Genocide Against Rohingya in Landmark Ruling",
-      "summary": "The International Court of Justice has found Myanmar responsible for committing genocide against the Rohingya. This marks the first time the court has held a state liable for the crime of genocide.",
-      "date": "November 24, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/videos/the-first-genocide-conviction-of-a-state-what-it-means-the-hindu-editorial/article71739738.ece",
-      "importance": 5,
-      "keywords": [
-        "Organization: International Court of Justice",
-        "Country: Myanmar",
-        "Community: Rohingya"
-      ],
-      "date_added": "2026-11-25"
-    },
-    {
-      "title": "Anthropic and Levent Alpöge Announce AI Proof of Riemann Hypothesis",
-      "summary": "Levent Alpöge of Anthropic announced that he and the AI model Claude have found a proof of the Riemann hypothesis. The famous mathematical problem concerning the distribution of prime numbers had remained unproven for more than 160 years.",
-      "date": "November 25, 2026",
-      "category": "science",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/anthropic-scientist-claims-proof-of-maths-most-famous-problem-with-ai-help/article71727161.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Levent Alpöge",
-        "Company: Anthropic",
-        "Concept: Riemann hypothesis"
-      ],
-      "date_added": "2026-11-25"
-    },
-    {
-      "title": "Indian Women's Hockey Team Rises to Best-Ever Fifth Position in FIH Rankings",
-      "summary": "The Indian women's hockey team achieved its highest-ever position of fifth in the rankings released by the International Hockey Federation (FIH). The Netherlands retained the top spot, followed by Argentina, Belgium, and Spain.",
-      "date": "November 25, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/hockey/indian-womens-hockey-team-climbs-to-best-ever-ranking-of-fifth-in-fih-chart/article71741216.ece",
-      "importance": 4,
-      "keywords": [
-        "Organization: FIH",
-        "Team: Indian women’s hockey team",
-        "Rank: Fifth",
-        "Top Rank: Netherlands"
-      ],
-      "date_added": "2026-11-25"
-    },
-    {
-      "title": "Anand Kumar Honored with Special Achievement Award in Japan",
-      "summary": "Educator Anand Kumar has received a Special Achievement Award during an event in Japan.",
-      "date": "November 25, 2026",
-      "category": "awards",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/anand-kumar-receives-special-achievement-award-in-japan/",
-      "importance": 4,
-      "keywords": [
-        "Person: Anand Kumar",
-        "Award: Special Achievement Award",
-        "Place: Japan"
-      ],
-      "date_added": "2026-11-25"
-    },
-    {
-      "title": "Shodhan Rai Secures Silver Medal at Natural Olympia 2026",
-      "summary": "Shodhan Rai won the silver medal at the Natural Olympia 2026 competition.",
-      "date": "November 25, 2026",
-      "category": "sports",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/shodhan-rai-wins-silver-at-natural-olympia-2026/",
-      "importance": 4,
-      "keywords": [
-        "Person: Shodhan Rai",
-        "Award: Silver",
-        "Event: Natural Olympia 2026"
-      ],
-      "date_added": "2026-11-25"
-    },
-    {
-      "title": "Ariane 6 Deploys 36 Amazon Satellites from French Guiana",
-      "summary": "Ariane 6 has successfully deployed 36 Amazon satellites into space from French Guiana.",
-      "date": "November 25, 2026",
-      "category": "science",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/ariane-6-deploys-36-amazon-satellites-from-french-guiana/",
-      "importance": 4,
-      "keywords": [
-        "Mission: Ariane 6",
-        "Organisation: Amazon",
-        "Place: French Guiana"
-      ],
-      "date_added": "2026-11-25"
-    },
-    {
-      "title": "NIELIT to Build Talent Pipeline for Amaravati Quantum Valley",
-      "summary": "The National Institute of Electronics and Information Technology (NIELIT) will build a talent pipeline covering technicians, operators, and researchers for the Amaravati Quantum Valley, stated Director General Madan Mohan Tripathi.",
-      "date": "November 25, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/nielit-brings-a-talent-boost-to-amaravati-quantum-valley/article71739231.ece",
-      "importance": 4,
-      "keywords": [
-        "Organization: NIELIT",
-        "Person: Madan Mohan Tripathi",
-        "Place: Amaravati Quantum Valley"
-      ],
-      "date_added": "2026-11-25"
-    },
-    {
-      "title": "China Launches Spacecraft Carrying First Pakistani Astronaut to Space Station",
-      "summary": "China launched a crewed spaceship carrying the first Pakistani astronaut to its space station. The spacecraft took off using a Long March-2F rocket from the Jiuquan Satellite Launch Centre in northwest China.",
-      "date": "November 25, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/chinas-shenzhou-24-space-flight-takes-off-with-pakistani-national-as-first-foreign-astronaut/article71740891.ece",
-      "importance": 4,
-      "keywords": [
-        "Place: Jiuquan Satellite Launch Centre",
-        "Vehicle: Long March-2F",
-        "Country: Pakistan"
-      ],
-      "date_added": "2026-11-25"
-    },
-    {
-      "title": "China to Launch Shenzhou-20 Spaceflight Carrying Three Astronauts on April 24",
-      "summary": "China is scheduled to launch the Shenzhou-20 spaceflight on April 24. The mission will carry three astronauts: Chen Dong, Chen Zhongrui, and Wang Jie.",
-      "date": "November 25, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sci-tech/china-to-launch-shenzhou-20-spaceflight-on-april-24/article69481128.ece",
-      "importance": 4,
-      "keywords": [
-        "Mission: Shenzhou-20",
-        "Person: Chen Dong",
-        "Person: Chen Zhongrui"
-      ],
-      "date_added": "2026-11-25"
-    },
-    {
-      "title": "India records 378.53 million tonnes of foodgrain production in 2025-26, says Agriculture Minister",
-      "summary": "Union Agriculture Minister Shivraj Singh Chouhan announced that India produced a record 378.53 million tonnes of foodgrains in the 2025–26 crop year. Releasing the first advance estimates for 2026–27, he stated that output is expected to remain on track despite El Niño and inadequate rainfall.",
-      "date": "November 26, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/india-foodgrains-record-production-rice-wheat-2026-shivraj-singh-chouhan/article71745422.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Shivraj Singh Chouhan",
-        "Record: 378.53 million tonnes foodgrains"
-      ],
-      "date_added": "2026-11-26"
-    },
-    {
-      "title": "India and Netherlands sign 17 MoUs including semiconductor fabrication project between TATA Electronics and ASML",
-      "summary": "India and the Netherlands upgraded their bilateral relations by signing 17 MoUs across water, renewable energy, and semiconductors. The key agreements include a semiconductor fabrication project between TATA Electronics and Dutch company ASML.",
-      "date": "November 26, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/india-netherlands-elevating-ties-to-strategic-partnership-says-pm-modi/article70988590.ece",
-      "importance": 5,
-      "keywords": [
-        "Country: Netherlands",
-        "Project: TATA Electronics and ASML semiconductor fabrication"
-      ],
-      "date_added": "2026-11-26"
-    },
-    {
-      "title": "Union Minister Nitin Gadkari Announces ₹1 Lakh Crore Road Projects for West Bengal",
-      "summary": "Union Minister Nitin Gadkari announced road projects worth ₹1 lakh crore for West Bengal. The initiative aims to strengthen road infrastructure in the state and accelerate projects to improve connectivity with neighbouring states.",
-      "date": "November 26, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/gadkari-announces-1-lakh-crore-road-projects-for-bengal/article71745900.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Nitin Gadkari",
-        "Place: West Bengal",
-        "Amount: ₹1 lakh crore"
-      ],
-      "date_added": "2026-11-26"
-    },
-    {
-      "title": "Dev Deepavali Celebrated in Varanasi with 21 Lakh Diyas and 2,100 Drones",
-      "summary": "Dev Deepavali was celebrated in Varanasi with the lighting of 21 lakh diyas and a display by 2,100 Made-in-India drones. The drone show depicted Shiv Tandav and Ganga Avtaran.",
-      "date": "November 26, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/21-lakh-diyas-2100-drones-light-up-varanasi-on-dev-deepavali/article71745558.ece",
-      "importance": 4,
-      "keywords": [
-        "Festival: Dev Deepavali",
-        "Place: Varanasi",
-        "Event Feature: 2,100 Made-in-India drones"
-      ],
-      "date_added": "2026-11-26"
-    },
-    {
-      "title": "Karnataka charts India's first comprehensive care and rehabilitation policy for burns survivors",
-      "summary": "Karnataka has formulated India's first comprehensive care and rehabilitation policy for burns survivors. The state will set up 15-bed burns care wards in district hospitals and upgrade the Mahabodhi Burns Care Centre at BMCRI into a Centre of Excellence.",
-      "date": "November 26, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-charts-indias-first-comprehensive-care-and-rehabilitation-policy-for-burns-survivors/article71742493.ece",
-      "importance": 4,
-      "keywords": [
-        "State: Karnataka",
-        "Policy: Care and rehabilitation policy for burns survivors"
-      ],
-      "date_added": "2026-11-26"
-    },
-    {
-      "title": "India and China hold second round of Corps Commander talks on LAC in Arunachal Pradesh",
-      "summary": "India and China concluded their second round of Corps Commander-level talks on November 24, 2026. The meeting aimed to ease tensions along the Line of Actual Control (LAC) in Arunachal Pradesh.",
-      "date": "November 26, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/international/situation-in-india-china-border-areas-remain-generally-stable-says-china/article71745929.ece",
-      "importance": 4,
-      "keywords": [
-        "Place: Line of Actual Control (LAC) in Arunachal Pradesh",
-        "Event: Second round of Corps Commander-level talks"
-      ],
-      "date_added": "2026-11-26"
-    },
-    {
-      "title": "Rahul Madan Takes Charge as IBBI Chairperson",
-      "summary": "Rahul Madan has officially taken charge as the Chairperson of the Insolvency and Bankruptcy Board of India (IBBI).",
-      "date": "November 27, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/rahul-madan-takes-charge-as-ibbi-chairperson/",
-      "importance": 5,
-      "keywords": [
-        "Person: Rahul Madan",
-        "Organization: IBBI",
-        "Office: Chairperson"
-      ],
-      "date_added": "2026-11-27"
-    },
-    {
-      "title": "JAXA Unveils Rover Prototype for Chandrayaan-5/LUPEX Mission in Japan",
-      "summary": "Japanese space agency JAXA unveiled the rover prototype for the Chandrayaan-5/LUPEX lunar mission in Japan on November 25. The Chandrayaan-5/LUPEX project is the fifth mission in the Chandrayaan series of lunar missions.",
-      "date": "November 27, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/prototype-of-chandrayaan-5lupex-rover-unveiled/article71746762.ece",
-      "importance": 5,
-      "keywords": [
-        "Mission: Chandrayaan-5/LUPEX",
-        "Space Agency: JAXA",
-        "Place: Japan"
-      ],
-      "date_added": "2026-11-27"
-    },
-    {
-      "title": "WCD and Skill Development Ministries to jointly launch Navya 2.0 in Haridwar",
-      "summary": "The Ministry of Women and Child Development along with the Ministry of Skill Development and Entrepreneurship will jointly launch Navya 2.0 in Haridwar on November 28, 2026.",
-      "date": "",
-      "category": "economy",
-      "source": "pib",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2342453",
-      "importance": 5,
-      "keywords": [
-        "Scheme: Navya 2.0",
-        "Ministry: Ministry of Women and Child Development",
-        "Place: Haridwar"
-      ],
-      "date_added": "2026-11-27"
-    },
-    {
-      "title": "Bhargavastra Counter-Drone System Completes Trials in Pokhran",
-      "summary": "The Bhargavastra Counter-Drone System has successfully completed its trials conducted in Pokhran.",
-      "date": "November 27, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/bhargavastra-counter-drone-system-completes-pokhran-trials/",
-      "importance": 5,
-      "keywords": [
-        "Defence System: Bhargavastra Counter-Drone System",
-        "Place: Pokhran"
-      ],
-      "date_added": "2026-11-27"
-    },
-    {
-      "title": "India Plans Fifth S-400 Deployment Along Pakistan Border by February 2027",
-      "summary": "India plans to deploy its fifth S-400 air defence system unit along the Pakistan border by February 2027.",
-      "date": "November 27, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/india-plans-fifth-s-400-deployment-along-pakistan-border-by-february-2027/",
-      "importance": 5,
-      "keywords": [
-        "Defence System: S-400",
-        "Place: Pakistan Border"
-      ],
-      "date_added": "2026-11-27"
-    },
-    {
-      "title": "JAXA Unveils Rover Prototype for Chandrayaan-5/LUPEX Mission",
-      "summary": "The Japan Aerospace Exploration Agency (JAXA) has unveiled the prototype of the rover for the joint Chandrayaan-5/LUPEX mission.",
-      "date": "November 27, 2026",
-      "category": "science",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/jaxa-unveils-chandrayaan-5-lupex-rover-prototype/",
-      "importance": 5,
-      "keywords": [
-        "Agency: JAXA",
-        "Mission: Chandrayaan-5/LUPEX"
-      ],
-      "date_added": "2026-11-27"
-    },
-    {
-      "title": "Sabita Toppo Wins Gold in 100-Metre Hurdles at BIMSTEC U-23 Championships",
-      "summary": "Sabita Toppo won the gold medal in the 100-metre hurdles event at the BIMSTEC U-23 Championships.",
-      "date": "November 27, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/sabita-toppo-wins-100-metre-hurdles-gold-at-bimstec-u-23-championships/",
-      "importance": 4,
-      "keywords": [
-        "Person: Sabita Toppo",
-        "Event: BIMSTEC U-23 Championships",
-        "Sport: 100-Metre Hurdles"
-      ],
-      "date_added": "2026-11-27"
-    },
-    {
-      "title": "Hera Mission Reveals Impact of DART on Dimorphos",
-      "summary": "Findings from the Hera mission have revealed details regarding DART's impact on Dimorphos.",
-      "date": "November 27, 2026",
-      "category": "science",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/hera-reveals-darts-impact-on-dimorphos/",
-      "importance": 4,
-      "keywords": [
-        "Mission: Hera",
-        "Mission: DART",
-        "Celestial Body: Dimorphos"
-      ],
-      "date_added": "2026-11-27"
-    },
-    {
-      "title": "Telangana's Traditional Martial Art Karra Samu to Be Showcased at Khelo India",
-      "summary": "Telangana's traditional stick-fighting art, Karra samu, will be showcased for the first time at a national event during Khelo India. Demonstrations of the martial art will take place at the Hakimpet Sports School.",
-      "date": "November 27, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/telanganas-traditional-martial-art-karra-samu-to-take-centre-stage-at-khelo-india/article71749370.ece",
-      "importance": 4,
-      "keywords": [
-        "State: Telangana",
-        "Martial Art: Karra samu",
-        "Event: Khelo India"
-      ],
-      "date_added": "2026-11-27"
-    },
-    {
-      "title": "UN Declares November 27 as International Day for Elimination of Child Marriage",
-      "summary": "The United Nations has declared November 27 as the International Day for the Elimination of Child, Early and Forced Marriage. Additionally, the National Family Health Survey (2023-24) reports that Rajasthan ranks sixth among Indian states in child marriage prevalence.",
-      "date": "November 27, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/rajasthan/in-rajasthan-the-girls-who-refuse-to-be-spoken-for/article71742334.ece",
-      "importance": 4,
-      "keywords": [
-        "Important Day: International Day for the Elimination of Child, Early and Forced Marriage",
-        "Organization: United Nations",
-        "Date: November 27"
-      ],
-      "date_added": "2026-11-27"
-    },
-    {
       "title": "Methil Radhakrishnan Receives Keralam's Ezhuthachan Award",
       "summary": "Writer Methil Radhakrishnan has been presented with the Ezhuthachan Award, Keralam’s highest literary honour, at an event in Kozhikode.",
       "date": "November 28, 2026",
@@ -961,6 +432,155 @@
         "State: Andhra"
       ],
       "date_added": "2026-11-30"
+    },
+    {
+      "title": "INS Dega in Visakhapatnam to Base Rafale Marine Jets for INS Vikrant",
+      "summary": "Naval air station INS Dega in Visakhapatnam will be the home base for Rafale Marine fighter jets. Eastern Naval Command chief Vice Admiral Sanjay Bhalla stated that the fighter squadron will operate from India's indigenous aircraft carrier, INS Vikrant.",
+      "date": "December 3, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/ins-dega-in-visakhapatnam-to-be-home-for-rafale-marine-fighter-jets/article71773081.ece",
+      "importance": 5,
+      "keywords": [
+        "Base: INS Dega",
+        "Aircraft Carrier: INS Vikrant",
+        "Fighter Jet: Rafale Marine",
+        "Person: Vice Admiral Sanjay Bhalla"
+      ],
+      "date_added": "2026-12-04"
+    },
+    {
+      "title": "K. Vijay Raghavan Appointed Royal Society Foreign Secretary",
+      "summary": "K. Vijay Raghavan has been appointed as the Foreign Secretary of the Royal Society.",
+      "date": "December 3, 2026",
+      "category": "science",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/k-vijay-raghavan-appointed-royal-society-foreign-secretary/",
+      "importance": 5,
+      "keywords": [
+        "Person: K. Vijay Raghavan",
+        "Office: Foreign Secretary",
+        "Organization: Royal Society"
+      ],
+      "date_added": "2026-12-04"
+    },
+    {
+      "title": "INS Visakhapatnam Crew Conferred Letter of Commendation for Red Sea Support",
+      "summary": "Captain Brijesh Nambiar and the crew of INS Visakhapatnam received a Letter of Commendation for supporting a distressed oil tanker.",
+      "date": "December 4, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/indian-ship-captain-crew-win-exceptional-bravery-awards-for-red-sea-rescue/article68392826.ece",
+      "importance": 5,
+      "keywords": [
+        "Person: Captain Brijesh Nambiar",
+        "Ship: INS Visakhapatnam",
+        "Award: Letter of Commendation"
+      ],
+      "date_added": "2026-12-04"
+    },
+    {
+      "title": "Rajya Sabha Passes Delimitation Bill with 177 Votes in Favour",
+      "summary": "The Delimitation Bill cleared the Rajya Sabha with 177 votes in favour and 65 against, paving the way for 33% women’s reservation in Parliament.",
+      "date": "December 4, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/delimitation-bill-parliament-session-day-4-key-developments-congress-bjp-ncp-dmk-sp-ysrcp-tdp-aiadmk-brs/article71773448.ece",
+      "importance": 5,
+      "keywords": [
+        "Legislation: Delimitation Bill",
+        "House: Rajya Sabha",
+        "Provision: 33% women’s reservation"
+      ],
+      "date_added": "2026-12-04"
+    },
+    {
+      "title": "Gagan Narang Confirmed as Next IOA President",
+      "summary": "Gagan Narang has been confirmed as the next IOA president. Meanwhile, boxer Vijender Singh will contest for the post of vice-president.",
+      "date": "December 3, 2026",
+      "category": "sports",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sport/gagan-narang-confirmed-as-next-ioa-president/article71772703.ece",
+      "importance": 5,
+      "keywords": [
+        "Person: Gagan Narang",
+        "Office: IOA President",
+        "Person: Vijender Singh"
+      ],
+      "date_added": "2026-12-04"
+    },
+    {
+      "title": "Kumkum Mohod Wins India's First Individual Recurve Gold at Asian Games",
+      "summary": "Kumkum Mohod won India's first individual recurve gold medal at the Asian Games. The achievement also secured India a quota at the LA Olympics.",
+      "date": "December 3, 2026",
+      "category": "sports",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sport/kumkum-the-quiet-one-shoots-loud/article71770688.ece",
+      "importance": 5,
+      "keywords": [
+        "Person: Kumkum Mohod",
+        "Event: Asian Games",
+        "Event: LA Olympics"
+      ],
+      "date_added": "2026-12-04"
+    },
+    {
+      "title": "Captain Avhilash Rawat Becomes First Indian Seafarer to Address UNSC",
+      "summary": "Ship Master Captain Avhilash Rawat became the first Indian seafarer to address the United Nations Security Council. He urged stakeholders to review existing security protocols, strengthen emergency preparedness, and adapt maritime training programs to protect commercial vessels.",
+      "date": "December 4, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/no-commercial-vessels-should-be-a-battlefield-in-a-first-indian-seafarer-addresses-unsc-flags-security-threats/article71774649.ece",
+      "importance": 5,
+      "keywords": [
+        "Person: Captain Avhilash Rawat",
+        "Organization: UNSC"
+      ],
+      "date_added": "2026-12-04"
+    },
+    {
+      "title": "India and U.S. Hold Bilateral Trade Agreement Discussions Led by USTR Delegation",
+      "summary": "A delegation from the Office of the United States Trade Representative, led by Brendan Lynch, visited India from November 30 to December 2. The discussions aimed to advance negotiations on the India-U.S. Bilateral Trade Agreement.",
+      "date": "December 3, 2026",
+      "category": "economy",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/india-us-hold-positive-forward-looking-discussions-on-trade-pact/article71772264.ece",
+      "importance": 4,
+      "keywords": [
+        "Organization: Office of the United States Trade Representative",
+        "Person: Brendan Lynch",
+        "Agreement: India-U.S. Bilateral Trade Agreement"
+      ],
+      "date_added": "2026-12-04"
+    },
+    {
+      "title": "Sindarov Maintains Lead Against Gukesh in World Chess Championship Match",
+      "summary": "Uzbek chess player Sindarov retained a 5-3 lead against reigning champion Gukesh following another draw in the World Chess Championship.",
+      "date": "December 3, 2026",
+      "category": "sports",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sport/another-day-another-draw-in-world-chess-championship/article71774496.ece",
+      "importance": 4,
+      "keywords": [
+        "Event: World Chess Championship",
+        "Person: Gukesh",
+        "Person: Sindarov"
+      ],
+      "date_added": "2026-12-04"
+    },
+    {
+      "title": "IndiaAI Mission and NCG Launch CATCH 2.0",
+      "summary": "The IndiaAI Mission and NCG have launched CATCH 2.0.",
+      "date": "December 3, 2026",
+      "category": "science",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/indiaai-mission-and-ncg-launch-catch-2-0/",
+      "importance": 4,
+      "keywords": [
+        "Mission: IndiaAI Mission",
+        "Organization: NCG"
+      ],
+      "date_added": "2026-12-04"
     }
   ]
 }
