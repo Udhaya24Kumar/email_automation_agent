@@ -1,152 +1,6 @@
 {
   "items": [
     {
-      "title": "Methil Radhakrishnan Receives Keralam's Ezhuthachan Award",
-      "summary": "Writer Methil Radhakrishnan has been presented with the Ezhuthachan Award, Keralam’s highest literary honour, at an event in Kozhikode.",
-      "date": "November 28, 2026",
-      "category": "awards",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/methil-radhakrishnan-receives-ezhuthachan-award-keralams-highest-literary-honour/article71753774.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Methil Radhakrishnan",
-        "Award: Ezhuthachan Award"
-      ],
-      "date_added": "2026-11-28"
-    },
-    {
-      "title": "Centre proposes Constitutional Amendment Bill freezing Lok Sabha seat proportions until 2051",
-      "summary": "The Union government proposed a new Constitutional Amendment Bill and a Delimitation Bill to freeze Lok Sabha seat proportions for States until 2051. The proposed legislation seeks to increase Lok Sabha seats per State by 50% and enforce 33% reservation for women.",
-      "date": "November 28, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/centre-proposes-freeze-on-lok-sabha-seat-proportions-for-states-until-2051/article71752150.ece",
-      "importance": 5,
-      "keywords": [
-        "Bill: Delimitation Bill",
-        "Provision: 33% reservation for women"
-      ],
-      "date_added": "2026-11-28"
-    },
-    {
-      "title": "India and Nepal release ten-pillar vision document during Prime Minister Balendra Shah's visit",
-      "summary": "Indian and Nepali delegations released a ten-pillar vision document titled 'Viksit Bharat-Samunnat Nepal: Reimagining the Partnership'. The statement was issued during the visit of Nepal's Prime Minister Balendra Shah.",
-      "date": "November 28, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/ten-pillars-of-nepal-india-vision-statement-issued-during-prime-minister-balendra-shahs-visit/article71753492.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Balendra Shah",
-        "Place: Nepal",
-        "Document: Viksit Bharat-Samunnat Nepal: Reimagining the Partnership"
-      ],
-      "date_added": "2026-11-28"
-    },
-    {
-      "title": "Supreme Court directs FSSAI to mandate front-of-pack nutrition labelling for packaged foods",
-      "summary": "The Supreme Court has directed the Food Safety and Standards Authority of India (FSSAI) to introduce a single-phase front-of-pack nutrition labelling (FoPNL) regime. The court gave the regulator four months to finalise the draft regulations.",
-      "date": "November 28, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sci-tech/health/why-the-supreme-court-wants-red-warning-labels-on-unhealthy-packaged-foods-explained/article71753487.ece",
-      "importance": 4,
-      "keywords": [
-        "Organization: Food Safety and Standards Authority of India",
-        "Policy: Front-of-pack nutrition labelling",
-        "Institution: Supreme Court"
-      ],
-      "date_added": "2026-11-28"
-    },
-    {
-      "title": "Magsaysay awardee Rajendra Singh opposes Sabarmati model for Musi river development",
-      "summary": "Magsaysay awardee Rajendra Singh advised planting trees along the Musi river banks rather than concretising them like the Sabarmati model. He spoke during a curtain-raiser event for the Telangana Climate Conclave.",
-      "date": "November 28, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/cities/Hyderabad/water-man-of-india-rajendra-singh-advises-against-sabarmati-model-for-musi-river/article71752356.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Rajendra Singh",
-        "Award: Magsaysay awardee",
-        "River: Musi river"
-      ],
-      "date_added": "2026-11-28"
-    },
-    {
-      "title": "SCO Civilizational Forum in New Delhi issues Indraprastha Communique",
-      "summary": "The Shanghai Cooperation Organisation (SCO) Civilizational Forum was held in New Delhi, organised by the Ministry of Culture and Ministry of External Affairs. The dialogue resulted in the adoption of the Indraprastha Communique.",
-      "date": "November 28, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/what-is-the-indraprastha-communique-issued-after-sco-civilizational-forum-in-new-delhi-explained/article71753482.ece",
-      "importance": 4,
-      "keywords": [
-        "Event: SCO Civilizational Forum",
-        "Ministry: Ministry of Culture",
-        "Place: New Delhi"
-      ],
-      "date_added": "2026-11-28"
-    },
-    {
-      "title": "Uttar Pradesh Khadi Mahotsav begins in Lucknow on theme of progress through Khadi",
-      "summary": "The Uttar Pradesh Khadi Mahotsav has commenced in Lucknow with 150 stalls set up by Khadi and Village Industries entrepreneurs. The event is organised around the theme 'Culture in Threads, Progress through Khadi'.",
-      "date": "November 28, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-khadi-mahotsav-begins-in-lucknow/article71752403.ece",
-      "importance": 4,
-      "keywords": [
-        "Event: Uttar Pradesh Khadi Mahotsav",
-        "Theme: Culture in Threads, Progress through Khadi",
-        "Place: Lucknow"
-      ],
-      "date_added": "2026-11-28"
-    },
-    {
-      "title": "ISRO invites Indian industry to build human space flight analog simulation facility",
-      "summary": "The Bengaluru-based Human Space Flight Centre of ISRO issued an Expression of Interest to develop a human space flight analog simulation facility. The EOI was issued to engage Indian industry.",
-      "date": "November 28, 2026",
-      "category": "science",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece",
-      "importance": 4,
-      "keywords": [
-        "Organization: ISRO",
-        "Facility: Human Space Flight Centre",
-        "Place: Bengaluru"
-      ],
-      "date_added": "2026-11-28"
-    },
-    {
-      "title": "Revised Delimitation Bill proposes increasing maximum State Assembly ceiling from 500 to 650 seats",
-      "summary": "The Union Cabinet's revised delimitation bill proposes raising the constitutional limit on State Assembly seats from 500 to 650. The provision enables the Uttar Pradesh Assembly to expand to 605 members without requiring a division of the State.",
-      "date": "November 28, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/centres-delimitation-fix-steadies-yogi-adityanaths-nerves-ahead-of-polls/article71753568.ece",
-      "importance": 4,
-      "keywords": [
-        "Legislation: Delimitation Bill",
-        "State: Uttar Pradesh"
-      ],
-      "date_added": "2026-11-28"
-    },
-    {
-      "title": "RBI cuts daily CRR maintenance requirement to 90% to release over ₹40,000 crore",
-      "summary": "The Reserve Bank of India lowered the minimum daily Cash Reserve Ratio maintenance to 90%, freeing up more than ₹40,000 crore. The move aims to enhance banks' liquidity flexibility and support credit deployment.",
-      "date": "November 27, 2026",
-      "category": "economy",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/business/Economy/rbi-cuts-daily-crr-maintenance-to-90-to-unlock-over-40000-crore/article71751043.ece",
-      "importance": 4,
-      "keywords": [
-        "Organization: RBI",
-        "Financial Policy: CRR"
-      ],
-      "date_added": "2026-11-28"
-    },
-    {
       "title": "Two Women Cadets Top Academic Streams at NDA for the First Time",
       "summary": "For the first time, two women cadets topped their respective streams at the National Defence Academy in Pune. Cadet Gargi Paliwal secured first position in computer science, while Cadet Divya Godara topped the arts stream.",
       "date": "November 29, 2026",
@@ -581,6 +435,151 @@
         "Organization: NCG"
       ],
       "date_added": "2026-12-04"
+    },
+    {
+      "title": "Christine Lagarde Named to Chair World Economic Forum",
+      "summary": "Christine Lagarde has been named to chair the World Economic Forum.",
+      "date": "December 5, 2026",
+      "category": "international",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/christine-lagarde-named-to-chair-world-economic-forum/",
+      "importance": 5,
+      "keywords": [
+        "Person: Christine Lagarde",
+        "Organization: World Economic Forum"
+      ],
+      "date_added": "2026-12-05"
+    },
+    {
+      "title": "RBI Hikes Repo Rate by 50 Basis Points to 6 Percent",
+      "summary": "The Reserve Bank of India (RBI) has raised the policy repo rate by 50 basis points, taking it to 6%.",
+      "date": "December 5, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece",
+      "importance": 5,
+      "keywords": [
+        "Organization: Reserve Bank of India",
+        "Financial Metric: Repo rate"
+      ],
+      "date_added": "2026-12-05"
+    },
+    {
+      "title": "Proposed Delimitation Bill seeks to increase Lok Sabha strength to 850 and State Assemblies to 650",
+      "summary": "A proposed delimitation Bill seeks to raise the maximum permissible strength of the Lok Sabha from 550 to 850. It also proposes to raise the maximum limit for State Legislative Assemblies from 500 to 650.",
+      "date": "December 5, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/what-changes-does-delimitation-package-propose-explained/article71778769.ece",
+      "importance": 5,
+      "keywords": [
+        "Legislature: Lok Sabha",
+        "Legislature: Legislative Assemblies"
+      ],
+      "date_added": "2026-12-05"
+    },
+    {
+      "title": "Amit Shah Inaugurates 61st All India Conference of DGPs and IGPs in Tirupati",
+      "summary": "Union Home Minister Amit Shah inaugurated the three-day 61st All India Conference of the Directors General of Police (DGPs) and Inspectors General of Police (IGPs) in Tirupati. The conference was themed 'Atmanirbhar Bharat: Strength, Security and Justice' and attended by Prime Minister Narendra Modi.",
+      "date": "December 5, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/prime-minister-narendra-modi-in-tirupati-on-december-5-2026/article71780035.ece",
+      "importance": 4,
+      "keywords": [
+        "Event: 61st All India Conference of DGPs and IGPs",
+        "Theme: Atmanirbhar Bharat: Strength, Security and Justice",
+        "Place: Tirupati",
+        "Person: Amit Shah"
+      ],
+      "date_added": "2026-12-05"
+    },
+    {
+      "title": "Himalayan Krait Recorded in Dehing-Patkai National Park in Assam",
+      "summary": "The Himalayan Krait has been recorded in Assam's Dehing-Patkai National Park.",
+      "date": "December 5, 2026",
+      "category": "national",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/himalayan-krait-recorded-in-assams-dehing-patkai-national-park/",
+      "importance": 4,
+      "keywords": [
+        "Species: Himalayan Krait",
+        "National Park: Dehing-Patkai National Park",
+        "State: Assam"
+      ],
+      "date_added": "2026-12-05"
+    },
+    {
+      "title": "ADB Approves $524.88 Million for Development Projects in Karnataka",
+      "summary": "ADB has approved $524.88 million for projects in Karnataka.",
+      "date": "December 5, 2026",
+      "category": "economy",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/adb-approves-524-88-million-for-karnataka-projects/",
+      "importance": 4,
+      "keywords": [
+        "Organization: ADB",
+        "Amount: $524.88 Million",
+        "State: Karnataka"
+      ],
+      "date_added": "2026-12-05"
+    },
+    {
+      "title": "Chemist Christian Freidrich Schonbein Patented Guncotton Discovery on December 5, 1846",
+      "summary": "German-Swiss chemist Christian Freidrich Schonbein received a patent on December 5, 1846, for his discovery of guncotton as a substitute for gunpowder.",
+      "date": "December 5, 2026",
+      "category": "science",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/sniffing-ozone-sensing-guncotton-the-schonbein-way/article71746372.ece",
+      "importance": 4,
+      "keywords": [
+        "Person: Christian Freidrich Schonbein",
+        "Discovery: Guncotton",
+        "Date: December 5, 1846"
+      ],
+      "date_added": "2026-12-05"
+    },
+    {
+      "title": "India Ranks 52nd in Inaugural IIAS Governance Index",
+      "summary": "India has been ranked 52nd in the inaugural IIAS Governance Index.",
+      "date": "December 5, 2026",
+      "category": "reports",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/india-ranks-52nd-in-inaugural-iias-governance-index/",
+      "importance": 4,
+      "keywords": [
+        "Rank: 52nd",
+        "Index: IIAS Governance Index"
+      ],
+      "date_added": "2026-12-05"
+    },
+    {
+      "title": "Sudarsan Pattnaik Selected for Swiss Lifetime Achievement Award 2026",
+      "summary": "Sudarsan Pattnaik has been selected for the Swiss Lifetime Achievement Award 2026.",
+      "date": "December 5, 2026",
+      "category": "awards",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/sudarsan-pattnaik-selected-for-swiss-lifetime-achievement-award-2026/",
+      "importance": 4,
+      "keywords": [
+        "Person: Sudarsan Pattnaik",
+        "Award: Swiss Lifetime Achievement Award 2026"
+      ],
+      "date_added": "2026-12-05"
+    },
+    {
+      "title": "Mike Waltz Named Next White House Press Secretary",
+      "summary": "Trump has named Mike Waltz as the next White House Press Secretary.",
+      "date": "December 5, 2026",
+      "category": "international",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/trump-names-mike-waltz-as-next-white-house-press-secretary/",
+      "importance": 4,
+      "keywords": [
+        "Person: Mike Waltz",
+        "Office: White House Press Secretary"
+      ],
+      "date_added": "2026-12-05"
     }
   ]
 }
