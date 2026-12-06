@@ -1,149 +1,6 @@
 {
   "items": [
     {
-      "title": "Two Women Cadets Top Academic Streams at NDA for the First Time",
-      "summary": "For the first time, two women cadets topped their respective streams at the National Defence Academy in Pune. Cadet Gargi Paliwal secured first position in computer science, while Cadet Divya Godara topped the arts stream.",
-      "date": "November 29, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/for-the-first-time-two-women-cadets-top-their-streams-at-nda/article71757057.ece",
-      "importance": 5,
-      "keywords": [
-        "Institution: NDA",
-        "Person: Cadet Gargi Paliwal",
-        "Person: Cadet Divya Godara"
-      ],
-      "date_added": "2026-11-29"
-    },
-    {
-      "title": "Hakeem Jeffries Set to Become First Black Speaker of U.S. House",
-      "summary": "Congressman Hakeem Jeffries is set to become the first Black Speaker of the U.S. House of Representatives.",
-      "date": "November 29, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/international/hakeem-jeffries-history-maker/article71755566.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Hakeem Jeffries",
-        "Office: Speaker of the U.S. House"
-      ],
-      "date_added": "2026-11-29"
-    },
-    {
-      "title": "Rishabh Pant Becomes Highest Six-Hitter in World Test Championship History",
-      "summary": "Rishabh Pant has surpassed Ben Stokes to become the highest six-hitter in World Test Championship history. Indian batters currently dominate the list of top five six-hitters in the tournament.",
-      "date": "November 29, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/cricket/rishabh-pant-overtakes-stokes-to-become-the-highest-six-hitter-in-wtc-history/article71755756.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Rishabh Pant",
-        "Tournament: World Test Championship"
-      ],
-      "date_added": "2026-11-29"
-    },
-    {
-      "title": "Jammu and Kashmir Notifies National Law University with Headquarters in Budgam",
-      "summary": "The Jammu and Kashmir government has notified the establishment of a National Law University. The institution will have its headquarters located in Budgam and a campus in Jammu.",
-      "date": "November 29, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-govt-notifies-national-law-university-with-headquarters-in-budgam-campus-in-jammu/article71755293.ece",
-      "importance": 4,
-      "keywords": [
-        "Institution: National Law University",
-        "Place: Budgam",
-        "Place: Jammu"
-      ],
-      "date_added": "2026-11-29"
-    },
-    {
-      "title": "India wins Women's Asian Champions Trophy hockey title",
-      "summary": "India won the Women's Asian Champions Trophy hockey title, completing a hat-trick of titles. With this win over China, India secured its fourth crown overall, becoming the most decorated team in the tournament's history.",
-      "date": "November 28, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/hockey/womens-asian-champions-trophy-india-made-to-work-but-completes-a-hat-trick-of-titles/article71755326.ece",
-      "importance": 4,
-      "keywords": [
-        "Tournament: Women's Asian Champions Trophy",
-        "Winner: India",
-        "Team: China"
-      ],
-      "date_added": "2026-11-29"
-    },
-    {
-      "title": "CAG Reports Recoveries of ₹4,251.34 Crore and Signs 249 Audit Reports in 2025-26",
-      "summary": "The Comptroller and Auditor General of India announced that its audit interventions led to recoveries of ₹4,251.34 crore in 2025-26. The auditor signed 249 reports and stated that data-led audit, including remote and hybrid methods, is now part of its standard approach.",
-      "date": "November 29, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/cag-signs-249-audit-reports-in-2025-26-recoveries-at-4251-crore/article71757110.ece",
-      "importance": 4,
-      "keywords": [
-        "Office: Comptroller and Auditor General of India",
-        "Amount: ₹4,251.34 crore"
-      ],
-      "date_added": "2026-11-29"
-    },
-    {
-      "title": "NIMHANS to Host First International Conference on Suicide Prevention",
-      "summary": "NIMHANS will host its first four-day international conference on suicide prevention. The event is themed ‘Suicide Prevention: A Multisectoral Approach for Sustainable Solutions’ and aims to explore collaborative strategies across research, policy, healthcare, and community engagement.",
-      "date": "November 29, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/nimhans-to-host-first-international-conference-on-suicide-prevention/article71754799.ece",
-      "importance": 4,
-      "keywords": [
-        "Organization: NIMHANS",
-        "Theme: Suicide Prevention: A Multisectoral Approach for Sustainable Solutions"
-      ],
-      "date_added": "2026-11-29"
-    },
-    {
-      "title": "Maharashtra's Traditional Tamasha Folk Theatre Faces Financial Crisis Amid Drought and Inflation",
-      "summary": "Troupes performing Tamasha, the traditional folk theatre of Maharashtra, are confronting a severe financial crisis driven by drought, inflation, and declining audience numbers. Thousands of artistes and workers are struggling to sustain their livelihoods and preserve the traditional art form while seeking support from the government.",
-      "date": "November 29, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/a-dry-spell-for-the-folk/article71754307.ece",
-      "importance": 4,
-      "keywords": [
-        "Art Form: Tamasha",
-        "State: Maharashtra"
-      ],
-      "date_added": "2026-11-29"
-    },
-    {
-      "title": "India Operationalises Resident Mission in Costa Rica",
-      "summary": "India has operationalised a resident mission in Costa Rica to boost engagement in trade, investment, pharmaceuticals, and information technology.",
-      "date": "November 29, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/international/india-operationalises-resident-mission-in-costa-rica/article71579870.ece",
-      "importance": 4,
-      "keywords": [
-        "Place: Costa Rica",
-        "Place: India"
-      ],
-      "date_added": "2026-11-29"
-    },
-    {
-      "title": "Ozone Hole Expands to Decade High Amid Continued Montreal Protocol Progress",
-      "summary": "The ozone hole reached 27.3 million sq. km on September 20, its largest size in a decade. However, atmospheric levels of ozone-depleting substances continue to fall globally due to the Montreal Protocol.",
-      "date": "November 29, 2026",
-      "category": "environment",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/ozone-hole-largest-in-a-decade-yet-world-remains-on-track-to-shrinking-it/article71753776.ece",
-      "importance": 4,
-      "keywords": [
-        "Agreement: Montreal Protocol",
-        "Date: September 20"
-      ],
-      "date_added": "2026-11-29"
-    },
-    {
       "title": "India Claims Fourth Women’s Asian Champions Trophy Title",
       "summary": "India won its fourth Women's Asian Champions Trophy title.",
       "date": "November 30, 2026",
@@ -580,6 +437,153 @@
         "Office: White House Press Secretary"
       ],
       "date_added": "2026-12-05"
+    },
+    {
+      "title": "Indian Navy deploys 20 warships under Operation Urja Suraksha in Western Arabian Sea",
+      "summary": "The Indian Navy has deployed 20 warships in the Western Arabian Sea under Operation Urja Suraksha after an Indian tanker with 33 seafarers was targeted off the UAE. A total of 33 vessels have been escorted through the Strait of Hormuz since the conflict began.",
+      "date": "December 5, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/international/two-tankers-catch-fire-off-uae-after-attacks-maritime-agencies/article71780485.ece",
+      "importance": 5,
+      "keywords": [
+        "Operation: Operation Urja Suraksha",
+        "Place: Strait of Hormuz",
+        "Place: Western Arabian Sea"
+      ],
+      "date_added": "2026-12-06"
+    },
+    {
+      "title": "First female RPF-RPSF commando team completes training",
+      "summary": "The first female commando team of the RPF and RPSF has completed its training program.",
+      "date": "December 5, 2026",
+      "category": "national",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/first-female-rpf-rpsf-commando-team-completes-training/",
+      "importance": 5,
+      "keywords": [
+        "Organization: RPF-RPSF",
+        "Milestone: First Female Commando Team"
+      ],
+      "date_added": "2026-12-06"
+    },
+    {
+      "title": "Ayushman Bharat PM-JAY Reaches Milestone of 50 Crore Ayushman Cards Created",
+      "summary": "Ayushman Bharat Pradhan Mantri - Jan Arogya Yojana (AB-PMJAY) has achieved a major milestone by generating 50 crore Ayushman cards, strengthening India's efforts toward universal health coverage.",
+      "date": "",
+      "category": "national",
+      "source": "pib",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346196",
+      "importance": 5,
+      "keywords": [
+        "Scheme: Ayushman Bharat Pradhan Mantri - Jan Arogya Yojana",
+        "Metric: 50 crore Ayushman cards"
+      ],
+      "date_added": "2026-12-06"
+    },
+    {
+      "title": "PM Narendra Modi inaugurates Lokmanthan 2026 event in Jaipur",
+      "summary": "Prime Minister Narendra Modi inaugurated the Lokmanthan 2026 event in Jaipur.",
+      "date": "December 5, 2026",
+      "category": "national",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/pm-modi-inaugurates-lokmanthan-2026-in-jaipur/",
+      "importance": 4,
+      "keywords": [
+        "Person: PM Modi",
+        "Event: Lokmanthan 2026",
+        "Place: Jaipur"
+      ],
+      "date_added": "2026-12-06"
+    },
+    {
+      "title": "Russian attacks target Ukraine's Kaniv hydroelectric power station on the Dnipro river",
+      "summary": "Russian military attacks on Ukraine targeted the Kaniv hydroelectric power station, one of several major dams harnessing the power of the Dnipro river.",
+      "date": "December 5, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/international/twelve-killed-by-russian-attacks-on-ukraine-key-dam-targeted/article71781750.ece",
+      "importance": 4,
+      "keywords": [
+        "Facility: Kaniv hydroelectric power station",
+        "River: Dnipro",
+        "Country: Ukraine"
+      ],
+      "date_added": "2026-12-06"
+    },
+    {
+      "title": "Shillong-Silchar High-Speed Corridor Project Estimated to Cost ₹22,864 Crore",
+      "summary": "The Shillong-Silchar High-Speed Corridor project, which connects Mawlyngkhung in Meghalaya to Panchgram in Assam, is estimated to cost ₹22,864 crore.",
+      "date": "December 5, 2026",
+      "category": "environment",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-tribal-body-sniffs-discriminatory-land-compensation-in-pm-initiated-high-speed-corridor-project/article71780333.ece",
+      "importance": 4,
+      "keywords": [
+        "Scheme: Shillong-Silchar High-Speed Corridor",
+        "Place: Meghalaya",
+        "Place: Assam"
+      ],
+      "date_added": "2026-12-06"
+    },
+    {
+      "title": "Canada Defeats Jamaica 3-1 to Win CONCACAF Women's Championship",
+      "summary": "Canada secured its third CONCACAF W Championship title after defeating Jamaica 3-1 in the final. Canada previously won the tournament in 1998 and 2010.",
+      "date": "December 6, 2026",
+      "category": "sports",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sport/football/concacaf-women-championship-canada-wins-third-title-with-3-1-defeat-of-jamaica/article71783009.ece",
+      "importance": 4,
+      "keywords": [
+        "Event: CONCACAF W Championship",
+        "Place: Canada",
+        "Place: Jamaica"
+      ],
+      "date_added": "2026-12-06"
+    },
+    {
+      "title": "Sachdeva Defeats Vijender to Win Indian Olympic Association Vice-President Post",
+      "summary": "Former Delhi BJP chief Sachdeva defeated Vijender by 59-5 votes to win the Indian Olympic Association vice-president post. Sachdeva had initially filed nominations for both president and vice-president posts before withdrawing from the presidential contest.",
+      "date": "December 5, 2026",
+      "category": "sports",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sport/sachdeva-beats-vijender-59-5-to-win-ioa-vice-president-post/article71780603.ece",
+      "importance": 4,
+      "keywords": [
+        "Person: Sachdeva",
+        "Office: Vice-President, IOA",
+        "Person: Vijender"
+      ],
+      "date_added": "2026-12-06"
+    },
+    {
+      "title": "APEDA Facilitates First Export of Organic Certified Dried Chamomile Flowers to Germany",
+      "summary": "The Agricultural and Processed Food Products Export Development Authority (APEDA) facilitated the first export of organic certified dried chamomile flowers from Chhattisgarh to Germany.",
+      "date": "",
+      "category": "economy",
+      "source": "pib",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346197",
+      "importance": 4,
+      "keywords": [
+        "Organization: APEDA",
+        "Place: Chhattisgarh",
+        "Place: Germany"
+      ],
+      "date_added": "2026-12-06"
+    },
+    {
+      "title": "AgriStack creates 11.64 crore digital farmer IDs ahead of schedule",
+      "summary": "The AgriStack initiative has successfully created 11.64 crore digital farmer IDs ahead of its planned schedule.",
+      "date": "December 5, 2026",
+      "category": "national",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/agristack-creates-11-64-crore-farmer-ids-ahead-of-schedule/",
+      "importance": 4,
+      "keywords": [
+        "Initiative: AgriStack",
+        "Achievement: 11.64 Crore Farmer IDs"
+      ],
+      "date_added": "2026-12-06"
     }
   ]
 }
