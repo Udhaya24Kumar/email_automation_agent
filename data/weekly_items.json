@@ -1,155 +1,6 @@
 {
   "items": [
     {
-      "title": "INS Dega in Visakhapatnam to Base Rafale Marine Jets for INS Vikrant",
-      "summary": "Naval air station INS Dega in Visakhapatnam will be the home base for Rafale Marine fighter jets. Eastern Naval Command chief Vice Admiral Sanjay Bhalla stated that the fighter squadron will operate from India's indigenous aircraft carrier, INS Vikrant.",
-      "date": "December 3, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/ins-dega-in-visakhapatnam-to-be-home-for-rafale-marine-fighter-jets/article71773081.ece",
-      "importance": 5,
-      "keywords": [
-        "Base: INS Dega",
-        "Aircraft Carrier: INS Vikrant",
-        "Fighter Jet: Rafale Marine",
-        "Person: Vice Admiral Sanjay Bhalla"
-      ],
-      "date_added": "2026-12-04"
-    },
-    {
-      "title": "K. Vijay Raghavan Appointed Royal Society Foreign Secretary",
-      "summary": "K. Vijay Raghavan has been appointed as the Foreign Secretary of the Royal Society.",
-      "date": "December 3, 2026",
-      "category": "science",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/k-vijay-raghavan-appointed-royal-society-foreign-secretary/",
-      "importance": 5,
-      "keywords": [
-        "Person: K. Vijay Raghavan",
-        "Office: Foreign Secretary",
-        "Organization: Royal Society"
-      ],
-      "date_added": "2026-12-04"
-    },
-    {
-      "title": "INS Visakhapatnam Crew Conferred Letter of Commendation for Red Sea Support",
-      "summary": "Captain Brijesh Nambiar and the crew of INS Visakhapatnam received a Letter of Commendation for supporting a distressed oil tanker.",
-      "date": "December 4, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/indian-ship-captain-crew-win-exceptional-bravery-awards-for-red-sea-rescue/article68392826.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Captain Brijesh Nambiar",
-        "Ship: INS Visakhapatnam",
-        "Award: Letter of Commendation"
-      ],
-      "date_added": "2026-12-04"
-    },
-    {
-      "title": "Rajya Sabha Passes Delimitation Bill with 177 Votes in Favour",
-      "summary": "The Delimitation Bill cleared the Rajya Sabha with 177 votes in favour and 65 against, paving the way for 33% women’s reservation in Parliament.",
-      "date": "December 4, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/delimitation-bill-parliament-session-day-4-key-developments-congress-bjp-ncp-dmk-sp-ysrcp-tdp-aiadmk-brs/article71773448.ece",
-      "importance": 5,
-      "keywords": [
-        "Legislation: Delimitation Bill",
-        "House: Rajya Sabha",
-        "Provision: 33% women’s reservation"
-      ],
-      "date_added": "2026-12-04"
-    },
-    {
-      "title": "Gagan Narang Confirmed as Next IOA President",
-      "summary": "Gagan Narang has been confirmed as the next IOA president. Meanwhile, boxer Vijender Singh will contest for the post of vice-president.",
-      "date": "December 3, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/gagan-narang-confirmed-as-next-ioa-president/article71772703.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Gagan Narang",
-        "Office: IOA President",
-        "Person: Vijender Singh"
-      ],
-      "date_added": "2026-12-04"
-    },
-    {
-      "title": "Kumkum Mohod Wins India's First Individual Recurve Gold at Asian Games",
-      "summary": "Kumkum Mohod won India's first individual recurve gold medal at the Asian Games. The achievement also secured India a quota at the LA Olympics.",
-      "date": "December 3, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/kumkum-the-quiet-one-shoots-loud/article71770688.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Kumkum Mohod",
-        "Event: Asian Games",
-        "Event: LA Olympics"
-      ],
-      "date_added": "2026-12-04"
-    },
-    {
-      "title": "Captain Avhilash Rawat Becomes First Indian Seafarer to Address UNSC",
-      "summary": "Ship Master Captain Avhilash Rawat became the first Indian seafarer to address the United Nations Security Council. He urged stakeholders to review existing security protocols, strengthen emergency preparedness, and adapt maritime training programs to protect commercial vessels.",
-      "date": "December 4, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/no-commercial-vessels-should-be-a-battlefield-in-a-first-indian-seafarer-addresses-unsc-flags-security-threats/article71774649.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Captain Avhilash Rawat",
-        "Organization: UNSC"
-      ],
-      "date_added": "2026-12-04"
-    },
-    {
-      "title": "India and U.S. Hold Bilateral Trade Agreement Discussions Led by USTR Delegation",
-      "summary": "A delegation from the Office of the United States Trade Representative, led by Brendan Lynch, visited India from November 30 to December 2. The discussions aimed to advance negotiations on the India-U.S. Bilateral Trade Agreement.",
-      "date": "December 3, 2026",
-      "category": "economy",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/india-us-hold-positive-forward-looking-discussions-on-trade-pact/article71772264.ece",
-      "importance": 4,
-      "keywords": [
-        "Organization: Office of the United States Trade Representative",
-        "Person: Brendan Lynch",
-        "Agreement: India-U.S. Bilateral Trade Agreement"
-      ],
-      "date_added": "2026-12-04"
-    },
-    {
-      "title": "Sindarov Maintains Lead Against Gukesh in World Chess Championship Match",
-      "summary": "Uzbek chess player Sindarov retained a 5-3 lead against reigning champion Gukesh following another draw in the World Chess Championship.",
-      "date": "December 3, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/another-day-another-draw-in-world-chess-championship/article71774496.ece",
-      "importance": 4,
-      "keywords": [
-        "Event: World Chess Championship",
-        "Person: Gukesh",
-        "Person: Sindarov"
-      ],
-      "date_added": "2026-12-04"
-    },
-    {
-      "title": "IndiaAI Mission and NCG Launch CATCH 2.0",
-      "summary": "The IndiaAI Mission and NCG have launched CATCH 2.0.",
-      "date": "December 3, 2026",
-      "category": "science",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/indiaai-mission-and-ncg-launch-catch-2-0/",
-      "importance": 4,
-      "keywords": [
-        "Mission: IndiaAI Mission",
-        "Organization: NCG"
-      ],
-      "date_added": "2026-12-04"
-    },
-    {
       "title": "Christine Lagarde Named to Chair World Economic Forum",
       "summary": "Christine Lagarde has been named to chair the World Economic Forum.",
       "date": "December 5, 2026",
@@ -1031,6 +882,151 @@
         "Place: Rajasthan"
       ],
       "date_added": "2026-12-10"
+    },
+    {
+      "title": "Gadi Eisenkot Appointed Prime Minister of Israel, Replacing Benjamin Netanyahu",
+      "summary": "Gadi Eisenkot took oath as Israel’s new Prime Minister after the parliament approved his government. In the vote, 58 lawmakers voted in favour and 50 against, ousting Benjamin Netanyahu.",
+      "date": "December 11, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+      "importance": 5,
+      "keywords": [
+        "Person: Gadi Eisenkot",
+        "Office: Prime Minister of Israel",
+        "Person: Benjamin Netanyahu"
+      ],
+      "date_added": "2026-12-11"
+    },
+    {
+      "title": "Gadi Eisenkot becomes Prime Minister of Israel, succeeding Benjamin Netanyahu",
+      "summary": "Gadi Eisenkot, leader of the centrist Yashar party and former IDF chief, has become Israel's Prime Minister, replacing long-serving leader Benjamin Netanyahu.",
+      "date": "December 11, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+      "importance": 5,
+      "keywords": [
+        "Person: Gadi Eisenkot",
+        "Office: Prime Minister of Israel",
+        "Political Party: Yashar party"
+      ],
+      "date_added": "2026-12-11"
+    },
+    {
+      "title": "Sindarov Defeats Gukesh to Become 19th World Chess Champion",
+      "summary": "Twenty-one-year-old Sindarov became the 19th World Champion after defeating Gukesh with a game to spare. The match was the youngest-ever battle for the world chess title.",
+      "date": "December 11, 2026",
+      "category": "sports",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sport/sindarov-the-new-monarch-on-the-chess-throne/article71801495.ece",
+      "importance": 5,
+      "keywords": [
+        "Person: Sindarov",
+        "Person: Gukesh",
+        "Sport: Chess"
+      ],
+      "date_added": "2026-12-11"
+    },
+    {
+      "title": "Sindarov Becomes 19th World Chess Champion After Game 13 Draw Against Gukesh",
+      "summary": "Sindarov became the 19th World Chess Champion after drawing Game 13 against Gukesh to secure the required half point.",
+      "date": "December 11, 2026",
+      "category": "sports",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sport/gukesh-vs-sinarov-world-chess-championship-game-13-live-updates/article71799994.ece",
+      "importance": 5,
+      "keywords": [
+        "Person: Sindarov",
+        "Person: Gukesh",
+        "Event: World Chess Championship"
+      ],
+      "date_added": "2026-12-11"
+    },
+    {
+      "title": "India and ADB Sign Over $366 Million Loan Agreements for Regional Development",
+      "summary": "The Government of India and the Asian Development Bank signed three loan agreements totaling over $366 million. The funds will support development projects in Karnataka, Nagaland, and Sikkim.",
+      "date": "",
+      "category": "economy",
+      "source": "pib",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348438",
+      "importance": 5,
+      "keywords": [
+        "Organization: ADB",
+        "Amount: Over $366 million",
+        "Place: Karnataka, Nagaland and Sikkim"
+      ],
+      "date_added": "2026-12-11"
+    },
+    {
+      "title": "Gadi Eisenkot Appointed as Prime Minister of Israel",
+      "summary": "Gadi Eisenkot has taken office as the Prime Minister of Israel.",
+      "date": "December 11, 2026",
+      "category": "international",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/gadi-eisenkot-becomes-israels-prime-minister/",
+      "importance": 5,
+      "keywords": [
+        "Person: Gadi Eisenkot",
+        "Place: Israel"
+      ],
+      "date_added": "2026-12-11"
+    },
+    {
+      "title": "Matsya 6000 Reaches Depth of 503 Metres in Bay of Bengal Trials",
+      "summary": "The Matsya 6000 deep-ocean vehicle successfully reached a depth of 503 metres during trials in the Bay of Bengal.",
+      "date": "December 11, 2026",
+      "category": "science",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/matsya-6000-reaches-503-metres-in-bay-of-bengal-trials/",
+      "importance": 5,
+      "keywords": [
+        "Vessel: Matsya 6000",
+        "Place: Bay of Bengal"
+      ],
+      "date_added": "2026-12-11"
+    },
+    {
+      "title": "Fifty Percent of Indian States Ratify Constitution 132nd Amendment Bill",
+      "summary": "Half of the Indian states have ratified the Constitution (132nd Amendment) Bill.",
+      "date": "December 11, 2026",
+      "category": "national",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/50-of-indian-states-ratify-constitution-132nd-amendment-bill/",
+      "importance": 5,
+      "keywords": [
+        "Bill: Constitution (132nd Amendment) Bill",
+        "Place: Indian"
+      ],
+      "date_added": "2026-12-11"
+    },
+    {
+      "title": "Sindarov Wins 19th Undisputed World Chess Championship",
+      "summary": "Sindarov won the 19th Undisputed World Chess Championship.",
+      "date": "December 11, 2026",
+      "category": "sports",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/sindarov-wins-19th-undisputed-world-chess-championship/",
+      "importance": 5,
+      "keywords": [
+        "Person: Sindarov",
+        "Tournament: 19th Undisputed World Chess Championship"
+      ],
+      "date_added": "2026-12-11"
+    },
+    {
+      "title": "UP Announces CM Kamal Yojana Offering Financial Grants to 3 Crore Women",
+      "summary": "The Uttar Pradesh Chief Minister announced the CM Kamal Yojana, under which three crore women will receive financial grants. Beneficiaries will get an initial grant of ₹10,000, a total grant of ₹20,000, and an interest-free loan of up to ₹10 lakh.",
+      "date": "December 11, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/20000-interest-free-loans-yogis-gift-to-three-crore-women-voters-ahead-of-uttar-pradesh-polls/article71803865.ece",
+      "importance": 5,
+      "keywords": [
+        "Scheme: CM Kamal Yojana",
+        "State: Uttar Pradesh"
+      ],
+      "date_added": "2026-12-11"
     }
   ]
 }
