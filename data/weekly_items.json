@@ -1,151 +1,6 @@
 {
   "items": [
     {
-      "title": "Christine Lagarde Named to Chair World Economic Forum",
-      "summary": "Christine Lagarde has been named to chair the World Economic Forum.",
-      "date": "December 5, 2026",
-      "category": "international",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/christine-lagarde-named-to-chair-world-economic-forum/",
-      "importance": 5,
-      "keywords": [
-        "Person: Christine Lagarde",
-        "Organization: World Economic Forum"
-      ],
-      "date_added": "2026-12-05"
-    },
-    {
-      "title": "RBI Hikes Repo Rate by 50 Basis Points to 6 Percent",
-      "summary": "The Reserve Bank of India (RBI) has raised the policy repo rate by 50 basis points, taking it to 6%.",
-      "date": "December 5, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece",
-      "importance": 5,
-      "keywords": [
-        "Organization: Reserve Bank of India",
-        "Financial Metric: Repo rate"
-      ],
-      "date_added": "2026-12-05"
-    },
-    {
-      "title": "Proposed Delimitation Bill seeks to increase Lok Sabha strength to 850 and State Assemblies to 650",
-      "summary": "A proposed delimitation Bill seeks to raise the maximum permissible strength of the Lok Sabha from 550 to 850. It also proposes to raise the maximum limit for State Legislative Assemblies from 500 to 650.",
-      "date": "December 5, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/what-changes-does-delimitation-package-propose-explained/article71778769.ece",
-      "importance": 5,
-      "keywords": [
-        "Legislature: Lok Sabha",
-        "Legislature: Legislative Assemblies"
-      ],
-      "date_added": "2026-12-05"
-    },
-    {
-      "title": "Amit Shah Inaugurates 61st All India Conference of DGPs and IGPs in Tirupati",
-      "summary": "Union Home Minister Amit Shah inaugurated the three-day 61st All India Conference of the Directors General of Police (DGPs) and Inspectors General of Police (IGPs) in Tirupati. The conference was themed 'Atmanirbhar Bharat: Strength, Security and Justice' and attended by Prime Minister Narendra Modi.",
-      "date": "December 5, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/prime-minister-narendra-modi-in-tirupati-on-december-5-2026/article71780035.ece",
-      "importance": 4,
-      "keywords": [
-        "Event: 61st All India Conference of DGPs and IGPs",
-        "Theme: Atmanirbhar Bharat: Strength, Security and Justice",
-        "Place: Tirupati",
-        "Person: Amit Shah"
-      ],
-      "date_added": "2026-12-05"
-    },
-    {
-      "title": "Himalayan Krait Recorded in Dehing-Patkai National Park in Assam",
-      "summary": "The Himalayan Krait has been recorded in Assam's Dehing-Patkai National Park.",
-      "date": "December 5, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/himalayan-krait-recorded-in-assams-dehing-patkai-national-park/",
-      "importance": 4,
-      "keywords": [
-        "Species: Himalayan Krait",
-        "National Park: Dehing-Patkai National Park",
-        "State: Assam"
-      ],
-      "date_added": "2026-12-05"
-    },
-    {
-      "title": "ADB Approves $524.88 Million for Development Projects in Karnataka",
-      "summary": "ADB has approved $524.88 million for projects in Karnataka.",
-      "date": "December 5, 2026",
-      "category": "economy",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/adb-approves-524-88-million-for-karnataka-projects/",
-      "importance": 4,
-      "keywords": [
-        "Organization: ADB",
-        "Amount: $524.88 Million",
-        "State: Karnataka"
-      ],
-      "date_added": "2026-12-05"
-    },
-    {
-      "title": "Chemist Christian Freidrich Schonbein Patented Guncotton Discovery on December 5, 1846",
-      "summary": "German-Swiss chemist Christian Freidrich Schonbein received a patent on December 5, 1846, for his discovery of guncotton as a substitute for gunpowder.",
-      "date": "December 5, 2026",
-      "category": "science",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/sniffing-ozone-sensing-guncotton-the-schonbein-way/article71746372.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Christian Freidrich Schonbein",
-        "Discovery: Guncotton",
-        "Date: December 5, 1846"
-      ],
-      "date_added": "2026-12-05"
-    },
-    {
-      "title": "India Ranks 52nd in Inaugural IIAS Governance Index",
-      "summary": "India has been ranked 52nd in the inaugural IIAS Governance Index.",
-      "date": "December 5, 2026",
-      "category": "reports",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/india-ranks-52nd-in-inaugural-iias-governance-index/",
-      "importance": 4,
-      "keywords": [
-        "Rank: 52nd",
-        "Index: IIAS Governance Index"
-      ],
-      "date_added": "2026-12-05"
-    },
-    {
-      "title": "Sudarsan Pattnaik Selected for Swiss Lifetime Achievement Award 2026",
-      "summary": "Sudarsan Pattnaik has been selected for the Swiss Lifetime Achievement Award 2026.",
-      "date": "December 5, 2026",
-      "category": "awards",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/sudarsan-pattnaik-selected-for-swiss-lifetime-achievement-award-2026/",
-      "importance": 4,
-      "keywords": [
-        "Person: Sudarsan Pattnaik",
-        "Award: Swiss Lifetime Achievement Award 2026"
-      ],
-      "date_added": "2026-12-05"
-    },
-    {
-      "title": "Mike Waltz Named Next White House Press Secretary",
-      "summary": "Trump has named Mike Waltz as the next White House Press Secretary.",
-      "date": "December 5, 2026",
-      "category": "international",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/trump-names-mike-waltz-as-next-white-house-press-secretary/",
-      "importance": 4,
-      "keywords": [
-        "Person: Mike Waltz",
-        "Office: White House Press Secretary"
-      ],
-      "date_added": "2026-12-05"
-    },
-    {
       "title": "Indian Navy deploys 20 warships under Operation Urja Suraksha in Western Arabian Sea",
       "summary": "The Indian Navy has deployed 20 warships in the Western Arabian Sea under Operation Urja Suraksha after an Indian tanker with 33 seafarers was targeted off the UAE. A total of 33 vessels have been escorted through the Strait of Hormuz since the conflict began.",
       "date": "December 5, 2026",
@@ -1027,6 +882,156 @@
         "State: Uttar Pradesh"
       ],
       "date_added": "2026-12-11"
+    },
+    {
+      "title": "Union Home Minister Amit Shah Presents President's Colour to Bihar Police in Patna",
+      "summary": "Union Home and Cooperation Minister Amit Shah presented the President's Colour to the Bihar Police in Patna.",
+      "date": "",
+      "category": "national",
+      "source": "pib",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348810",
+      "importance": 5,
+      "keywords": [
+        "Award: President's Colour",
+        "Recipient: Bihar Police",
+        "Person: Amit Shah",
+        "Place: Patna"
+      ],
+      "date_added": "2026-12-12"
+    },
+    {
+      "title": "UNWTO Recognizes Dholavira as Best Tourism Village 2026",
+      "summary": "The United Nations World Tourism Organization (UNWTO) has named Dholavira as the 'Best Tourism Village 2026'. Prime Minister Narendra Modi expressed delight over the international recognition granted to the site.",
+      "date": "",
+      "category": "national",
+      "source": "pib",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348747",
+      "importance": 5,
+      "keywords": [
+        "Place: Dholavira",
+        "Organization: UNWTO",
+        "Award: Best Tourism Village 2026"
+      ],
+      "date_added": "2026-12-12"
+    },
+    {
+      "title": "NABARD and AIIB Sign $200 Million Climate Loan Agreement",
+      "summary": "NABARD and AIIB have signed a $200 million climate loan agreement.",
+      "date": "December 12, 2026",
+      "category": "economy",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/nabard-and-aiib-sign-200-million-climate-loan/",
+      "importance": 5,
+      "keywords": [
+        "Organization: NABARD",
+        "Organization: AIIB"
+      ],
+      "date_added": "2026-12-12"
+    },
+    {
+      "title": "IRFC Declared India's 15th Maharatna CPSE",
+      "summary": "IRFC has officially become India's 15th Maharatna CPSE.",
+      "date": "December 12, 2026",
+      "category": "economy",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/irfc-becomes-indias-15th-maharatna-cpse/",
+      "importance": 5,
+      "keywords": [
+        "Organization: IRFC",
+        "Status: 15th Maharatna CPSE"
+      ],
+      "date_added": "2026-12-12"
+    },
+    {
+      "title": "President Assents to Bills for Delimitation to Implement Women's Reservation Law",
+      "summary": "President Droupadi Murmu has given assent to bills enabling fresh delimitation to implement the women's reservation law. The constitutional amendment provides the legal framework for redrawing parliamentary and Assembly constituencies to operationalise women's reservation and facilitate the expansion of legislatures.",
+      "date": "December 12, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/president-murmu-gives-assent-to-delimitation-bills/article71807725.ece",
+      "importance": 5,
+      "keywords": [
+        "Person: Droupadi Murmu",
+        "Legislation: Women's reservation law"
+      ],
+      "date_added": "2026-12-12"
+    },
+    {
+      "title": "Gadi Eisenkot leads 38th Israeli government; Liran Avisar Ben Horin slated as finance minister",
+      "summary": "Gadi Eisenkot has taken over leadership of the 38th Israeli government after ousting Benjamin Netanyahu. Liran Avisar Ben Horin is set to become Israel's first female finance minister.",
+      "date": "December 12, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/international/gadi-eisenkotisraelprime-minister-whoare-ministers-in-new-government/article71803014.ece",
+      "importance": 4,
+      "keywords": [
+        "Person: Gadi Eisenkot",
+        "Office: Prime Minister of Israel",
+        "Person: Liran Avisar Ben Horin",
+        "Office: Finance Minister of Israel"
+      ],
+      "date_added": "2026-12-12"
+    },
+    {
+      "title": "India and Kenya hold 5th Joint Defence Cooperation Committee meeting in New Delhi",
+      "summary": "The 5th meeting of the India–Kenya Joint Defence Cooperation Committee took place in New Delhi on December 10–11. The Ministry of Defence stated that the two nations reviewed bilateral defence cooperation and explored industrial partnerships.",
+      "date": "December 11, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/india-kenya-review-defence-cooperation-explore-industrial-partnerships/article71804877.ece",
+      "importance": 4,
+      "keywords": [
+        "Event: 5th India–Kenya Joint Defence Cooperation Committee meeting",
+        "Place: New Delhi",
+        "Ministry: Ministry of Defence",
+        "Country: Kenya"
+      ],
+      "date_added": "2026-12-12"
+    },
+    {
+      "title": "Naomi Whitehead Becomes World's Oldest Person Following Death of Ethel Caterham",
+      "summary": "Following the death of 117-year-old Ethel Caterham, 116-year-old Naomi Whitehead has become the world's oldest living person. Whitehead, who resides in Greenville, Pennsylvania, is the first American to hold the title in a decade.",
+      "date": "December 12, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/international/worlds-oldest-person-ethel-caterham-dies-at-117-researchers/article71806760.ece",
+      "importance": 4,
+      "keywords": [
+        "Person: Ethel Caterham",
+        "Person: Naomi Whitehead",
+        "Place: Greenville, Pennsylvania"
+      ],
+      "date_added": "2026-12-12"
+    },
+    {
+      "title": "Anthony Joshua Defeats Tyson Fury to Claim Heavyweight World Championship for Third Time",
+      "summary": "Anthony Joshua defeated Tyson Fury to become a three-time heavyweight champion. The fight witnessed referee Howard Foster pausing action in the eighth round to urge both boxers to engage.",
+      "date": "December 12, 2026",
+      "category": "sports",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sport/anthony-joshua-beats-rival-tyson-fury-in-lacklustre-bout-to-become-3-time-heavyweight-champion/article71807247.ece",
+      "importance": 4,
+      "keywords": [
+        "Person: Anthony Joshua",
+        "Person: Tyson Fury",
+        "Record: 3-time heavyweight champion"
+      ],
+      "date_added": "2026-12-12"
+    },
+    {
+      "title": "Amit Shah Lays Foundation for Raiyam and Sakri Cooperative Sugar Mills in Bihar",
+      "summary": "Union Home and Cooperation Minister Amit Shah laid the foundation stone for the Raiyam and Sakri cooperative sugar mills in Darbhanga, Bihar. He also launched multiple development initiatives within the cooperative sector.",
+      "date": "",
+      "category": "economy",
+      "source": "pib",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348849",
+      "importance": 4,
+      "keywords": [
+        "Person: Amit Shah",
+        "Place: Darbhanga, Bihar",
+        "Facility: Raiyam and Sakri cooperative sugar mills"
+      ],
+      "date_added": "2026-12-12"
     }
   ]
 }
