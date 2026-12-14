@@ -1,155 +1,6 @@
 {
   "items": [
     {
-      "title": "SIPRI Ranks HAL, BEL, and Mazagon Dock in Top 100",
-      "summary": "SIPRI has ranked HAL, BEL, and Mazagon Dock in its top 100 list.",
-      "date": "December 7, 2026",
-      "category": "reports",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/sipri-ranks-hal-bel-and-mazagon-dock-in-top-100/",
-      "importance": 5,
-      "keywords": [
-        "Publisher: SIPRI",
-        "Entities: HAL, BEL and Mazagon Dock"
-      ],
-      "date_added": "2026-12-07"
-    },
-    {
-      "title": "China Becomes Third Nation to Collect Dust From an Asteroid",
-      "summary": "China has become the third nation to collect dust from an asteroid, supporting its long-term development of infrastructure for solar system exploration.",
-      "date": "December 7, 2026",
-      "category": "science",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece",
-      "importance": 5,
-      "keywords": [
-        "Country: China",
-        "Achievement: Asteroid dust collection"
-      ],
-      "date_added": "2026-12-07"
-    },
-    {
-      "title": "Rajnath Singh and Revanth Reddy Lay Foundation Stone for Gandhi Sarovar Project in Hyderabad",
-      "summary": "Union Defence Minister Rajnath Singh and Telangana Chief Minister A. Revanth Reddy laid the foundation stone for the 'Gandhi Sarovar' project. The announcement was made during the Invest Telangana Global Summit in Hyderabad, where the government unveiled new policies and 51 industrial parks.",
-      "date": "December 7, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/invest-telangana-global-summit-hyderabad-live-updates-december-7-2026/article71785729.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Rajnath Singh",
-        "Person: A. Revanth Reddy",
-        "Project: Gandhi Sarovar",
-        "Event: Invest Telangana Global Summit"
-      ],
-      "date_added": "2026-12-07"
-    },
-    {
-      "title": "Adani Group Plans ₹1 Lakh Crore Investment for Data Centres in Telangana",
-      "summary": "Adani Group plans to invest ₹1 Lakh Crore for data centres in Telangana.",
-      "date": "December 7, 2026",
-      "category": "economy",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/adani-group-plans-%e2%82%b91-lakh-crore-for-telangana-data-centres/",
-      "importance": 4,
-      "keywords": [
-        "Company: Adani Group",
-        "Amount: ₹1 Lakh Crore",
-        "State: Telangana"
-      ],
-      "date_added": "2026-12-07"
-    },
-    {
-      "title": "Bengaluru Police Stations Fall Short of POSH Act Norms, Reports India Justice Report",
-      "summary": "According to findings in the India Justice Report, police stations in Bengaluru fall short of POSH Act standards. Data reveals that only 32 out of 55 police stations have constituted Internal Complaints Committees.",
-      "date": "December 7, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/cities/bangalore/bengaluru-police-stations-fall-short-of-posh-act-norms-india-justice-report/article71783665.ece",
-      "importance": 4,
-      "keywords": [
-        "Report: India Justice Report",
-        "Act: POSH Act",
-        "Place: Bengaluru"
-      ],
-      "date_added": "2026-12-07"
-    },
-    {
-      "title": "BMRCL begins underground trial run for Namma Metro Pink Line in Bengaluru",
-      "summary": "Bangalore Metro Rail Corporation Limited (BMRCL) has started underground trial runs for the Namma Metro Pink Line. The line will connect the Central Business District with north Bengaluru.",
-      "date": "December 7, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/namma-metro-pink-line-underground-trial-runs-begin/article71781324.ece",
-      "importance": 4,
-      "keywords": [
-        "Transport Project: Namma Metro Pink Line",
-        "Place: Bengaluru",
-        "Organization: BMRCL"
-      ],
-      "date_added": "2026-12-07"
-    },
-    {
-      "title": "Gadi Eisenkot poised to become Israel’s Prime Minister",
-      "summary": "Gadi Eisenkot, leader of the centrist Yashar party and former IDF chief, is set to unseat Benjamin Netanyahu as Israel’s next Prime Minister.",
-      "date": "December 7, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Gadi Eisenkot",
-        "Office: Prime Minister of Israel",
-        "Political Party: Yashar party"
-      ],
-      "date_added": "2026-12-07"
-    },
-    {
-      "title": "India and Canada Set to Finalise CEPA Trade Agreement",
-      "summary": "India and Canada are set to finalise an ambitious trade deal and announce the Comprehensive Economic Partnership Agreement (CEPA) during leadership talks.",
-      "date": "December 7, 2026",
-      "category": "economy",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/business/Economy/india-canada-set-to-finalise-ambitious-trade-deal-during-modi-carney-talks-this-week/article71786419.ece",
-      "importance": 4,
-      "keywords": [
-        "Agreement: CEPA",
-        "Country: Canada",
-        "Country: India"
-      ],
-      "date_added": "2026-12-07"
-    },
-    {
-      "title": "Baroda Defeats Andhra to Win Syed Mushtaq Ali Trophy 2026",
-      "summary": "Baroda won the SMAT 2026 title by defeating Andhra. Rasikh took three wickets to bowl Andhra out for 150, while Safvan scored an unbeaten 67 off 36 balls to lead his team to victory.",
-      "date": "December 6, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/cricket/smat-2026-safvan-and-rasikh-do-the-star-turn-as-baroda-ends-title-drought-in-style/article71784630.ece",
-      "importance": 4,
-      "keywords": [
-        "Tournament: SMAT 2026",
-        "Winner: Baroda",
-        "Runner-up: Andhra"
-      ],
-      "date_added": "2026-12-07"
-    },
-    {
-      "title": "Defence Minister Rajnath Singh Inaugurates Missile Technology Startup Village Srijan in Hyderabad",
-      "summary": "Defence Minister Rajnath Singh inaugurated the Missile Technology Startup Village 'Srijan' in Hyderabad. The initiative aims to promote indigenous innovation and industry participation in defence research and manufacturing.",
-      "date": "",
-      "category": "national",
-      "source": "pib",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346512",
-      "importance": 4,
-      "keywords": [
-        "Person: Rajnath Singh",
-        "Facility: Missile Technology Startup Village 'Srijan'",
-        "Place: Hyderabad"
-      ],
-      "date_added": "2026-12-07"
-    },
-    {
       "title": "Simranpreet Kaur Brar Wins Silver at ISSF World Cup Final",
       "summary": "Simranpreet Kaur Brar has won a silver medal at the ISSF World Cup Final.",
       "date": "December 8, 2026",
@@ -1038,6 +889,124 @@
         "Place: New Delhi"
       ],
       "date_added": "2026-12-13"
+    },
+    {
+      "title": "Annamayya District Wins 7th National Water Award for Resource Management",
+      "summary": "Annamayya district won an award at the 7th National Water Awards 2026 for its water resource management efforts under the Jaldhara-Jalaharathi programme. Groundwater levels in the district rose by 8.59 metres within five months, while 962 minor irrigation tanks were restored.",
+      "date": "December 14, 2026",
+      "category": "awards",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/annamayya-district-bags-national-award-for-water-resource-management/article71814432.ece",
+      "importance": 5,
+      "keywords": [
+        "Place: Annamayya district",
+        "Award: 7th National Water Awards 2026",
+        "Scheme: Jaldhara-Jalaharathi programme"
+      ],
+      "date_added": "2026-12-14"
+    },
+    {
+      "title": "P.B. Menon selected for Krishna Iyer Award",
+      "summary": "P.B. Menon has won the Krishna Iyer Award. Sikkim High Court Chief Justice A. Mohammed Mushtaq will present the award at a function on December 19.",
+      "date": "December 14, 2026",
+      "category": "awards",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/pb-menon-wins-krishna-iyer-award/article71814579.ece",
+      "importance": 4,
+      "keywords": [
+        "Award: Krishna Iyer Award",
+        "Recipient: P.B. Menon",
+        "Person: A. Mohammed Mushtaq"
+      ],
+      "date_added": "2026-12-14"
+    },
+    {
+      "title": "Indian and Japanese Navy chiefs discuss strengthening bilateral maritime cooperation",
+      "summary": "Japan's Admiral Saito held discussions with Admiral Swaminathan during an official visit to India from December 13 to 17. The meeting focused on bolstering maritime security and navy-to-navy cooperation.",
+      "date": "December 14, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/navy-chief-japans-admiral-saito-explore-avenues-to-bolster-maritime-cooperation/article71814032.ece",
+      "importance": 4,
+      "keywords": [
+        "Person: Admiral Saito",
+        "Person: Admiral Swaminathan",
+        "Country: Japan"
+      ],
+      "date_added": "2026-12-14"
+    },
+    {
+      "title": "PM Modi Attends 21st G20 Summit in Miami, Meets UK Prime Minister Andy Burnham",
+      "summary": "Prime Minister Narendra Modi attended the 21st G20 summit in Miami. During the tour, PM Modi held a bilateral meeting with U.K. Prime Minister Andy Burnham.",
+      "date": "December 14, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
+      "importance": 4,
+      "keywords": [
+        "Event: 21st G20 summit",
+        "Person: Andy Burnham",
+        "Place: Miami"
+      ],
+      "date_added": "2026-12-14"
+    },
+    {
+      "title": "IIA study explains rapid rotation of plasma spicules in sun's atmosphere",
+      "summary": "A study by the Indian Institute of Astrophysics (IIA) has revealed why jet-like structures called spicules spin rapidly in the sun's atmosphere. Spicules are narrow jets of magnetised plasma ejected from the chromosphere, which is located above the sun's visible surface.",
+      "date": "December 14, 2026",
+      "category": "science",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece",
+      "importance": 4,
+      "keywords": [
+        "Institute: Indian Institute of Astrophysics",
+        "Solar feature: Spicules",
+        "Solar layer: Chromosphere"
+      ],
+      "date_added": "2026-12-14"
+    },
+    {
+      "title": "Supreme Court orders immediate closure of 198 tanneries polluting Palar river",
+      "summary": "The Supreme Court has ordered the immediate closure of 198 tanneries polluting the Palar river in Tamil Nadu. The Bench observed that the state pollution board failed in its statutory and constitutional duty to protect the environment.",
+      "date": "December 14, 2026",
+      "category": "environment",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/sc-slams-tamil-nadu-pollution-board-orders-immediate-closure-of-198-tanneries-polluting-palar-river/article71813836.ece",
+      "importance": 4,
+      "keywords": [
+        "Court: Supreme Court",
+        "River: Palar river",
+        "State: Tamil Nadu"
+      ],
+      "date_added": "2026-12-14"
+    },
+    {
+      "title": "Ecuador declares 90-day national emergency due to severe El Nino",
+      "summary": "Ecuador has declared a 90-day national emergency over El Nino. According to the World Meteorological Organization, this year's El Nino is the strongest since modern records began in 1950.",
+      "date": "December 14, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/international/ecuador-declares-90-day-national-emergency-over-el-nino/article71812965.ece",
+      "importance": 4,
+      "keywords": [
+        "Country: Ecuador",
+        "Organization: World Meteorological Organization"
+      ],
+      "date_added": "2026-12-14"
+    },
+    {
+      "title": "Somali Airlines Resumes Flight Operations After 35 Years",
+      "summary": "Somali Airlines has resumed flight operations 35 years after ceasing them. Flights will connect the Somali cities of Bosaso and Garowe with Nairobi, the capital of Kenya.",
+      "date": "December 14, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/international/somali-airlines-takes-wing-again-35-years-after-ceasing-operations/article71813110.ece",
+      "importance": 4,
+      "keywords": [
+        "Organization: Somali Airlines",
+        "Place: Nairobi"
+      ],
+      "date_added": "2026-12-14"
     }
   ]
 }
