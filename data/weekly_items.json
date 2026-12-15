@@ -1,301 +1,6 @@
 {
   "items": [
     {
-      "title": "Simranpreet Kaur Brar Wins Silver at ISSF World Cup Final",
-      "summary": "Simranpreet Kaur Brar has won a silver medal at the ISSF World Cup Final.",
-      "date": "December 8, 2026",
-      "category": "sports",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/simranpreet-kaur-brar-wins-silver-at-issf-world-cup-final/",
-      "importance": 5,
-      "keywords": [
-        "Person: Simranpreet Kaur Brar",
-        "Event: ISSF World Cup Final"
-      ],
-      "date_added": "2026-12-08"
-    },
-    {
-      "title": "Khushboo Gupta Leads IAF Operational Flying Unit",
-      "summary": "Khushboo Gupta has assumed leadership of an IAF Operational Flying Unit.",
-      "date": "December 8, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/khushboo-gupta-leads-iaf-operational-flying-unit/",
-      "importance": 5,
-      "keywords": [
-        "Person: Khushboo Gupta",
-        "Organisation: IAF"
-      ],
-      "date_added": "2026-12-08"
-    },
-    {
-      "title": "NASA Releases First Pictures From Roman Space Telescope",
-      "summary": "NASA has released the first pictures from its $4.3 billion Roman Space Telescope, which was launched in August. The observatory is currently being fine-tuned before official science operations begin next month.",
-      "date": "December 8, 2026",
-      "category": "science",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/first-pictures-from-nasas-roman-space-telescope-reveal-the-vast-beauty-of-the-universe/article71789048.ece",
-      "importance": 5,
-      "keywords": [
-        "Organization: NASA",
-        "Mission: Roman Space Telescope"
-      ],
-      "date_added": "2026-12-08"
-    },
-    {
-      "title": "India and U.S. Conclude Talks on First Phase of Bilateral Trade Agreement",
-      "summary": "India and the U.S. completed three-day negotiations on the first phase of their Bilateral Trade Agreement. Further negotiations were prompted by shifting tariff conditions in the U.S. after initial agreement contours were finalized in February.",
-      "date": "December 8, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/india-us-wrap-up-three-day-talks-on-first-phase-of-trade-pact/article71770603.ece",
-      "importance": 4,
-      "keywords": [
-        "Agreement: Bilateral Trade Agreement",
-        "Country: India",
-        "Country: U.S."
-      ],
-      "date_added": "2026-12-08"
-    },
-    {
-      "title": "Telangana Secures ₹2.87 Lakh Crore Investment Proposals Across 53 Companies",
-      "summary": "Telangana has attracted ₹2.87 lakh crore in investment proposals from 53 companies, with data centres accounting for the largest share. Chief Minister A. Revanth Reddy led discussions with prospective investors.",
-      "date": "December 8, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/telangana-attracts-287-lakh-crore-investment-proposals-from-53-companies-largest-share-from-data-centre-infra/article71790518.ece",
-      "importance": 4,
-      "keywords": [
-        "State: Telangana",
-        "Amount: ₹2.87 lakh crore",
-        "Person: A. Revanth Reddy"
-      ],
-      "date_added": "2026-12-08"
-    },
-    {
-      "title": "Qatar, Pakistan, Türkiye, and Indonesia Sign Badr MoU for Defence-Industrial Cooperation",
-      "summary": "According to the Ministry of External Affairs, Qatar, Pakistan, Türkiye, and Indonesia signed the Badr Memorandum of Understanding in Doha on October 21. The pact establishes a framework for defence-industrial cooperation and joint production.",
-      "date": "December 8, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/pakistani-troops-said-to-have-been-deployed-in-yemen-mea-to-parliamentary-panel/article71790888.ece",
-      "importance": 4,
-      "keywords": [
-        "Agreement: Badr Memorandum of Understanding",
-        "Place: Doha",
-        "Organization: MEA"
-      ],
-      "date_added": "2026-12-08"
-    },
-    {
-      "title": "Telangana Health Alert Issued After Nipah Deaths in Jagtial District",
-      "summary": "Health authorities reported two Nipah-related deaths in Jagtial, Telangana, placing 428 contacts under observation. Officials advised the public to avoid palm toddy, bat-bitten or fallen fruits, and contact with sick animals.",
-      "date": "December 8, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece",
-      "importance": 4,
-      "keywords": [
-        "State: Telangana",
-        "Place: Jagtial",
-        "Disease: Nipah virus"
-      ],
-      "date_added": "2026-12-08"
-    },
-    {
-      "title": "Karnataka to Establish She Marts and Akka Cafes for Rural Women SHGs",
-      "summary": "Karnataka plans to set up She Marts with Akka Cafes inside to empower rural women. The initiative will provide dedicated spaces for marketing products made by rural self-help groups.",
-      "date": "December 8, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-plans-she-marts-with-akka-cafe-inside-to-empower-rural-women/article71790447.ece",
-      "importance": 4,
-      "keywords": [
-        "State: Karnataka",
-        "Scheme: She Marts",
-        "Scheme: Akka Cafe"
-      ],
-      "date_added": "2026-12-08"
-    },
-    {
-      "title": "Gukesh Wins Game 11 of World Chess Championship Against Sindarov",
-      "summary": "Chennai Grandmaster Gukesh defeated Sindarov with black pieces in Game 11 of the World Chess Championship. The victory in a rook-and-pawn endgame reduced his deficit to one point.",
-      "date": "December 8, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/gukesh-finds-the-winning-move/article71788870.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Gukesh",
-        "Tournament: World chess championship",
-        "Person: Sindarov"
-      ],
-      "date_added": "2026-12-08"
-    },
-    {
-      "title": "Wet Waste Composting Initiative Launched Under SBM-U 2.0 at Jammu Gurdwara",
-      "summary": "A wet waste composting initiative has been launched at a Gurdwara in Jammu under Swachh Bharat Mission-Urban 2.0 (SBM-U 2.0). The scheme is implemented by the Ministry of Housing and Urban Affairs (MoHUA).",
-      "date": "",
-      "category": "national",
-      "source": "pib",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347034",
-      "importance": 4,
-      "keywords": [
-        "Ministry: Ministry of Housing and Urban Affairs",
-        "Scheme: Swachh Bharat Mission-Urban 2.0",
-        "Place: Jammu"
-      ],
-      "date_added": "2026-12-08"
-    },
-    {
-      "title": "India Signs ₹650 Crore HAL Contract for Coast Guard Dornier Fleet Upgrade",
-      "summary": "India has signed a ₹650 crore contract with HAL to upgrade the Coast Guard Dornier fleet.",
-      "date": "December 9, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/india-signs-%e2%82%b9650-crore-hal-contract-to-upgrade-coast-guard-dornier-fleet/",
-      "importance": 5,
-      "keywords": [
-        "Organization: HAL",
-        "Agency: Coast Guard",
-        "Amount: ₹650 Crore"
-      ],
-      "date_added": "2026-12-09"
-    },
-    {
-      "title": "Esha Singh Named ISSF Woman Pistol Shooter of the Year",
-      "summary": "Indian shooter Esha Singh was named the ISSF woman pistol shooter of the year following her performance in 2026, which included two individual gold medals in the 25m pistol event at the ISSF World Cups in Munich and Hangzhou.",
-      "date": "December 8, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/esha-singh-is-issfs-woman-pistol-shooter-of-the-year/article71791373.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Esha Singh",
-        "Award: ISSF woman pistol shooter of the year",
-        "Sport: 25m pistol"
-      ],
-      "date_added": "2026-12-09"
-    },
-    {
-      "title": "Cabinet Approves Sagarmala 2.0 with Rs 8,872 Crore Outlay",
-      "summary": "The Union Cabinet approved Sagarmala 2.0 with a total financial outlay of Rs 8,872 crore for a 10-year period spanning FY 2026-27 to FY 2035-36.",
-      "date": "",
-      "category": "national",
-      "source": "pib",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347515",
-      "importance": 5,
-      "keywords": [
-        "Scheme: Sagarmala 2.0",
-        "Outlay: Rs 8,872 crore",
-        "Tenure: FY 2026-27 to FY 2035-36"
-      ],
-      "date_added": "2026-12-09"
-    },
-    {
-      "title": "Two New Freshwater Loach Species Discovered in Kerala's Western Ghats",
-      "summary": "Two new freshwater loach species have been discovered in the Western Ghats region of Kerala.",
-      "date": "December 9, 2026",
-      "category": "environment",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/two-new-freshwater-loaches-discovered-in-keralas-western-ghats/",
-      "importance": 4,
-      "keywords": [
-        "Species: Freshwater Loaches",
-        "Place: Western Ghats",
-        "State: Kerala"
-      ],
-      "date_added": "2026-12-09"
-    },
-    {
-      "title": "NaBFID and MIGA Sign $1 Billion Clean Energy Deal",
-      "summary": "NaBFID and MIGA have signed a deal worth $1 billion focused on clean energy.",
-      "date": "December 9, 2026",
-      "category": "economy",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/nabfid-and-miga-sign-1-billion-clean-energy-deal/",
-      "importance": 4,
-      "keywords": [
-        "Organization: NaBFID",
-        "Organization: MIGA",
-        "Amount: $1 Billion"
-      ],
-      "date_added": "2026-12-09"
-    },
-    {
-      "title": "BIS Selects TCS to Upgrade Manakonline Platform with AI",
-      "summary": "BIS has selected TCS to upgrade its Manakonline portal using AI technology.",
-      "date": "December 9, 2026",
-      "category": "science",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/bis-selects-tcs-to-upgrade-manakonline-with-ai/",
-      "importance": 4,
-      "keywords": [
-        "Organization: BIS",
-        "Company: TCS",
-        "Portal: Manakonline"
-      ],
-      "date_added": "2026-12-09"
-    },
-    {
-      "title": "Rohit Sharma Honoured at CEAT Cricket Rating Awards for 12,000 ODI Runs",
-      "summary": "Cricketer Rohit Sharma was recognised for reaching the 12,000-run mark in ODIs at the CEAT Cricket Rating Awards held in Mumbai.",
-      "date": "December 8, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/cricket/odi-world-cup-is-the-real-one-for-me-says-rohit-sharma/article71792687.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Rohit Sharma",
-        "Award: CEAT Cricket Rating Awards",
-        "Milestone: 12,000-run mark in ODIs"
-      ],
-      "date_added": "2026-12-09"
-    },
-    {
-      "title": "Cabinet Approves 59 km Railway Multitracking Project in West Bengal and Jharkhand",
-      "summary": "The Union Cabinet approved a multitracking project covering three districts across West Bengal and Jharkhand, which will expand the Indian Railways network by approximately 59 kilometres.",
-      "date": "",
-      "category": "national",
-      "source": "pib",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347517",
-      "importance": 4,
-      "keywords": [
-        "Place: West Bengal and Jharkhand",
-        "Organization: Indian Railways",
-        "Distance: 59 kilometres"
-      ],
-      "date_added": "2026-12-09"
-    },
-    {
-      "title": "Swan Goose Recorded for First Time in Gujarat",
-      "summary": "The Swan Goose has been recorded for the first time in the state of Gujarat.",
-      "date": "December 9, 2026",
-      "category": "environment",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/swan-goose-recorded-for-first-time-in-gujarat/",
-      "importance": 4,
-      "keywords": [
-        "Species: Swan Goose",
-        "State: Gujarat"
-      ],
-      "date_added": "2026-12-09"
-    },
-    {
-      "title": "New Coral Species Blastomussa Angularis Discovered in Lakshadweep",
-      "summary": "A new coral species named Blastomussa angularis has been discovered in Lakshadweep.",
-      "date": "December 9, 2026",
-      "category": "environment",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/blastomussa-angularis-new-coral-discovery-in-lakshadweep/",
-      "importance": 4,
-      "keywords": [
-        "Species: Blastomussa angularis",
-        "Place: Lakshadweep"
-      ],
-      "date_added": "2026-12-09"
-    },
-    {
       "title": "WCD Minister Annapurna Devi Launches MAITRI Portal for Cross-Border Parental Disputes",
       "summary": "Minister of Women and Child Development Annapurna Devi launched the MAITRI portal to assist children affected by cross-border parental disputes.",
       "date": "",
@@ -1007,6 +712,153 @@
         "Place: Nairobi"
       ],
       "date_added": "2026-12-14"
+    },
+    {
+      "title": "India and United States announce substantial conclusion of interim trade deal",
+      "summary": "India and the United States have announced the substantial conclusion of an interim trade deal. Prime Minister Narendra Modi described the agreement as important, stating that it creates new history for the relationship between the two nations.",
+      "date": "December 16, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
+      "importance": 5,
+      "keywords": [
+        "Country: India",
+        "Country: U.S.",
+        "Person: PM Modi"
+      ],
+      "date_added": "2026-12-16"
+    },
+    {
+      "title": "Veena exponent Jayanthi Kumaresh presented M.S. Subbulakshmi Award at Music Academy festival",
+      "summary": "Veena exponent Jayanthi Kumaresh was presented with the M.S. Subbulakshmi Award, instituted by The Hindu, during the 100th music festival of the Music Academy. Tamil Nadu Chief Minister Vijay presented the award.",
+      "date": "December 16, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inaugurates-100th-music-festival-of-music-academy/article71819254.ece",
+      "importance": 5,
+      "keywords": [
+        "Award: M.S. Subbulakshmi Award",
+        "Person: Jayanthi Kumaresh",
+        "Organisation: Music Academy"
+      ],
+      "date_added": "2026-12-16"
+    },
+    {
+      "title": "IAF to Induct Three Indigenous HTT-40 Trainer Aircraft on December 22",
+      "summary": "The Indian Air Force will induct three indigenous Hindustan Turbo Trainer-40 aircraft on December 22. Developed by Hindustan Aeronautics Limited, the aircraft is engineered to meet the basic training requirements of newly inducted IAF pilots.",
+      "date": "December 15, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/iaf-to-induct-three-indigenous-htt-40-trainer-aircraft-on-december-22/article71818640.ece",
+      "importance": 5,
+      "keywords": [
+        "Aircraft: Hindustan Turbo Trainer-40",
+        "Developer: Hindustan Aeronautics Limited",
+        "Organization: IAF"
+      ],
+      "date_added": "2026-12-16"
+    },
+    {
+      "title": "India, Australia, and Canada Agree on Action Plan for AI and Chip Design",
+      "summary": "Prime Minister Narendra Modi chaired the first leaders' summit of the Australia, Canada, India Technology and Innovation Partnership on the sidelines of the G20 Summit. The three nations agreed on a joint action plan focusing on artificial intelligence and chip design.",
+      "date": "December 15, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/india-australia-canada-agree-on-action-plan-for-ai-chip-design-pm-modi/article71819732.ece",
+      "importance": 5,
+      "keywords": [
+        "Partnership: Australia, Canada, India Technology and Innovation (ACITI) Partnership",
+        "Event: G20 Summit",
+        "Focus: AI, chip design"
+      ],
+      "date_added": "2026-12-16"
+    },
+    {
+      "title": "Amar Singh Devanda Sets New Asian 24-Hour Ultrarunning Record",
+      "summary": "Amar Singh Devanda has set a new Asian record in 24-hour ultrarunning.",
+      "date": "December 15, 2026",
+      "category": "sports",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/amar-singh-devanda-sets-asian-24-hour-ultrarunning-record/",
+      "importance": 5,
+      "keywords": [
+        "Person: Amar Singh Devanda",
+        "Record: Asian 24-Hour Ultrarunning Record"
+      ],
+      "date_added": "2026-12-16"
+    },
+    {
+      "title": "APEDA Launches BHARATI Phase II for Farmer Export Readiness",
+      "summary": "APEDA has launched BHARATI Phase II to support and enhance farmer export readiness.",
+      "date": "December 15, 2026",
+      "category": "national",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/apeda-launches-bharati-phase-ii-for-farmer-export-readiness/",
+      "importance": 5,
+      "keywords": [
+        "Organization: APEDA",
+        "Scheme: BHARATI Phase II"
+      ],
+      "date_added": "2026-12-16"
+    },
+    {
+      "title": "India Opens Commercial-Scale Rare-Earth Magnet Plant",
+      "summary": "India has inaugurated a commercial-scale rare-earth magnet manufacturing facility.",
+      "date": "December 15, 2026",
+      "category": "science",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/india-opens-commercial-scale-rare-earth-magnet-plant/",
+      "importance": 5,
+      "keywords": [
+        "Country: India",
+        "Facility: Commercial-Scale Rare-Earth Magnet Plant"
+      ],
+      "date_added": "2026-12-16"
+    },
+    {
+      "title": "HAL Light Utility Helicopter Completes High-Altitude Trials in Ladakh",
+      "summary": "HAL's Light Utility Helicopter has completed high-altitude trials in Ladakh.",
+      "date": "December 15, 2026",
+      "category": "national",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/hals-light-utility-helicopter-completes-high-altitude-trials-in-ladakh/",
+      "importance": 4,
+      "keywords": [
+        "Organization: HAL",
+        "Aircraft: Light Utility Helicopter",
+        "Place: Ladakh"
+      ],
+      "date_added": "2026-12-16"
+    },
+    {
+      "title": "ADB and AU Small Finance Bank Sign $200-Million Financing Deal",
+      "summary": "ADB and AU Small Finance Bank have signed a $200-million financing deal.",
+      "date": "December 15, 2026",
+      "category": "economy",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/adb-and-au-small-finance-bank-sign-200-million-financing-deal/",
+      "importance": 4,
+      "keywords": [
+        "Organization: ADB",
+        "Bank: AU Small Finance Bank",
+        "Amount: $200-million"
+      ],
+      "date_added": "2026-12-16"
+    },
+    {
+      "title": "Wockhardt Launches Zaynich Antibiotic in India",
+      "summary": "Wockhardt has launched the Zaynich antibiotic in India.",
+      "date": "December 15, 2026",
+      "category": "science",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/wockhardt-launches-zaynich-antibiotic-in-india/",
+      "importance": 4,
+      "keywords": [
+        "Company: Wockhardt",
+        "Drug: Zaynich",
+        "Place: India"
+      ],
+      "date_added": "2026-12-16"
     }
   ]
 }
