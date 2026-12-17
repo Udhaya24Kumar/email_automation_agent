@@ -1,153 +1,6 @@
 {
   "items": [
     {
-      "title": "WCD Minister Annapurna Devi Launches MAITRI Portal for Cross-Border Parental Disputes",
-      "summary": "Minister of Women and Child Development Annapurna Devi launched the MAITRI portal to assist children affected by cross-border parental disputes.",
-      "date": "",
-      "category": "national",
-      "source": "pib",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347923",
-      "importance": 5,
-      "keywords": [
-        "Minister: Annapurna Devi",
-        "Portal: MAITRI portal",
-        "Ministry: Ministry of Women and Child Development"
-      ],
-      "date_added": "2026-12-10"
-    },
-    {
-      "title": "Union Cabinet Approves Sagarmala 2.0 Scheme With Outlay of ₹8,872.85 Crore",
-      "summary": "The Union Cabinet has approved the Sagarmala 2.0 scheme with a total financial outlay of ₹8,872.85 crore.",
-      "date": "December 10, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/cabinet-approves-sagarmala-2-0-with-%e2%82%b98872-85-crore-outlay/",
-      "importance": 5,
-      "keywords": [
-        "Scheme: Sagarmala 2.0",
-        "Outlay: ₹8,872.85-Crore"
-      ],
-      "date_added": "2026-12-10"
-    },
-    {
-      "title": "Andhra Pradesh Cabinet Approves Proposals for Bay Tech City and Advocates Protection Bill",
-      "summary": "The Andhra Pradesh Cabinet has approved proposals for the Bay Tech City in Vizag and licensing for MSMEs within three days. The Cabinet also approved the draft Andhra Pradesh Advocates Protection Bill-2026 to protect advocates, their family members, and property from attacks.",
-      "date": "December 10, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/proposals-for-bay-tech-city-in-vizag-licences-in-three-days-for-msmes-get-ap-cabinet-nod/article71799479.ece",
-      "importance": 4,
-      "keywords": [
-        "Place: Vizag",
-        "State: Andhra Pradesh",
-        "Bill: Andhra Pradesh Advocates Protection Bill-2026"
-      ],
-      "date_added": "2026-12-10"
-    },
-    {
-      "title": "WFI Suspends Vinesh Phogat for Six Months Over Paris Olympics Disqualification",
-      "summary": "The WFI has suspended wrestler Vinesh Phogat for six months following her disqualification at the Paris Olympics. The action was initiated prior to the Senior Open Ranking event held in Nandini Nagar, Uttar Pradesh, blocking her return to competitive action.",
-      "date": "December 10, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/vinesh-phogat-handed-six-month-suspension/article71799071.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Vinesh Phogat",
-        "Organization: WFI",
-        "Place: Nandini Nagar"
-      ],
-      "date_added": "2026-12-10"
-    },
-    {
-      "title": "India and UK Hold 14th Economic and Financial Dialogue in New Delhi",
-      "summary": "India and the United Kingdom hosted the 14th Economic and Financial Dialogue (EFD) in New Delhi.",
-      "date": "",
-      "category": "economy",
-      "source": "pib",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348021",
-      "importance": 4,
-      "keywords": [
-        "Event: 14th Economic and Financial Dialogue",
-        "Place: New Delhi",
-        "Country: United Kingdom"
-      ],
-      "date_added": "2026-12-10"
-    },
-    {
-      "title": "NLMC Facilitates Over Rs 1,166 Crore Transactions for MTNL Properties",
-      "summary": "The National Land Monetization Corporation facilitated financial transactions exceeding Rs 1,166 crore for three Mahanagar Telephone Nigam Limited properties in New Delhi.",
-      "date": "",
-      "category": "economy",
-      "source": "pib",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347839",
-      "importance": 4,
-      "keywords": [
-        "Organization: National Land Monetization Corporation",
-        "Organization: Mahanagar Telephone Nigam Limited",
-        "Place: New Delhi"
-      ],
-      "date_added": "2026-12-10"
-    },
-    {
-      "title": "Panchayati Raj Ministry Organises Workshop on 16th Finance Commission Recommendations",
-      "summary": "The Ministry of Panchayati Raj organized its second regional workshop in Kolkata to help implement the 16th Finance Commission's recommendations for rural local bodies.",
-      "date": "",
-      "category": "national",
-      "source": "pib",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347945",
-      "importance": 4,
-      "keywords": [
-        "Ministry: Ministry of Panchayati Raj",
-        "Place: Kolkata",
-        "Commission: 16th Finance Commission"
-      ],
-      "date_added": "2026-12-10"
-    },
-    {
-      "title": "Indian Railways Approves LTT Coaching Terminus Development in Mumbai for Rs 468 Crore",
-      "summary": "Indian Railways has approved the development of the LTT Coaching Terminus in Mumbai at an estimated cost of Rs 468 crore.",
-      "date": "",
-      "category": "national",
-      "source": "pib",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347931",
-      "importance": 4,
-      "keywords": [
-        "Place: Mumbai",
-        "Project: LTT Coaching Terminus",
-        "Organisation: Indian Railways"
-      ],
-      "date_added": "2026-12-10"
-    },
-    {
-      "title": "Union Cabinet Approves India-Myanmar Coastal Shipping Agreement",
-      "summary": "The Union Cabinet has approved a coastal shipping agreement between India and Myanmar.",
-      "date": "December 10, 2026",
-      "category": "international",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/cabinet-approves-india-myanmar-coastal-shipping-agreement/",
-      "importance": 4,
-      "keywords": [
-        "Agreement: Coastal Shipping Agreement",
-        "Countries: India-Myanmar"
-      ],
-      "date_added": "2026-12-10"
-    },
-    {
-      "title": "Coal India Secures 975-MW Solar Power Project in Rajasthan",
-      "summary": "Coal India has won a 975-MW solar project in Rajasthan.",
-      "date": "December 10, 2026",
-      "category": "economy",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/coal-india-wins-975-mw-solar-project-in-rajasthan/",
-      "importance": 4,
-      "keywords": [
-        "Organization: Coal India",
-        "Place: Rajasthan"
-      ],
-      "date_added": "2026-12-10"
-    },
-    {
       "title": "Gadi Eisenkot Appointed Prime Minister of Israel, Replacing Benjamin Netanyahu",
       "summary": "Gadi Eisenkot took oath as Israel’s new Prime Minister after the parliament approved his government. In the vote, 58 lawmakers voted in favour and 50 against, ousting Benjamin Netanyahu.",
       "date": "December 11, 2026",
@@ -1007,6 +860,155 @@
         "Person: Rishabh Pant"
       ],
       "date_added": "2026-12-16"
+    },
+    {
+      "title": "India Signs Free Trade Agreement With European Union",
+      "summary": "India and the European Union have signed a historic Free Trade Agreement (FTA). Described by European Commission President Ursula von der Leyen as the \"mother of all deals\", the trade agreement will bring together approximately two billion people and a quarter of global GDP.",
+      "date": "December 17, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
+      "importance": 5,
+      "keywords": [
+        "Agreement: India-EU FTA",
+        "Person: Ursula von der Leyen",
+        "Organization: European Commission"
+      ],
+      "date_added": "2026-12-17"
+    },
+    {
+      "title": "India-EU FTA to Grant Immediate Duty-Free Access to 90.7% of Indian Exports",
+      "summary": "The India-EU Free Trade Agreement will immediately eliminate duties on 90.7% of the value of Indian exports to the European Union. In return, duties will be removed on 30% of the value of EU exports to India.",
+      "date": "December 16, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/business/Economy/several-labour-surplus-indian-sectors-to-see-immediate-duty-free-access-under-eu-fta/article71823355.ece",
+      "importance": 5,
+      "keywords": [
+        "Agreement: India-EU FTA",
+        "Organization: EU",
+        "Place: India"
+      ],
+      "date_added": "2026-12-17"
+    },
+    {
+      "title": "India signs Free Trade Agreement with European Union and joins Horizon Europe programme",
+      "summary": "India signed a Free Trade Agreement with the European Union, a deal covering approximately two billion people and a quarter of global GDP. Additionally, India joined the €93.5 billion Horizon Europe programme.",
+      "date": "December 17, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+      "importance": 5,
+      "keywords": [
+        "Organisation: European Union",
+        "Programme: Horizon Europe"
+      ],
+      "date_added": "2026-12-17"
+    },
+    {
+      "title": "Siddharth Joon and Matheesha Pathirana set record bids at IPL 2027 mini-auction",
+      "summary": "Siddharth Joon became the most expensive uncapped player in IPL history after being signed by LSG for ₹19.75 crore. Meanwhile, Matheesha Pathirana received the highest bid in IPL history as Mumbai Indians acquired him for ₹28 crore.",
+      "date": "December 16, 2026",
+      "category": "sports",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sport/cricket/indian-premier-league-2027-mini-auction-live-updates-december-16-2026/article71820743.ece",
+      "importance": 4,
+      "keywords": [
+        "Person: Siddharth Joon",
+        "Person: Matheesha Pathirana",
+        "Team: LSG",
+        "Team: Mumbai Indians"
+      ],
+      "date_added": "2026-12-17"
+    },
+    {
+      "title": "IAF Airlifts Zorawar Light Tank to Leh for High-Altitude Testing",
+      "summary": "The Indian Air Force has airlifted the Zorawar Light Tank to Leh for high-altitude testing.",
+      "date": "December 17, 2026",
+      "category": "national",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/iaf-airlifts-zorawar-light-tank-to-leh-for-high-altitude-testing/",
+      "importance": 4,
+      "keywords": [
+        "Equipment: Zorawar Light Tank",
+        "Organization: IAF",
+        "Place: Leh"
+      ],
+      "date_added": "2026-12-17"
+    },
+    {
+      "title": "Kerala High Court Invites Applications From Persons With Benchmark Disabilities for Civil Judge Posts",
+      "summary": "The Kerala High Court has invited applications from persons with benchmark disabilities, including acid attack survivors and individuals with dwarfism or cerebral palsy, for the posts of junior civil judges. The drive aims to fill backlog vacancies from 1996 to 2023.",
+      "date": "December 17, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/persons-with-benchmark-disabilities-can-now-become-civil-judges-in-keralam/article71821253.ece",
+      "importance": 4,
+      "keywords": [
+        "Court: Kerala High Court",
+        "Post: Junior Civil Judge",
+        "Beneficiaries: Acid attack survivors, dwarfism, cerebral palsy"
+      ],
+      "date_added": "2026-12-17"
+    },
+    {
+      "title": "Supreme Court Sets April 30, 2027 Final Deadline for Maharashtra Local Body Elections",
+      "summary": "A three-judge Supreme Court Bench headed by Chief Justice of India Surya Kant extended the deadline for conducting local body elections in Maharashtra to April 30, 2027. The court specified that this extension would be the final one.",
+      "date": "December 17, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/supreme-court-asks-maharashtra-to-complete-local-body-polls-by-april-30-next-year/article71823384.ece",
+      "importance": 4,
+      "keywords": [
+        "Person: Chief Justice of India Surya Kant",
+        "State: Maharashtra",
+        "Deadline: April 30, 2027"
+      ],
+      "date_added": "2026-12-17"
+    },
+    {
+      "title": "India and U.S. Announce Substantial Conclusion of Trade Negotiations",
+      "summary": "India and the United States issued a joint statement on December 14, announcing the substantial conclusion of their trade negotiations.",
+      "date": "December 16, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece",
+      "importance": 4,
+      "keywords": [
+        "Place: India",
+        "Place: U.S.",
+        "Date: December 14"
+      ],
+      "date_added": "2026-12-17"
+    },
+    {
+      "title": "FIH expects hockey retention for 2032 Olympics as nine sports undergo review",
+      "summary": "The FIH expressed confidence that hockey will be retained for the 2032 Olympics. Field hockey is currently among nine incumbent sports whose inclusion is being reviewed, alongside BMX racing, equestrian disciplines, golf, modern pentathlon, open-water swimming, and water polo.",
+      "date": "December 16, 2026",
+      "category": "sports",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sport/hockey/confident-that-hockey-will-be-retained-for-2032-olympics-fih/article71821364.ece",
+      "importance": 4,
+      "keywords": [
+        "Organization: FIH",
+        "Event: 2032 Olympics",
+        "Sport: field hockey"
+      ],
+      "date_added": "2026-12-17"
+    },
+    {
+      "title": "CSIR-CRRI Wins National Project Excellence Award for ECOFIX Technology",
+      "summary": "CSIR-CRRI has won the National Project Excellence Award for its ECOFIX Technology.",
+      "date": "December 17, 2026",
+      "category": "awards",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/csir-crri-wins-national-project-excellence-award-for-ecofix-technology/",
+      "importance": 4,
+      "keywords": [
+        "Organization: CSIR-CRRI",
+        "Award: National Project Excellence Award"
+      ],
+      "date_added": "2026-12-17"
     }
   ]
 }
