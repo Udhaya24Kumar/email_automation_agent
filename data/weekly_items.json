@@ -1,151 +1,6 @@
 {
   "items": [
     {
-      "title": "Gadi Eisenkot Appointed Prime Minister of Israel, Replacing Benjamin Netanyahu",
-      "summary": "Gadi Eisenkot took oath as Israel’s new Prime Minister after the parliament approved his government. In the vote, 58 lawmakers voted in favour and 50 against, ousting Benjamin Netanyahu.",
-      "date": "December 11, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Gadi Eisenkot",
-        "Office: Prime Minister of Israel",
-        "Person: Benjamin Netanyahu"
-      ],
-      "date_added": "2026-12-11"
-    },
-    {
-      "title": "Gadi Eisenkot becomes Prime Minister of Israel, succeeding Benjamin Netanyahu",
-      "summary": "Gadi Eisenkot, leader of the centrist Yashar party and former IDF chief, has become Israel's Prime Minister, replacing long-serving leader Benjamin Netanyahu.",
-      "date": "December 11, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Gadi Eisenkot",
-        "Office: Prime Minister of Israel",
-        "Political Party: Yashar party"
-      ],
-      "date_added": "2026-12-11"
-    },
-    {
-      "title": "Sindarov Defeats Gukesh to Become 19th World Chess Champion",
-      "summary": "Twenty-one-year-old Sindarov became the 19th World Champion after defeating Gukesh with a game to spare. The match was the youngest-ever battle for the world chess title.",
-      "date": "December 11, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/sindarov-the-new-monarch-on-the-chess-throne/article71801495.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Sindarov",
-        "Person: Gukesh",
-        "Sport: Chess"
-      ],
-      "date_added": "2026-12-11"
-    },
-    {
-      "title": "Sindarov Becomes 19th World Chess Champion After Game 13 Draw Against Gukesh",
-      "summary": "Sindarov became the 19th World Chess Champion after drawing Game 13 against Gukesh to secure the required half point.",
-      "date": "December 11, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/gukesh-vs-sinarov-world-chess-championship-game-13-live-updates/article71799994.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Sindarov",
-        "Person: Gukesh",
-        "Event: World Chess Championship"
-      ],
-      "date_added": "2026-12-11"
-    },
-    {
-      "title": "India and ADB Sign Over $366 Million Loan Agreements for Regional Development",
-      "summary": "The Government of India and the Asian Development Bank signed three loan agreements totaling over $366 million. The funds will support development projects in Karnataka, Nagaland, and Sikkim.",
-      "date": "",
-      "category": "economy",
-      "source": "pib",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348438",
-      "importance": 5,
-      "keywords": [
-        "Organization: ADB",
-        "Amount: Over $366 million",
-        "Place: Karnataka, Nagaland and Sikkim"
-      ],
-      "date_added": "2026-12-11"
-    },
-    {
-      "title": "Gadi Eisenkot Appointed as Prime Minister of Israel",
-      "summary": "Gadi Eisenkot has taken office as the Prime Minister of Israel.",
-      "date": "December 11, 2026",
-      "category": "international",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/gadi-eisenkot-becomes-israels-prime-minister/",
-      "importance": 5,
-      "keywords": [
-        "Person: Gadi Eisenkot",
-        "Place: Israel"
-      ],
-      "date_added": "2026-12-11"
-    },
-    {
-      "title": "Matsya 6000 Reaches Depth of 503 Metres in Bay of Bengal Trials",
-      "summary": "The Matsya 6000 deep-ocean vehicle successfully reached a depth of 503 metres during trials in the Bay of Bengal.",
-      "date": "December 11, 2026",
-      "category": "science",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/matsya-6000-reaches-503-metres-in-bay-of-bengal-trials/",
-      "importance": 5,
-      "keywords": [
-        "Vessel: Matsya 6000",
-        "Place: Bay of Bengal"
-      ],
-      "date_added": "2026-12-11"
-    },
-    {
-      "title": "Fifty Percent of Indian States Ratify Constitution 132nd Amendment Bill",
-      "summary": "Half of the Indian states have ratified the Constitution (132nd Amendment) Bill.",
-      "date": "December 11, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/50-of-indian-states-ratify-constitution-132nd-amendment-bill/",
-      "importance": 5,
-      "keywords": [
-        "Bill: Constitution (132nd Amendment) Bill",
-        "Place: Indian"
-      ],
-      "date_added": "2026-12-11"
-    },
-    {
-      "title": "Sindarov Wins 19th Undisputed World Chess Championship",
-      "summary": "Sindarov won the 19th Undisputed World Chess Championship.",
-      "date": "December 11, 2026",
-      "category": "sports",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/sindarov-wins-19th-undisputed-world-chess-championship/",
-      "importance": 5,
-      "keywords": [
-        "Person: Sindarov",
-        "Tournament: 19th Undisputed World Chess Championship"
-      ],
-      "date_added": "2026-12-11"
-    },
-    {
-      "title": "UP Announces CM Kamal Yojana Offering Financial Grants to 3 Crore Women",
-      "summary": "The Uttar Pradesh Chief Minister announced the CM Kamal Yojana, under which three crore women will receive financial grants. Beneficiaries will get an initial grant of ₹10,000, a total grant of ₹20,000, and an interest-free loan of up to ₹10 lakh.",
-      "date": "December 11, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/20000-interest-free-loans-yogis-gift-to-three-crore-women-voters-ahead-of-uttar-pradesh-polls/article71803865.ece",
-      "importance": 5,
-      "keywords": [
-        "Scheme: CM Kamal Yojana",
-        "State: Uttar Pradesh"
-      ],
-      "date_added": "2026-12-11"
-    },
-    {
       "title": "Union Home Minister Amit Shah Presents President's Colour to Bihar Police in Patna",
       "summary": "Union Home and Cooperation Minister Amit Shah presented the President's Colour to the Bihar Police in Patna.",
       "date": "",
@@ -1009,6 +864,158 @@
         "Award: National Project Excellence Award"
       ],
       "date_added": "2026-12-17"
+    },
+    {
+      "title": "Indian Coast Guard Inducts Second Indigenous Pollution Control Vessel 'Samudra Prachet'",
+      "summary": "The Indian Coast Guard has inducted 'Samudra Prachet', its second indigenous pollution control vessel. The vessel will be based in Chennai to enhance marine pollution response capabilities along India's eastern seaboard.",
+      "date": "December 18, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/indian-coast-guard-inducts-second-indigenous-pollution-control-vessel-samudra-prachet/article71829738.ece",
+      "importance": 5,
+      "keywords": [
+        "Organisation: Indian Coast Guard",
+        "Vessel: Samudra Prachet",
+        "Place: Chennai"
+      ],
+      "date_added": "2026-12-18"
+    },
+    {
+      "title": "India Signs Landmark Trade Agreements With European Union, Canada, and United States",
+      "summary": "Three landmark trade agreements were signed between December 12 and 16, connecting India with the 27-member European Union, Canada, and the United States. Prime Minister Narendra Modi noted these deals will propel the national economy to new heights.",
+      "date": "December 18, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/three-trade-deals-will-propel-economy-to-new-heights-says-pm-modi/article71829675.ece",
+      "importance": 5,
+      "keywords": [
+        "Organization: European Union",
+        "Country: Canada",
+        "Country: U.S."
+      ],
+      "date_added": "2026-12-18"
+    },
+    {
+      "title": "India and European Union Sign Trade Pact Slashing Tariffs on Exports",
+      "summary": "During PM Modi's tour to Belgium, India and the European Union signed a landmark trade pact set to slash tariffs on 99% of Indian exports to the EU and over 96% of EU shipments to India.",
+      "date": "December 17, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/pm-modi-departs-for-delhi-after-concluding-four-nation-tour/article71827809.ece",
+      "importance": 5,
+      "keywords": [
+        "Agreement: India-EU Trade Pact",
+        "Organisation: European Union",
+        "Place: Belgium"
+      ],
+      "date_added": "2026-12-18"
+    },
+    {
+      "title": "NCST Flags Slow Progress of Eklavya Model Residential Schools in Meghalaya",
+      "summary": "National Commission for Scheduled Tribes member Jatothu Hussain raised concerns over the slow progress of Eklavya Model Residential Schools in Meghalaya. Only four of the 38 sanctioned residential school projects have been completed in the state over the last eight years.",
+      "date": "December 18, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/meghalaya/tribal-panel-flags-slow-progress-lack-of-electricity-in-over-800-eklavya-schools-in-meghalaya/article71829877.ece",
+      "importance": 4,
+      "keywords": [
+        "Organisation: NCST",
+        "Scheme: Eklavya Model Residential Schools",
+        "Place: Meghalaya",
+        "Person: Jatothu Hussain"
+      ],
+      "date_added": "2026-12-18"
+    },
+    {
+      "title": "Indian Men's Squash Team Reaches World Team Squash Semifinals to Guarantee Medal",
+      "summary": "The Indian men's squash team assured itself of a medal by reaching the semifinals at the World Team Squash championship. Ramit Tandon and Abhay Singh secured victories in the quarterfinals against fourth-seeded Switzerland.",
+      "date": "December 17, 2026",
+      "category": "sports",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sport/world-team-squash-indian-men-reach-semifinals-assured-of-medal/article71827729.ece",
+      "importance": 4,
+      "keywords": [
+        "Sport: Squash",
+        "Tournament: World team squash",
+        "Player: Ramit Tandon",
+        "Player: Abhay Singh"
+      ],
+      "date_added": "2026-12-18"
+    },
+    {
+      "title": "Union Law Ministry Abolishes 32 Fast Track Courts in Keralam Following Revised Pendency Ratio",
+      "summary": "The Union Law Ministry revised the Fast Track Court allocation ratio from one court per 100 pending cases to one per 600 pending cases. Consequently, 32 Fast Track Courts trying rape and POCSO cases were abolished in Keralam after pendencies dropped to 6,352.",
+      "date": "December 18, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/centre-abolishes-32-fast-track-courts-trying-rape-and-pocso-cases-in-keralam/article71827099.ece",
+      "importance": 4,
+      "keywords": [
+        "Ministry: Union Law Ministry",
+        "Place: Keralam",
+        "Program: FTC programme"
+      ],
+      "date_added": "2026-12-18"
+    },
+    {
+      "title": "Supreme Court Directs Bar Council of India to Consider Menstrual Leave Policy for Law Students",
+      "summary": "The Supreme Court asked the Bar Council of India to consider framing a menstrual leave policy for law students. The observation came during an appeal by an LL.M. student barred from examinations at Maharashtra National Law University due to short attendance.",
+      "date": "December 18, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/supreme-court-asks-bar-council-of-india-to-consider-menstrual-leave-policy-for-law-students/article71828079.ece",
+      "importance": 4,
+      "keywords": [
+        "Organization: Supreme Court",
+        "Organization: Bar Council of India",
+        "Institution: Maharashtra National Law University"
+      ],
+      "date_added": "2026-12-18"
+    },
+    {
+      "title": "President Murmu to inaugurate 53rd Rashtriya Bal Vaigyanik Pardarshini 2026 in Puducherry",
+      "summary": "President Droupadi Murmu will inaugurate the 53rd National-level Science Exhibition, Rashtriya Bal Vaigyanik Pardarshini 2026, at the Old Port Ground in Puducherry.",
+      "date": "December 18, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/cities/puducherry/president-droupadi-murmu-arrives-in-puducherry-on-a-two-day-visit/article71827106.ece",
+      "importance": 4,
+      "keywords": [
+        "Event: 53rd Rashtriya Bal Vaigyanik Pardarshini 2026",
+        "Place: Puducherry",
+        "Person: Droupadi Murmu"
+      ],
+      "date_added": "2026-12-18"
+    },
+    {
+      "title": "Doral Declaration Announced Without Consensus at G20 Miami Summit",
+      "summary": "The Doral Declaration was announced at the G20 summit in Miami without consensus after Brazil refused to endorse it. The document prioritises energy and market forces while skipping critical areas such as peace, conflict resolution, climate change, and artificial intelligence.",
+      "date": "December 18, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece",
+      "importance": 4,
+      "keywords": [
+        "Declaration: Doral Declaration",
+        "Summit: G20 Miami summit",
+        "Country: Brazil"
+      ],
+      "date_added": "2026-12-18"
+    },
+    {
+      "title": "RBI Panel Recommends 2029 Deadline for Banks to Adopt Post-Quantum Cryptography",
+      "summary": "An RBI report has called on banks to adopt post-quantum cryptography by 2029 to guard against quantum computing threats. Meanwhile, the Controller of Certifying Authorities directed that new electronic signature certificates use longer keys.",
+      "date": "December 17, 2026",
+      "category": "science",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece",
+      "importance": 4,
+      "keywords": [
+        "Organisation: Reserve Bank of India",
+        "Target Year: 2029",
+        "Authority: Controller of Certifying Authorities"
+      ],
+      "date_added": "2026-12-18"
     }
   ]
 }
