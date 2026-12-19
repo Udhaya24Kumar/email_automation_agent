@@ -1,156 +1,6 @@
 {
   "items": [
     {
-      "title": "Union Home Minister Amit Shah Presents President's Colour to Bihar Police in Patna",
-      "summary": "Union Home and Cooperation Minister Amit Shah presented the President's Colour to the Bihar Police in Patna.",
-      "date": "",
-      "category": "national",
-      "source": "pib",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348810",
-      "importance": 5,
-      "keywords": [
-        "Award: President's Colour",
-        "Recipient: Bihar Police",
-        "Person: Amit Shah",
-        "Place: Patna"
-      ],
-      "date_added": "2026-12-12"
-    },
-    {
-      "title": "UNWTO Recognizes Dholavira as Best Tourism Village 2026",
-      "summary": "The United Nations World Tourism Organization (UNWTO) has named Dholavira as the 'Best Tourism Village 2026'. Prime Minister Narendra Modi expressed delight over the international recognition granted to the site.",
-      "date": "",
-      "category": "national",
-      "source": "pib",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348747",
-      "importance": 5,
-      "keywords": [
-        "Place: Dholavira",
-        "Organization: UNWTO",
-        "Award: Best Tourism Village 2026"
-      ],
-      "date_added": "2026-12-12"
-    },
-    {
-      "title": "NABARD and AIIB Sign $200 Million Climate Loan Agreement",
-      "summary": "NABARD and AIIB have signed a $200 million climate loan agreement.",
-      "date": "December 12, 2026",
-      "category": "economy",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/nabard-and-aiib-sign-200-million-climate-loan/",
-      "importance": 5,
-      "keywords": [
-        "Organization: NABARD",
-        "Organization: AIIB"
-      ],
-      "date_added": "2026-12-12"
-    },
-    {
-      "title": "IRFC Declared India's 15th Maharatna CPSE",
-      "summary": "IRFC has officially become India's 15th Maharatna CPSE.",
-      "date": "December 12, 2026",
-      "category": "economy",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/irfc-becomes-indias-15th-maharatna-cpse/",
-      "importance": 5,
-      "keywords": [
-        "Organization: IRFC",
-        "Status: 15th Maharatna CPSE"
-      ],
-      "date_added": "2026-12-12"
-    },
-    {
-      "title": "President Assents to Bills for Delimitation to Implement Women's Reservation Law",
-      "summary": "President Droupadi Murmu has given assent to bills enabling fresh delimitation to implement the women's reservation law. The constitutional amendment provides the legal framework for redrawing parliamentary and Assembly constituencies to operationalise women's reservation and facilitate the expansion of legislatures.",
-      "date": "December 12, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/president-murmu-gives-assent-to-delimitation-bills/article71807725.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Droupadi Murmu",
-        "Legislation: Women's reservation law"
-      ],
-      "date_added": "2026-12-12"
-    },
-    {
-      "title": "Gadi Eisenkot leads 38th Israeli government; Liran Avisar Ben Horin slated as finance minister",
-      "summary": "Gadi Eisenkot has taken over leadership of the 38th Israeli government after ousting Benjamin Netanyahu. Liran Avisar Ben Horin is set to become Israel's first female finance minister.",
-      "date": "December 12, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/international/gadi-eisenkotisraelprime-minister-whoare-ministers-in-new-government/article71803014.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Gadi Eisenkot",
-        "Office: Prime Minister of Israel",
-        "Person: Liran Avisar Ben Horin",
-        "Office: Finance Minister of Israel"
-      ],
-      "date_added": "2026-12-12"
-    },
-    {
-      "title": "India and Kenya hold 5th Joint Defence Cooperation Committee meeting in New Delhi",
-      "summary": "The 5th meeting of the India–Kenya Joint Defence Cooperation Committee took place in New Delhi on December 10–11. The Ministry of Defence stated that the two nations reviewed bilateral defence cooperation and explored industrial partnerships.",
-      "date": "December 11, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/india-kenya-review-defence-cooperation-explore-industrial-partnerships/article71804877.ece",
-      "importance": 4,
-      "keywords": [
-        "Event: 5th India–Kenya Joint Defence Cooperation Committee meeting",
-        "Place: New Delhi",
-        "Ministry: Ministry of Defence",
-        "Country: Kenya"
-      ],
-      "date_added": "2026-12-12"
-    },
-    {
-      "title": "Naomi Whitehead Becomes World's Oldest Person Following Death of Ethel Caterham",
-      "summary": "Following the death of 117-year-old Ethel Caterham, 116-year-old Naomi Whitehead has become the world's oldest living person. Whitehead, who resides in Greenville, Pennsylvania, is the first American to hold the title in a decade.",
-      "date": "December 12, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/international/worlds-oldest-person-ethel-caterham-dies-at-117-researchers/article71806760.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Ethel Caterham",
-        "Person: Naomi Whitehead",
-        "Place: Greenville, Pennsylvania"
-      ],
-      "date_added": "2026-12-12"
-    },
-    {
-      "title": "Anthony Joshua Defeats Tyson Fury to Claim Heavyweight World Championship for Third Time",
-      "summary": "Anthony Joshua defeated Tyson Fury to become a three-time heavyweight champion. The fight witnessed referee Howard Foster pausing action in the eighth round to urge both boxers to engage.",
-      "date": "December 12, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/anthony-joshua-beats-rival-tyson-fury-in-lacklustre-bout-to-become-3-time-heavyweight-champion/article71807247.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Anthony Joshua",
-        "Person: Tyson Fury",
-        "Record: 3-time heavyweight champion"
-      ],
-      "date_added": "2026-12-12"
-    },
-    {
-      "title": "Amit Shah Lays Foundation for Raiyam and Sakri Cooperative Sugar Mills in Bihar",
-      "summary": "Union Home and Cooperation Minister Amit Shah laid the foundation stone for the Raiyam and Sakri cooperative sugar mills in Darbhanga, Bihar. He also launched multiple development initiatives within the cooperative sector.",
-      "date": "",
-      "category": "economy",
-      "source": "pib",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348849",
-      "importance": 4,
-      "keywords": [
-        "Person: Amit Shah",
-        "Place: Darbhanga, Bihar",
-        "Facility: Raiyam and Sakri cooperative sugar mills"
-      ],
-      "date_added": "2026-12-12"
-    },
-    {
       "title": "Rajnath Inaugurates ₹500-Crore Military Drone Hub at IIT Kanpur",
       "summary": "Rajnath inaugurated a ₹500-crore military drone hub at IIT Kanpur. The initiative is aimed at strengthening India's self-reliance in unmanned systems and critical defence technologies.",
       "date": "December 13, 2026",
@@ -1016,6 +866,148 @@
         "Authority: Controller of Certifying Authorities"
       ],
       "date_added": "2026-12-18"
+    },
+    {
+      "title": "Indian Air Force to Accept LCA Tejas Mk1A Jets with Concessions",
+      "summary": "The Indian Air Force is set to accept Light Combat Aircraft Tejas Mk1A jets with concessions to avoid further induction delays. Aircraft manufacturer HAL has 25 airframes ready while remaining technical and certification requirements are addressed by authorities.",
+      "date": "December 19, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/indian-air-force-set-to-accept-lca-tejas-mk1a-jets-with-concessions-hal-has-25-airframes-ready/article71832590.ece",
+      "importance": 5,
+      "keywords": [
+        "Force: Indian Air Force",
+        "Aircraft: LCA Tejas Mk1A",
+        "Organization: HAL"
+      ],
+      "date_added": "2026-12-19"
+    },
+    {
+      "title": "Ministry of AYUSH Sets December 21 as Annual Siddha Day",
+      "summary": "The Ministry of AYUSH has officially designated December 21 as Annual Siddha Day.",
+      "date": "December 19, 2026",
+      "category": "national",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/ministry-of-ayush-sets-december-21-as-annual-siddha-day/",
+      "importance": 5,
+      "keywords": [
+        "Ministry: Ministry of AYUSH",
+        "Important Day: Annual Siddha Day (December 21)"
+      ],
+      "date_added": "2026-12-19"
+    },
+    {
+      "title": "India to Allow 15 EU Bank Branches Over Four Years Under FTA",
+      "summary": "India will allow 15 European Union bank branches to operate in the country over four years under a Free Trade Agreement. In return, Indian payment firms can enter Europe, leveraging India's UPI strength.",
+      "date": "December 19, 2026",
+      "category": "economy",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece",
+      "importance": 5,
+      "keywords": [
+        "Organization: European Union",
+        "System: UPI"
+      ],
+      "date_added": "2026-12-19"
+    },
+    {
+      "title": "Supreme Court Extends Tenure of Expiring BCCI Office-Bearers",
+      "summary": "The Supreme Court has directed expiring BCCI office-bearers, including Vice-President Rajiv Shukla, to continue in office until further orders. Additionally, the court has requested affidavits regarding the National Sports Governance Act.",
+      "date": "December 18, 2026",
+      "category": "sports",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sport/cricket/sc-extends-tenure-of-bcci-office-bearers-whose-terms-are-expiring/article71830902.ece",
+      "importance": 4,
+      "keywords": [
+        "Person: Rajiv Shukla",
+        "Organization: Supreme Court",
+        "Legislation: National Sports Governance Act"
+      ],
+      "date_added": "2026-12-19"
+    },
+    {
+      "title": "Gugu’s World Wins Best Film Award at 31st IFFK",
+      "summary": "Gugu’s World secured the Best Film award at the 31st International Film Festival of Kerala (IFFK).",
+      "date": "December 19, 2026",
+      "category": "awards",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/gugus-world-wins-best-film-at-31st-iffk/",
+      "importance": 4,
+      "keywords": [
+        "Recipient: Gugu’s World",
+        "Event: 31st IFFK"
+      ],
+      "date_added": "2026-12-19"
+    },
+    {
+      "title": "UIDAI Deactivates Over 3 Crore Aadhaar Numbers of Deceased Individuals",
+      "summary": "The Unique Identification Authority of India (UIDAI) has deactivated over 3 crore Aadhaar numbers of deceased individuals. These deactivated numbers will never be reassigned to prevent identity fraud and unauthorised access to welfare benefits.",
+      "date": "December 19, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-persons/article71834136.ece",
+      "importance": 4,
+      "keywords": [
+        "Organisation: UIDAI",
+        "Action: Deactivation of over 3 crore Aadhaar numbers"
+      ],
+      "date_added": "2026-12-19"
+    },
+    {
+      "title": "Endangered Kashmir Markhor Spotted Near Line of Control in Baramulla's Uri",
+      "summary": "An endangered Kashmir markhor was spotted near Silikot village in the Uri area of Jammu and Kashmir's Baramulla district, close to the Line of Control.",
+      "date": "December 19, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/spotting-of-endangered-kashmir-markhor-close-to-fenced-loc-puts-spotlight-on-its-divided-habitat/article71831867.ece",
+      "importance": 4,
+      "keywords": [
+        "Species: Kashmir markhor",
+        "Place: Silikot village, Baramulla"
+      ],
+      "date_added": "2026-12-19"
+    },
+    {
+      "title": "Maharashtra Assembly Passes Clinical Establishments Bill Covering Multiple Medical Systems",
+      "summary": "The Maharashtra Assembly has passed the Clinical Establishments Bill. The legislation applies broadly across all recognized systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani.",
+      "date": "December 19, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/clinical-establishments-bill-passed-in-maharashtra-assembly/article71832727.ece",
+      "importance": 4,
+      "keywords": [
+        "State: Maharashtra",
+        "Legislation: Clinical Establishments Bill"
+      ],
+      "date_added": "2026-12-19"
+    },
+    {
+      "title": "Maharashtra Constitutes 346-Member Special Task Force to Tackle Drug Trafficking",
+      "summary": "Maharashtra has constituted a 346-member special task force to tackle drug trafficking. Officials engaged in the anti-drug campaign will receive 30% additional pay.",
+      "date": "December 19, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/after-declaring-maharashtra-free-of-armed-maoism-cm-fadnavis-sets-sights-on-drug-free-state/article71832562.ece",
+      "importance": 4,
+      "keywords": [
+        "State: Maharashtra",
+        "Incentive: 30% additional pay"
+      ],
+      "date_added": "2026-12-19"
+    },
+    {
+      "title": "Tamil Nadu Mandates Online Procurement Bidding Above ₹10 Lakh",
+      "summary": "The Tamil Nadu government has withdrawn offline tender options for works up to ₹50 lakh and mandated online bidding for public procurements exceeding ₹10 lakh. All eligible state procurements must now be processed strictly through the TN Tenders portal.",
+      "date": "December 19, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-rolls-back-offline-tender-option-mandates-online-bidding-above-10-lakh/article71831825.ece",
+      "importance": 4,
+      "keywords": [
+        "State: Tamil Nadu",
+        "Portal: TN Tenders portal"
+      ],
+      "date_added": "2026-12-19"
     }
   ]
 }
