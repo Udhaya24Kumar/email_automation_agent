@@ -1,277 +1,6 @@
 {
   "items": [
     {
-      "title": "Rajnath Inaugurates ₹500-Crore Military Drone Hub at IIT Kanpur",
-      "summary": "Rajnath inaugurated a ₹500-crore military drone hub at IIT Kanpur. The initiative is aimed at strengthening India's self-reliance in unmanned systems and critical defence technologies.",
-      "date": "December 13, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/rajnath-opens-500-crore-military-drone-hub-at-iit-kanpur/article71810611.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Rajnath",
-        "Place: IIT Kanpur",
-        "Amount: ₹500-crore"
-      ],
-      "date_added": "2026-12-13"
-    },
-    {
-      "title": "Sri Lankan President Dissanayake invited as Republic Day 2027 chief guest",
-      "summary": "Sri Lankan President Dissanayake has been invited as the chief guest for India's Republic Day function on January 26, 2027. This marks the Narendra Modi government's first invitation extended to a South Asian leader for the event.",
-      "date": "December 13, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/sri-lankan-president-dissanayake-to-be-chief-guest-at-republic-day-2027/article71809997.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Dissanayake",
-        "Country: Sri Lanka",
-        "Event: Republic Day 2027"
-      ],
-      "date_added": "2026-12-13"
-    },
-    {
-      "title": "India and Canada Conclude Negotiations for Comprehensive Economic Partnership Agreement",
-      "summary": "India and Canada announced the conclusion of negotiations for the Comprehensive Economic Partnership Agreement (CEPA) during Prime Minister Narendra Modi's visit to Ottawa.",
-      "date": "December 13, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece",
-      "importance": 5,
-      "keywords": [
-        "Agreement: CEPA",
-        "Place: Ottawa",
-        "Person: Narendra Modi"
-      ],
-      "date_added": "2026-12-13"
-    },
-    {
-      "title": "National Military Drone Technology Centre Launched at IIT Kanpur",
-      "summary": "The Defence Minister and the Chief Minister of Uttar Pradesh launched the National Military Drone Technology Centre at IIT Kanpur. The center has been established with an initial defence fund of Rs 500 crore.",
-      "date": "",
-      "category": "national",
-      "source": "pib",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349082",
-      "importance": 5,
-      "keywords": [
-        "Place: IIT Kanpur",
-        "Fund: Rs 500 crore",
-        "Facility: National Military Drone Technology Centre"
-      ],
-      "date_added": "2026-12-13"
-    },
-    {
-      "title": "UN Tourism Names Dholavira a Best Tourism Village for 2026",
-      "summary": "UN Tourism has named Dholavira as a Best Tourism Village for 2026.",
-      "date": "December 12, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/un-tourism-names-dholavira-a-best-tourism-village-for-2026/",
-      "importance": 5,
-      "keywords": [
-        "Organization: UN Tourism",
-        "Place: Dholavira"
-      ],
-      "date_added": "2026-12-13"
-    },
-    {
-      "title": "India and Canada Announce Task Force on Transnational Crime and Annual Summit",
-      "summary": "India and Canada have announced the establishment of a joint task force on transnational crime alongside an annual summit meeting to strengthen bilateral security cooperation.",
-      "date": "December 13, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/india-canada-announce-task-force-on-transnational-crime-annual-summit-meeting/article71810866.ece",
-      "importance": 4,
-      "keywords": [
-        "Country: India",
-        "Country: Canada",
-        "Initiative: task force on transnational crime",
-        "Event: annual summit meeting"
-      ],
-      "date_added": "2026-12-13"
-    },
-    {
-      "title": "India and Canada Announce Bilateral Trade Deal",
-      "summary": "India and Canada have announced a bilateral trade deal. Commerce Minister Piyush Goyal stated that the agreement, negotiated on behalf of India, will become operational within four to five months.",
-      "date": "December 13, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
-      "importance": 4,
-      "keywords": [
-        "Country: India",
-        "Country: Canada",
-        "Person: Piyush Goyal",
-        "Designation: Commerce Minister"
-      ],
-      "date_added": "2026-12-13"
-    },
-    {
-      "title": "Saryu-Kamala Express Accompanies Janakpur-Ayodhya Pilgrimage Delegation for Vivaha Panchami",
-      "summary": "A delegation from Janakpur in Nepal is travelling to Ayodhya carrying invitations and gifts for the symbolic wedding of Ram and Sita ahead of Vivaha Panchami, accompanied by the Saryu-Kamala Express.",
-      "date": "December 13, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/news-in-frames-a-trail-of-faith-across-borders/article71809973.ece",
-      "importance": 4,
-      "keywords": [
-        "Place: Janakpur",
-        "Place: Ayodhya",
-        "Festival: Vivaha Panchami",
-        "Train: Saryu-Kamala Express"
-      ],
-      "date_added": "2026-12-13"
-    },
-    {
-      "title": "CCRAS Invites EOI for AGNI 4.0 at 11th World Ayurveda Congress",
-      "summary": "The Central Council for Research in Ayurvedic Sciences (CCRAS) launched an Expression of Interest for AGNI 4.0. The announcement was made at the 11th World Ayurveda Congress held in Bhubaneswar.",
-      "date": "",
-      "category": "national",
-      "source": "pib",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349067",
-      "importance": 4,
-      "keywords": [
-        "Organization: CCRAS",
-        "Event: 11th World Ayurveda Congress",
-        "Place: Bhubaneswar",
-        "Initiative: AGNI 4.0"
-      ],
-      "date_added": "2026-12-13"
-    },
-    {
-      "title": "NSG and Kerala Police Conduct Joint Counter-Hijack Drill in Thiruvananthapuram",
-      "summary": "The NSG and Kerala Police conducted a joint counter-hijack drill at Thiruvananthapuram airport. The specialised Counter-Hijack Task Force of the NSG’s Special Action Group was mobilised directly from New Delhi for the exercise.",
-      "date": "December 13, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/nsg-kerala-police-conduct-joint-counter-hijack-drill-at-thiruvananthapuram-airport/article71810845.ece",
-      "importance": 4,
-      "keywords": [
-        "Organization: NSG",
-        "Place: Thiruvananthapuram airport",
-        "Place: New Delhi"
-      ],
-      "date_added": "2026-12-13"
-    },
-    {
-      "title": "Annamayya District Wins 7th National Water Award for Resource Management",
-      "summary": "Annamayya district won an award at the 7th National Water Awards 2026 for its water resource management efforts under the Jaldhara-Jalaharathi programme. Groundwater levels in the district rose by 8.59 metres within five months, while 962 minor irrigation tanks were restored.",
-      "date": "December 14, 2026",
-      "category": "awards",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/annamayya-district-bags-national-award-for-water-resource-management/article71814432.ece",
-      "importance": 5,
-      "keywords": [
-        "Place: Annamayya district",
-        "Award: 7th National Water Awards 2026",
-        "Scheme: Jaldhara-Jalaharathi programme"
-      ],
-      "date_added": "2026-12-14"
-    },
-    {
-      "title": "P.B. Menon selected for Krishna Iyer Award",
-      "summary": "P.B. Menon has won the Krishna Iyer Award. Sikkim High Court Chief Justice A. Mohammed Mushtaq will present the award at a function on December 19.",
-      "date": "December 14, 2026",
-      "category": "awards",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/pb-menon-wins-krishna-iyer-award/article71814579.ece",
-      "importance": 4,
-      "keywords": [
-        "Award: Krishna Iyer Award",
-        "Recipient: P.B. Menon",
-        "Person: A. Mohammed Mushtaq"
-      ],
-      "date_added": "2026-12-14"
-    },
-    {
-      "title": "Indian and Japanese Navy chiefs discuss strengthening bilateral maritime cooperation",
-      "summary": "Japan's Admiral Saito held discussions with Admiral Swaminathan during an official visit to India from December 13 to 17. The meeting focused on bolstering maritime security and navy-to-navy cooperation.",
-      "date": "December 14, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/navy-chief-japans-admiral-saito-explore-avenues-to-bolster-maritime-cooperation/article71814032.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Admiral Saito",
-        "Person: Admiral Swaminathan",
-        "Country: Japan"
-      ],
-      "date_added": "2026-12-14"
-    },
-    {
-      "title": "PM Modi Attends 21st G20 Summit in Miami, Meets UK Prime Minister Andy Burnham",
-      "summary": "Prime Minister Narendra Modi attended the 21st G20 summit in Miami. During the tour, PM Modi held a bilateral meeting with U.K. Prime Minister Andy Burnham.",
-      "date": "December 14, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
-      "importance": 4,
-      "keywords": [
-        "Event: 21st G20 summit",
-        "Person: Andy Burnham",
-        "Place: Miami"
-      ],
-      "date_added": "2026-12-14"
-    },
-    {
-      "title": "IIA study explains rapid rotation of plasma spicules in sun's atmosphere",
-      "summary": "A study by the Indian Institute of Astrophysics (IIA) has revealed why jet-like structures called spicules spin rapidly in the sun's atmosphere. Spicules are narrow jets of magnetised plasma ejected from the chromosphere, which is located above the sun's visible surface.",
-      "date": "December 14, 2026",
-      "category": "science",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece",
-      "importance": 4,
-      "keywords": [
-        "Institute: Indian Institute of Astrophysics",
-        "Solar feature: Spicules",
-        "Solar layer: Chromosphere"
-      ],
-      "date_added": "2026-12-14"
-    },
-    {
-      "title": "Supreme Court orders immediate closure of 198 tanneries polluting Palar river",
-      "summary": "The Supreme Court has ordered the immediate closure of 198 tanneries polluting the Palar river in Tamil Nadu. The Bench observed that the state pollution board failed in its statutory and constitutional duty to protect the environment.",
-      "date": "December 14, 2026",
-      "category": "environment",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/sc-slams-tamil-nadu-pollution-board-orders-immediate-closure-of-198-tanneries-polluting-palar-river/article71813836.ece",
-      "importance": 4,
-      "keywords": [
-        "Court: Supreme Court",
-        "River: Palar river",
-        "State: Tamil Nadu"
-      ],
-      "date_added": "2026-12-14"
-    },
-    {
-      "title": "Ecuador declares 90-day national emergency due to severe El Nino",
-      "summary": "Ecuador has declared a 90-day national emergency over El Nino. According to the World Meteorological Organization, this year's El Nino is the strongest since modern records began in 1950.",
-      "date": "December 14, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/international/ecuador-declares-90-day-national-emergency-over-el-nino/article71812965.ece",
-      "importance": 4,
-      "keywords": [
-        "Country: Ecuador",
-        "Organization: World Meteorological Organization"
-      ],
-      "date_added": "2026-12-14"
-    },
-    {
-      "title": "Somali Airlines Resumes Flight Operations After 35 Years",
-      "summary": "Somali Airlines has resumed flight operations 35 years after ceasing them. Flights will connect the Somali cities of Bosaso and Garowe with Nairobi, the capital of Kenya.",
-      "date": "December 14, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/international/somali-airlines-takes-wing-again-35-years-after-ceasing-operations/article71813110.ece",
-      "importance": 4,
-      "keywords": [
-        "Organization: Somali Airlines",
-        "Place: Nairobi"
-      ],
-      "date_added": "2026-12-14"
-    },
-    {
       "title": "India and United States announce substantial conclusion of interim trade deal",
       "summary": "India and the United States have announced the substantial conclusion of an interim trade deal. Prime Minister Narendra Modi described the agreement as important, stating that it creates new history for the relationship between the two nations.",
       "date": "December 16, 2026",
@@ -1008,6 +737,155 @@
         "Portal: TN Tenders portal"
       ],
       "date_added": "2026-12-19"
+    },
+    {
+      "title": "IAF to Induct Indigenous HTT-40 Trainer Aircraft ‘Ankur’ on December 22",
+      "summary": "The Indian Air Force is scheduled to induct the indigenous HTT-40 trainer aircraft named ‘Ankur’ on December 22.",
+      "date": "December 21, 2026",
+      "category": "national",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/iaf-to-induct-indigenous-htt-40-trainer-aircraft-ankur-on-december-22/",
+      "importance": 5,
+      "keywords": [
+        "Defence force: IAF",
+        "Aircraft: HTT-40 Trainer Aircraft ‘Ankur’"
+      ],
+      "date_added": "2026-12-21"
+    },
+    {
+      "title": "India Wins Under-19 Women’s Asia Cup",
+      "summary": "India has secured the title in the Under-19 Women’s Asia Cup tournament.",
+      "date": "December 21, 2026",
+      "category": "sports",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/india-win-under-19-womens-asia-cup/",
+      "importance": 5,
+      "keywords": [
+        "Winner: India",
+        "Tournament: Under-19 Women’s Asia Cup"
+      ],
+      "date_added": "2026-12-21"
+    },
+    {
+      "title": "Sarah Peluse Awarded SASTRA Ramanujan Prize",
+      "summary": "Sarah Peluse has been honored with the SASTRA Ramanujan Prize.",
+      "date": "December 21, 2026",
+      "category": "awards",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/sarah-peluse-receives-sastra-ramanujan-prize/",
+      "importance": 5,
+      "keywords": [
+        "Recipient: Sarah Peluse",
+        "Award: SASTRA Ramanujan Prize"
+      ],
+      "date_added": "2026-12-21"
+    },
+    {
+      "title": "December 23 Observed as National Farmers' Day, December 25 as Good Governance Day",
+      "summary": "December 23 is observed as National Farmers' Day to mark the birth anniversary of Charan Singh. Additionally, December 25 is celebrated as Good Governance Day in honour of former Prime Minister Atal Bihari Vajpayee's birth anniversary.",
+      "date": "December 21, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/yogi-adityanath-invokes-charan-singh-vajpayee-on-farmer-welfare-highlights-govt-schemes/article71840038.ece",
+      "importance": 4,
+      "keywords": [
+        "Day: National Farmers' Day",
+        "Person: Charan Singh",
+        "Day: Good Governance Day",
+        "Person: Vajpayee"
+      ],
+      "date_added": "2026-12-21"
+    },
+    {
+      "title": "Abu Dhabi Knight Riders Win Maiden ILT20 Title as Allen Sets Run Record",
+      "summary": "Abu Dhabi Knight Riders won their maiden ILT20 title. Opener Allen claimed both the Red Belt for Most Valuable Player and the Green Belt for Best Batter after finishing the season with 580 runs, the highest individual tally in a single edition of the league.",
+      "date": "December 21, 2026",
+      "category": "sports",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sport/cricket/abu-dhabi-knight-riders-win-maiden-ilt20-crown/article71840104.ece",
+      "importance": 4,
+      "keywords": [
+        "Sports Event: ILT20",
+        "Team: Abu Dhabi Knight Riders",
+        "Person: Allen",
+        "Award: Red Belt"
+      ],
+      "date_added": "2026-12-21"
+    },
+    {
+      "title": "Fields Medal Winner Akshay Venkatesh to Speak at TNQ Mathematics Lectures at IIT Madras",
+      "summary": "Fields Medal winner Akshay Venkatesh will be the featured speaker at the second edition of the TNQ Distinguished Lectures in Mathematics at IIT-Madras on December 22.",
+      "date": "December 21, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece",
+      "importance": 4,
+      "keywords": [
+        "Person: Akshay Venkatesh",
+        "Award: Fields Medal",
+        "Place: IIT-Madras"
+      ],
+      "date_added": "2026-12-21"
+    },
+    {
+      "title": "NBWL Approves Survey and Investigation for Proposed Mekedatu Balancing Reservoir Project",
+      "summary": "The National Board for Wildlife has granted approval for a survey and investigation for the proposed Mekedatu Balancing Reservoir Project. Wildlife scientist Sanjay Gubbi warned that the project could escalate human-elephant conflict.",
+      "date": "December 21, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece",
+      "importance": 4,
+      "keywords": [
+        "Project: Mekedatu Balancing Reservoir Project",
+        "Organization: National Board for Wildlife",
+        "Person: Sanjay Gubbi"
+      ],
+      "date_added": "2026-12-21"
+    },
+    {
+      "title": "India Hands Over BRICS Chairship to China After Hosting Summit in New Delhi",
+      "summary": "India has officially handed over the chairship of the BRICS grouping to China. India previously hosted the annual BRICS summit in New Delhi in September during its tenure as chair.",
+      "date": "December 20, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/international/india-hands-over-brics-chairship-to-china/article71838048.ece",
+      "importance": 4,
+      "keywords": [
+        "Organisation: BRICS",
+        "Place: China",
+        "Place: New Delhi"
+      ],
+      "date_added": "2026-12-21"
+    },
+    {
+      "title": "SpaceX Targets Double Catch on Starship Rocket Launch After Historic First Stage Recovery",
+      "summary": "SpaceX is aiming for a double catch on its Starship rocket launch. Elon Musk's company previously achieved the first-ever catch of a rocket upper stage using mechanical arms at Starbase in south Texas.",
+      "date": "December 20, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+      "importance": 4,
+      "keywords": [
+        "Organisation: SpaceX",
+        "Person: Elon Musk",
+        "Place: Texas"
+      ],
+      "date_added": "2026-12-21"
+    },
+    {
+      "title": "Geay and Alemayehu Win Tata Steel World 25K; Ankita Dhyani Tops Indian Women Field",
+      "summary": "Geay and Alemayehu won the overall titles at the Tata Steel World 25K marathon. Indian Olympian Ankita Dhyani finished first among Indian women and 10th overall with a time of 1:26:49 on her debut appearance.",
+      "date": "December 20, 2026",
+      "category": "sports",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sport/athletics/tata-steel-world-25k-marathon-on-december-20-2026/article71837414.ece",
+      "importance": 4,
+      "keywords": [
+        "Event: Tata Steel World 25K marathon",
+        "Person: Ankita Dhyani",
+        "Person: Geay"
+      ],
+      "date_added": "2026-12-21"
     }
   ]
 }
