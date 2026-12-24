@@ -1,450 +1,6 @@
 {
   "items": [
     {
-      "title": "India and United States announce substantial conclusion of interim trade deal",
-      "summary": "India and the United States have announced the substantial conclusion of an interim trade deal. Prime Minister Narendra Modi described the agreement as important, stating that it creates new history for the relationship between the two nations.",
-      "date": "December 16, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
-      "importance": 5,
-      "keywords": [
-        "Country: India",
-        "Country: U.S.",
-        "Person: PM Modi"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "Veena exponent Jayanthi Kumaresh presented M.S. Subbulakshmi Award at Music Academy festival",
-      "summary": "Veena exponent Jayanthi Kumaresh was presented with the M.S. Subbulakshmi Award, instituted by The Hindu, during the 100th music festival of the Music Academy. Tamil Nadu Chief Minister Vijay presented the award.",
-      "date": "December 16, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inaugurates-100th-music-festival-of-music-academy/article71819254.ece",
-      "importance": 5,
-      "keywords": [
-        "Award: M.S. Subbulakshmi Award",
-        "Person: Jayanthi Kumaresh",
-        "Organisation: Music Academy"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "IAF to Induct Three Indigenous HTT-40 Trainer Aircraft on December 22",
-      "summary": "The Indian Air Force will induct three indigenous Hindustan Turbo Trainer-40 aircraft on December 22. Developed by Hindustan Aeronautics Limited, the aircraft is engineered to meet the basic training requirements of newly inducted IAF pilots.",
-      "date": "December 15, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/iaf-to-induct-three-indigenous-htt-40-trainer-aircraft-on-december-22/article71818640.ece",
-      "importance": 5,
-      "keywords": [
-        "Aircraft: Hindustan Turbo Trainer-40",
-        "Developer: Hindustan Aeronautics Limited",
-        "Organization: IAF"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "India, Australia, and Canada Agree on Action Plan for AI and Chip Design",
-      "summary": "Prime Minister Narendra Modi chaired the first leaders' summit of the Australia, Canada, India Technology and Innovation Partnership on the sidelines of the G20 Summit. The three nations agreed on a joint action plan focusing on artificial intelligence and chip design.",
-      "date": "December 15, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/india-australia-canada-agree-on-action-plan-for-ai-chip-design-pm-modi/article71819732.ece",
-      "importance": 5,
-      "keywords": [
-        "Partnership: Australia, Canada, India Technology and Innovation (ACITI) Partnership",
-        "Event: G20 Summit",
-        "Focus: AI, chip design"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "Amar Singh Devanda Sets New Asian 24-Hour Ultrarunning Record",
-      "summary": "Amar Singh Devanda has set a new Asian record in 24-hour ultrarunning.",
-      "date": "December 15, 2026",
-      "category": "sports",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/amar-singh-devanda-sets-asian-24-hour-ultrarunning-record/",
-      "importance": 5,
-      "keywords": [
-        "Person: Amar Singh Devanda",
-        "Record: Asian 24-Hour Ultrarunning Record"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "APEDA Launches BHARATI Phase II for Farmer Export Readiness",
-      "summary": "APEDA has launched BHARATI Phase II to support and enhance farmer export readiness.",
-      "date": "December 15, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/apeda-launches-bharati-phase-ii-for-farmer-export-readiness/",
-      "importance": 5,
-      "keywords": [
-        "Organization: APEDA",
-        "Scheme: BHARATI Phase II"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "India Opens Commercial-Scale Rare-Earth Magnet Plant",
-      "summary": "India has inaugurated a commercial-scale rare-earth magnet manufacturing facility.",
-      "date": "December 15, 2026",
-      "category": "science",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/india-opens-commercial-scale-rare-earth-magnet-plant/",
-      "importance": 5,
-      "keywords": [
-        "Country: India",
-        "Facility: Commercial-Scale Rare-Earth Magnet Plant"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "HAL Light Utility Helicopter Completes High-Altitude Trials in Ladakh",
-      "summary": "HAL's Light Utility Helicopter has completed high-altitude trials in Ladakh.",
-      "date": "December 15, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/hals-light-utility-helicopter-completes-high-altitude-trials-in-ladakh/",
-      "importance": 4,
-      "keywords": [
-        "Organization: HAL",
-        "Aircraft: Light Utility Helicopter",
-        "Place: Ladakh"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "ADB and AU Small Finance Bank Sign $200-Million Financing Deal",
-      "summary": "ADB and AU Small Finance Bank have signed a $200-million financing deal.",
-      "date": "December 15, 2026",
-      "category": "economy",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/adb-and-au-small-finance-bank-sign-200-million-financing-deal/",
-      "importance": 4,
-      "keywords": [
-        "Organization: ADB",
-        "Bank: AU Small Finance Bank",
-        "Amount: $200-million"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "Wockhardt Launches Zaynich Antibiotic in India",
-      "summary": "Wockhardt has launched the Zaynich antibiotic in India.",
-      "date": "December 15, 2026",
-      "category": "science",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/wockhardt-launches-zaynich-antibiotic-in-india/",
-      "importance": 4,
-      "keywords": [
-        "Company: Wockhardt",
-        "Drug: Zaynich",
-        "Place: India"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "G-20 Leaders Adopt Doral Declaration Urging Deregulation, Freer Trade, and Counter-Terrorism Action",
-      "summary": "G-20 leaders have adopted the Doral Declaration at the summit hosted by U.S. President Donald Trump. The declaration frames the grouping's agenda around economic growth, deregulation, freer trade, counter-terrorism action, and practical cooperation.",
-      "date": "December 16, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/international/g-20-leaders-adopt-doral-declaration-urge-deregulation-freer-trade-and-counter-terrorism-action/article71821162.ece",
-      "importance": 5,
-      "keywords": [
-        "Summit: G-20",
-        "Declaration: Doral Declaration",
-        "Person: Donald Trump"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "ISRO Tests Gaganyaan Main Parachute Design in Sheopur, Madhya Pradesh",
-      "summary": "The Indian Space Research Organisation (ISRO) conducted a test in Sheopur, Madhya Pradesh, to validate the main parachute design for the Gaganyaan mission. This marked the first time a two-stage reefing configuration was introduced in a parachute system in India.",
-      "date": "December 16, 2026",
-      "category": "science",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
-      "importance": 5,
-      "keywords": [
-        "Mission: Gaganyaan",
-        "Organisation: ISRO",
-        "Place: Sheopur, Madhya Pradesh"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "Vice Admiral C.R. Praveen Nair Takes Charge of National Defence College",
-      "summary": "Vice Admiral C.R. Praveen Nair has taken charge of the National Defence College.",
-      "date": "December 16, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/vice-admiral-c-r-praveen-nair-takes-charge-of-national-defence-college/",
-      "importance": 5,
-      "keywords": [
-        "Person: Vice Admiral C.R. Praveen Nair",
-        "Office: National Defence College"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "Ravi Ranjan Appointed Chairman of National Sports Tribunal for Five-Year Term",
-      "summary": "Former Jharkhand High Court Chief Justice Ravi Ranjan has been appointed as the chairman of the National Sports Tribunal. He will serve in the position for a five-year term.",
-      "date": "December 15, 2026",
-      "category": "awards",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/former-jharkhand-hc-chief-justice-ravi-ranjan-appointed-national-sports-tribunal-chairman/article71818196.ece",
-      "importance": 5,
-      "keywords": [
-        "Person: Ravi Ranjan",
-        "Office: Chairman of National Sports Tribunal"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "Women in Cloud and Veeam Software Launch WICxSaksham Initiative for Women in Tech",
-      "summary": "Women in Cloud and Veeam Software have launched the WICxSaksham initiative, a three-year public-private partnership. The program aims to train one lakh women and graduating students for careers in artificial intelligence and cybersecurity.",
-      "date": "December 16, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/cities/bangalore/women-in-cloud-veeam-software-launch-initiative-to-train-one-lakh-women-in-ai-cybersecurity/article71800966.ece",
-      "importance": 4,
-      "keywords": [
-        "Scheme: WICxSaksham initiative",
-        "Organization: Women in Cloud",
-        "Organization: Veeam Software"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "Paddy Farmers in Kuttanad Receive Support Under AICRIP Scheme",
-      "summary": "Two hundred Scheduled Caste paddy farmers in Kuttanad, Keralam, received support under the AICRIP scheme. The initiative aims to improve paddy production and support livelihoods among Scheduled Caste rice farmers.",
-      "date": "December 16, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/200-sc-paddy-farmers-in-keralams-kuttanad-get-support-under-aicrip/article71822366.ece",
-      "importance": 4,
-      "keywords": [
-        "Scheme: AICRIP",
-        "Place: Kuttanad",
-        "Place: Keralam"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "G-20 Doral Declaration Reflects India's Stance, Foreign Secretary Vikram Misri States",
-      "summary": "Foreign Secretary Vikram Misri stated that the G-20 Doral Declaration aligns with India's positions. He highlighted that the declaration condemns terrorism in all forms and upholds the sovereign right of member countries to choose their energy mix.",
-      "date": "December 16, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/doral-declaration-reflects-indian-positions-foreign-secretary/article71821022.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Vikram Misri",
-        "Office: Foreign Secretary",
-        "Declaration: G-20 Doral Declaration"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "Supreme Court Directs ECI to Extend Voter Enumeration Form Deadline in Delhi to December 31",
-      "summary": "The Supreme Court has asked the Election Commission of India to extend the deadline for left-out voters in Delhi to submit enumeration forms until December 31. The Court also set January 15 for claims and objections and January 31 for final voter list publication.",
-      "date": "December 16, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/sc-asks-eci-to-extend-deadline-for-filling-enumeration-forms-by-left-out-voters-in-delhi-till-december-31/article71821741.ece",
-      "importance": 4,
-      "keywords": [
-        "Court: Supreme Court of India",
-        "Organization: Election Commission of India",
-        "Place: Delhi"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "EU Ambassador Urges Early Conclusion of Bilateral Investment Treaty alongside India-EU FTA",
-      "summary": "European Union Ambassador to India Jean-Eric Paquet stated that the incoming India-EU Free Trade Agreement covers over 20% of global GDP and two billion people. He called for an early conclusion of the Bilateral Investment Treaty alongside the FTA.",
-      "date": "December 16, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Jean-Eric Paquet",
-        "Organization: European Union",
-        "Country: India"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "Matheesha Pathirana becomes most expensive IPL signing at ₹28 crore",
-      "summary": "Matheesha Pathirana became the most expensive player in IPL history after Mumbai Indians bought him for ₹28 crore. The 23-year-old surpassed the previous record held by Rishabh Pant.",
-      "date": "December 16, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/cricket/ipl-auction-2027-matheesa-pathirana-mumbai-indians-record-bid-most-expensive/article71821527.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Matheesa Pathirana",
-        "Sports Team: Mumbai Indians",
-        "Person: Rishabh Pant"
-      ],
-      "date_added": "2026-12-16"
-    },
-    {
-      "title": "India Signs Free Trade Agreement With European Union",
-      "summary": "India and the European Union have signed a historic Free Trade Agreement (FTA). Described by European Commission President Ursula von der Leyen as the \"mother of all deals\", the trade agreement will bring together approximately two billion people and a quarter of global GDP.",
-      "date": "December 17, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
-      "importance": 5,
-      "keywords": [
-        "Agreement: India-EU FTA",
-        "Person: Ursula von der Leyen",
-        "Organization: European Commission"
-      ],
-      "date_added": "2026-12-17"
-    },
-    {
-      "title": "India-EU FTA to Grant Immediate Duty-Free Access to 90.7% of Indian Exports",
-      "summary": "The India-EU Free Trade Agreement will immediately eliminate duties on 90.7% of the value of Indian exports to the European Union. In return, duties will be removed on 30% of the value of EU exports to India.",
-      "date": "December 16, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/business/Economy/several-labour-surplus-indian-sectors-to-see-immediate-duty-free-access-under-eu-fta/article71823355.ece",
-      "importance": 5,
-      "keywords": [
-        "Agreement: India-EU FTA",
-        "Organization: EU",
-        "Place: India"
-      ],
-      "date_added": "2026-12-17"
-    },
-    {
-      "title": "India signs Free Trade Agreement with European Union and joins Horizon Europe programme",
-      "summary": "India signed a Free Trade Agreement with the European Union, a deal covering approximately two billion people and a quarter of global GDP. Additionally, India joined the €93.5 billion Horizon Europe programme.",
-      "date": "December 17, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
-      "importance": 5,
-      "keywords": [
-        "Organisation: European Union",
-        "Programme: Horizon Europe"
-      ],
-      "date_added": "2026-12-17"
-    },
-    {
-      "title": "Siddharth Joon and Matheesha Pathirana set record bids at IPL 2027 mini-auction",
-      "summary": "Siddharth Joon became the most expensive uncapped player in IPL history after being signed by LSG for ₹19.75 crore. Meanwhile, Matheesha Pathirana received the highest bid in IPL history as Mumbai Indians acquired him for ₹28 crore.",
-      "date": "December 16, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/cricket/indian-premier-league-2027-mini-auction-live-updates-december-16-2026/article71820743.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Siddharth Joon",
-        "Person: Matheesha Pathirana",
-        "Team: LSG",
-        "Team: Mumbai Indians"
-      ],
-      "date_added": "2026-12-17"
-    },
-    {
-      "title": "IAF Airlifts Zorawar Light Tank to Leh for High-Altitude Testing",
-      "summary": "The Indian Air Force has airlifted the Zorawar Light Tank to Leh for high-altitude testing.",
-      "date": "December 17, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/iaf-airlifts-zorawar-light-tank-to-leh-for-high-altitude-testing/",
-      "importance": 4,
-      "keywords": [
-        "Equipment: Zorawar Light Tank",
-        "Organization: IAF",
-        "Place: Leh"
-      ],
-      "date_added": "2026-12-17"
-    },
-    {
-      "title": "Kerala High Court Invites Applications From Persons With Benchmark Disabilities for Civil Judge Posts",
-      "summary": "The Kerala High Court has invited applications from persons with benchmark disabilities, including acid attack survivors and individuals with dwarfism or cerebral palsy, for the posts of junior civil judges. The drive aims to fill backlog vacancies from 1996 to 2023.",
-      "date": "December 17, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/persons-with-benchmark-disabilities-can-now-become-civil-judges-in-keralam/article71821253.ece",
-      "importance": 4,
-      "keywords": [
-        "Court: Kerala High Court",
-        "Post: Junior Civil Judge",
-        "Beneficiaries: Acid attack survivors, dwarfism, cerebral palsy"
-      ],
-      "date_added": "2026-12-17"
-    },
-    {
-      "title": "Supreme Court Sets April 30, 2027 Final Deadline for Maharashtra Local Body Elections",
-      "summary": "A three-judge Supreme Court Bench headed by Chief Justice of India Surya Kant extended the deadline for conducting local body elections in Maharashtra to April 30, 2027. The court specified that this extension would be the final one.",
-      "date": "December 17, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/supreme-court-asks-maharashtra-to-complete-local-body-polls-by-april-30-next-year/article71823384.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Chief Justice of India Surya Kant",
-        "State: Maharashtra",
-        "Deadline: April 30, 2027"
-      ],
-      "date_added": "2026-12-17"
-    },
-    {
-      "title": "India and U.S. Announce Substantial Conclusion of Trade Negotiations",
-      "summary": "India and the United States issued a joint statement on December 14, announcing the substantial conclusion of their trade negotiations.",
-      "date": "December 16, 2026",
-      "category": "international",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece",
-      "importance": 4,
-      "keywords": [
-        "Place: India",
-        "Place: U.S.",
-        "Date: December 14"
-      ],
-      "date_added": "2026-12-17"
-    },
-    {
-      "title": "FIH expects hockey retention for 2032 Olympics as nine sports undergo review",
-      "summary": "The FIH expressed confidence that hockey will be retained for the 2032 Olympics. Field hockey is currently among nine incumbent sports whose inclusion is being reviewed, alongside BMX racing, equestrian disciplines, golf, modern pentathlon, open-water swimming, and water polo.",
-      "date": "December 16, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/hockey/confident-that-hockey-will-be-retained-for-2032-olympics-fih/article71821364.ece",
-      "importance": 4,
-      "keywords": [
-        "Organization: FIH",
-        "Event: 2032 Olympics",
-        "Sport: field hockey"
-      ],
-      "date_added": "2026-12-17"
-    },
-    {
-      "title": "CSIR-CRRI Wins National Project Excellence Award for ECOFIX Technology",
-      "summary": "CSIR-CRRI has won the National Project Excellence Award for its ECOFIX Technology.",
-      "date": "December 17, 2026",
-      "category": "awards",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/csir-crri-wins-national-project-excellence-award-for-ecofix-technology/",
-      "importance": 4,
-      "keywords": [
-        "Organization: CSIR-CRRI",
-        "Award: National Project Excellence Award"
-      ],
-      "date_added": "2026-12-17"
-    },
-    {
       "title": "Indian Coast Guard Inducts Second Indigenous Pollution Control Vessel 'Samudra Prachet'",
       "summary": "The Indian Coast Guard has inducted 'Samudra Prachet', its second indigenous pollution control vessel. The vessel will be based in Chennai to enhance marine pollution response capabilities along India's eastern seaboard.",
       "date": "December 18, 2026",
@@ -886,6 +442,153 @@
         "Person: Geay"
       ],
       "date_added": "2026-12-21"
+    },
+    {
+      "title": "Catherine Pollard Sworn In as UN Interim Chief",
+      "summary": "Catherine Pollard has been sworn in as the UN interim chief. The United Nations selection process is underway to replace Portugal's Antonio Guterres, whose term ends on December 31.",
+      "date": "December 24, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
+      "importance": 5,
+      "keywords": [
+        "Person: Catherine Pollard",
+        "Office: UN interim chief",
+        "Person: Antonio Guterres"
+      ],
+      "date_added": "2026-12-24"
+    },
+    {
+      "title": "India’s First Human Space Mission Gaganyaan Scheduled for 2028",
+      "summary": "India's first human space mission, Gaganyaan, is scheduled for launch in 2028.",
+      "date": "December 24, 2026",
+      "category": "science",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/indias-first-human-space-mission-gaganyaan-scheduled-for-2028/",
+      "importance": 5,
+      "keywords": [
+        "Mission: Gaganyaan",
+        "Year: 2028"
+      ],
+      "date_added": "2026-12-24"
+    },
+    {
+      "title": "India Deploys 43 Indigenous Supercomputers Under National Supercomputing Mission",
+      "summary": "India has deployed 43 indigenous supercomputers under the National Supercomputing Mission.",
+      "date": "December 24, 2026",
+      "category": "science",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/india-deploys-43-indigenous-supercomputers-under-national-supercomputing-mission/",
+      "importance": 5,
+      "keywords": [
+        "Mission: National Supercomputing Mission",
+        "Count: 43 Indigenous Supercomputers"
+      ],
+      "date_added": "2026-12-24"
+    },
+    {
+      "title": "Vice Admiral Anil Jaggi Takes Charge as Western Naval Command Chief of Staff",
+      "summary": "Vice Admiral Anil Jaggi has taken charge as Chief of Staff of the Western Naval Command.",
+      "date": "December 24, 2026",
+      "category": "awards",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/vice-admiral-anil-jaggi-takes-charge-as-western-naval-command-chief-of-staff/",
+      "importance": 5,
+      "keywords": [
+        "Person: Vice Admiral Anil Jaggi",
+        "Office: Western Naval Command Chief of Staff"
+      ],
+      "date_added": "2026-12-24"
+    },
+    {
+      "title": "PM Surya Ghar Covers 75 Lakh Households with Subsidy Payout Exceeding ₹39,522 Crore",
+      "summary": "The PM Surya Ghar scheme has reached 75 lakh households, with total subsidy payouts surpassing ₹39,522 crore. According to the Ministry of New and Renewable Energy, around one lakh installations are being facilitated every five days.",
+      "date": "December 23, 2026",
+      "category": "economy",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/business/Industry/pm-surya-ghar-covers-75-lakh-households-subsidy-payout-tops-39522-crore/article71849851.ece",
+      "importance": 5,
+      "keywords": [
+        "Scheme: PM Surya Ghar",
+        "Ministry: Ministry of New and Renewable Energy"
+      ],
+      "date_added": "2026-12-24"
+    },
+    {
+      "title": "Catherine Pollard Sworn In as Caretaker UN Secretary-General",
+      "summary": "Catherine Pollard was administered the oath of office as the caretaker Secretary-General of the United Nations. The oath was administered by Khalilur Rahman, President of the 81st session of the UN General Assembly, in the UN General Assembly hall.",
+      "date": "December 24, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece",
+      "importance": 4,
+      "keywords": [
+        "Person: Catherine Pollard",
+        "Office: Caretaker Secretary-General",
+        "Person: Khalilur Rahman",
+        "Office: President of the 81st session of the General Assembly"
+      ],
+      "date_added": "2026-12-24"
+    },
+    {
+      "title": "KIFF 2026: Nagaland film 'Angh' wins best international film award",
+      "summary": "At KIFF 2026, Nagaland film 'Angh' won the best international film award. Iranian filmmaker Majid Majidi was named best director for 'Midday Meal', while Ridham Janve's Gaddi language film 'Hunter's Moon' (Kaati Ri Raati) was selected as the best film in the Competition on Indian Languages Films category.",
+      "date": "December 24, 2026",
+      "category": "awards",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/entertainment/movies/kiff-2026-concludes-nagaland-film-angh-bags-best-international-film-award/article71851815.ece",
+      "importance": 4,
+      "keywords": [
+        "Award: Best International Film",
+        "Person: Majid Majidi",
+        "Person: Ridham Janve"
+      ],
+      "date_added": "2026-12-24"
+    },
+    {
+      "title": "Andhra Pradesh Ranks Second in India for NQAS Implementation in Public Hospitals",
+      "summary": "Andhra Pradesh has achieved the second rank in India for implementing the National Quality Assurance Standards (NQAS) across government healthcare facilities. A total of 6,319 public health facilities in the state have earned the NQAS certification.",
+      "date": "December 24, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-ranks-second-in-india-in-implementing-nqas-at-government-hospitals/article71849567.ece",
+      "importance": 4,
+      "keywords": [
+        "State: Andhra Pradesh",
+        "Scheme: National Quality Assurance Standards",
+        "Ranking: Second"
+      ],
+      "date_added": "2026-12-24"
+    },
+    {
+      "title": "Government Reports 331 Sanitation Worker Deaths in Sewer Cleaning Over Five Years",
+      "summary": "Minister of State for Social Justice and Empowerment Ramdas Athawale stated in Parliament that 331 sanitation workers died during sewer and septic tank cleaning between 2021 and 2025. Recorded deaths were 63 in 2021, 88 in 2022, 70 in 2023, 59 in 2024, and 51 in 2025.",
+      "date": "December 24, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/331-sanitation-workers-died-during-sewer-septic-tank-cleaning-in-5-years-government/article71851341.ece",
+      "importance": 4,
+      "keywords": [
+        "Ministry: Ministry of Social Justice and Empowerment",
+        "Person: Ramdas Athawale",
+        "Statistic: 331 sanitation worker deaths"
+      ],
+      "date_added": "2026-12-24"
+    },
+    {
+      "title": "House Panel Urges Panchayati Raj Ministry to Actively Implement PESA Act, 1996",
+      "summary": "A parliamentary panel urged the Ministry of Panchayati Raj to take a proactive role in implementing the Panchayats (Extension to Scheduled Areas) Act (PESA), 1996. The law aims to strengthen self-governance and protect land rights of Scheduled Tribe communities in Fifth Schedule areas.",
+      "date": "December 24, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/as-centre-puts-pesa-onus-on-states-house-panel-urges-panchayati-raj-ministry-to-be-proactive/article71849564.ece",
+      "importance": 4,
+      "keywords": [
+        "Act: Panchayats (Extension to Scheduled Areas) Act, 1996",
+        "Ministry: Ministry of Panchayati Raj",
+        "Provision: Fifth Schedule tribal areas"
+      ],
+      "date_added": "2026-12-24"
     }
   ]
 }
