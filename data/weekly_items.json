@@ -1,148 +1,6 @@
 {
   "items": [
     {
-      "title": "Indian Air Force to Accept LCA Tejas Mk1A Jets with Concessions",
-      "summary": "The Indian Air Force is set to accept Light Combat Aircraft Tejas Mk1A jets with concessions to avoid further induction delays. Aircraft manufacturer HAL has 25 airframes ready while remaining technical and certification requirements are addressed by authorities.",
-      "date": "December 19, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/indian-air-force-set-to-accept-lca-tejas-mk1a-jets-with-concessions-hal-has-25-airframes-ready/article71832590.ece",
-      "importance": 5,
-      "keywords": [
-        "Force: Indian Air Force",
-        "Aircraft: LCA Tejas Mk1A",
-        "Organization: HAL"
-      ],
-      "date_added": "2026-12-19"
-    },
-    {
-      "title": "Ministry of AYUSH Sets December 21 as Annual Siddha Day",
-      "summary": "The Ministry of AYUSH has officially designated December 21 as Annual Siddha Day.",
-      "date": "December 19, 2026",
-      "category": "national",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/ministry-of-ayush-sets-december-21-as-annual-siddha-day/",
-      "importance": 5,
-      "keywords": [
-        "Ministry: Ministry of AYUSH",
-        "Important Day: Annual Siddha Day (December 21)"
-      ],
-      "date_added": "2026-12-19"
-    },
-    {
-      "title": "India to Allow 15 EU Bank Branches Over Four Years Under FTA",
-      "summary": "India will allow 15 European Union bank branches to operate in the country over four years under a Free Trade Agreement. In return, Indian payment firms can enter Europe, leveraging India's UPI strength.",
-      "date": "December 19, 2026",
-      "category": "economy",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece",
-      "importance": 5,
-      "keywords": [
-        "Organization: European Union",
-        "System: UPI"
-      ],
-      "date_added": "2026-12-19"
-    },
-    {
-      "title": "Supreme Court Extends Tenure of Expiring BCCI Office-Bearers",
-      "summary": "The Supreme Court has directed expiring BCCI office-bearers, including Vice-President Rajiv Shukla, to continue in office until further orders. Additionally, the court has requested affidavits regarding the National Sports Governance Act.",
-      "date": "December 18, 2026",
-      "category": "sports",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/sport/cricket/sc-extends-tenure-of-bcci-office-bearers-whose-terms-are-expiring/article71830902.ece",
-      "importance": 4,
-      "keywords": [
-        "Person: Rajiv Shukla",
-        "Organization: Supreme Court",
-        "Legislation: National Sports Governance Act"
-      ],
-      "date_added": "2026-12-19"
-    },
-    {
-      "title": "Gugu’s World Wins Best Film Award at 31st IFFK",
-      "summary": "Gugu’s World secured the Best Film award at the 31st International Film Festival of Kerala (IFFK).",
-      "date": "December 19, 2026",
-      "category": "awards",
-      "source": "gktoday",
-      "url": "https://www.gktoday.in/gugus-world-wins-best-film-at-31st-iffk/",
-      "importance": 4,
-      "keywords": [
-        "Recipient: Gugu’s World",
-        "Event: 31st IFFK"
-      ],
-      "date_added": "2026-12-19"
-    },
-    {
-      "title": "UIDAI Deactivates Over 3 Crore Aadhaar Numbers of Deceased Individuals",
-      "summary": "The Unique Identification Authority of India (UIDAI) has deactivated over 3 crore Aadhaar numbers of deceased individuals. These deactivated numbers will never be reassigned to prevent identity fraud and unauthorised access to welfare benefits.",
-      "date": "December 19, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-persons/article71834136.ece",
-      "importance": 4,
-      "keywords": [
-        "Organisation: UIDAI",
-        "Action: Deactivation of over 3 crore Aadhaar numbers"
-      ],
-      "date_added": "2026-12-19"
-    },
-    {
-      "title": "Endangered Kashmir Markhor Spotted Near Line of Control in Baramulla's Uri",
-      "summary": "An endangered Kashmir markhor was spotted near Silikot village in the Uri area of Jammu and Kashmir's Baramulla district, close to the Line of Control.",
-      "date": "December 19, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/spotting-of-endangered-kashmir-markhor-close-to-fenced-loc-puts-spotlight-on-its-divided-habitat/article71831867.ece",
-      "importance": 4,
-      "keywords": [
-        "Species: Kashmir markhor",
-        "Place: Silikot village, Baramulla"
-      ],
-      "date_added": "2026-12-19"
-    },
-    {
-      "title": "Maharashtra Assembly Passes Clinical Establishments Bill Covering Multiple Medical Systems",
-      "summary": "The Maharashtra Assembly has passed the Clinical Establishments Bill. The legislation applies broadly across all recognized systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani.",
-      "date": "December 19, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/clinical-establishments-bill-passed-in-maharashtra-assembly/article71832727.ece",
-      "importance": 4,
-      "keywords": [
-        "State: Maharashtra",
-        "Legislation: Clinical Establishments Bill"
-      ],
-      "date_added": "2026-12-19"
-    },
-    {
-      "title": "Maharashtra Constitutes 346-Member Special Task Force to Tackle Drug Trafficking",
-      "summary": "Maharashtra has constituted a 346-member special task force to tackle drug trafficking. Officials engaged in the anti-drug campaign will receive 30% additional pay.",
-      "date": "December 19, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/after-declaring-maharashtra-free-of-armed-maoism-cm-fadnavis-sets-sights-on-drug-free-state/article71832562.ece",
-      "importance": 4,
-      "keywords": [
-        "State: Maharashtra",
-        "Incentive: 30% additional pay"
-      ],
-      "date_added": "2026-12-19"
-    },
-    {
-      "title": "Tamil Nadu Mandates Online Procurement Bidding Above ₹10 Lakh",
-      "summary": "The Tamil Nadu government has withdrawn offline tender options for works up to ₹50 lakh and mandated online bidding for public procurements exceeding ₹10 lakh. All eligible state procurements must now be processed strictly through the TN Tenders portal.",
-      "date": "December 19, 2026",
-      "category": "national",
-      "source": "hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-rolls-back-offline-tender-option-mandates-online-bidding-above-10-lakh/article71831825.ece",
-      "importance": 4,
-      "keywords": [
-        "State: Tamil Nadu",
-        "Portal: TN Tenders portal"
-      ],
-      "date_added": "2026-12-19"
-    },
-    {
       "title": "IAF to Induct Indigenous HTT-40 Trainer Aircraft ‘Ankur’ on December 22",
       "summary": "The Indian Air Force is scheduled to induct the indigenous HTT-40 trainer aircraft named ‘Ankur’ on December 22.",
       "date": "December 21, 2026",
@@ -587,6 +445,154 @@
         "Event: Asian Kickboxing Championship"
       ],
       "date_added": "2026-12-25"
+    },
+    {
+      "title": "India Observes Veer Bal Diwas Annually on December 26",
+      "summary": "Veer Bal Diwas is celebrated every year on December 26 to honor the martyrdom of Sahibzada Zorawar Singh and Sahibzada Fateh Singh, the youngest sons of Guru Gobind Singh.",
+      "date": "December 26, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/pm-pays-tributes-to-sahibzadas-mata-gujri-on-veer-baal-diwas/article71858473.ece",
+      "importance": 5,
+      "keywords": [
+        "Date: December 26",
+        "Person: Sahibzada Zorawar Singh",
+        "Person: Sahibzada Fateh Singh",
+        "Person: Guru Gobind Singh"
+      ],
+      "date_added": "2026-12-26"
+    },
+    {
+      "title": "DRDO Conducts Deep-Dive Trials of Indigenous Autonomous Underwater Vehicle in Arabian Sea",
+      "summary": "The Defence Research and Development Organisation completed deep-dive trials of its indigenous High-End Autonomous Underwater Vehicle in the Arabian Sea. According to the Ministry of Defence, the three-day trials demonstrated autonomous navigation, guidance, control systems, and an indigenously developed autopilot.",
+      "date": "December 26, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece",
+      "importance": 5,
+      "keywords": [
+        "Organisation: DRDO",
+        "Ministry: Ministry of Defence",
+        "Location: Arabian Sea",
+        "Technology: Autonomous underwater vehicle"
+      ],
+      "date_added": "2026-12-26"
+    },
+    {
+      "title": "Bihar’s Bathua Mango and Malbhog Rice receive Geographical Indication tags",
+      "summary": "Bihar’s Bathua Mango and Malbhog Rice have officially received Geographical Indication (GI) tags.",
+      "date": "December 26, 2026",
+      "category": "national",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/bihars-bathua-mango-and-malbhog-rice-receive-gi-tags/",
+      "importance": 5,
+      "keywords": [
+        "State: Bihar",
+        "GI Tag: Bathua Mango",
+        "GI Tag: Malbhog Rice"
+      ],
+      "date_added": "2026-12-26"
+    },
+    {
+      "title": "Apsarakonda-Mugali declared Karnataka’s first marine sanctuary",
+      "summary": "Apsarakonda-Mugali has been established as the first marine sanctuary in Karnataka.",
+      "date": "December 26, 2026",
+      "category": "environment",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/apsarakonda-mugali-karnatakas-first-marine-sanctuary/",
+      "importance": 5,
+      "keywords": [
+        "Place: Apsarakonda-Mugali",
+        "State: Karnataka"
+      ],
+      "date_added": "2026-12-26"
+    },
+    {
+      "title": "Shreyanka Patil Sets World Record in Women's List A Cricket with 31 Runs in One Over",
+      "summary": "Karnataka cricketer Shreyanka Patil set a new world record in women’s List A cricket by scoring 31 runs in a single over. Batting at No. 7, she hit five consecutive sixes during her 124-run innings off 59 balls, breaking Annabel Sutherland’s previous mark of 29 runs.",
+      "date": "December 26, 2026",
+      "category": "sports",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/sport/cricket/shreyanka-patil-hits-31-runs-in-an-over-sets-world-record-in-womens-list-a-cricket/article71858475.ece",
+      "importance": 5,
+      "keywords": [
+        "Person: Shreyanka Patil",
+        "Sport: Women's List A Cricket"
+      ],
+      "date_added": "2026-12-26"
+    },
+    {
+      "title": "Anmol Kharb and Dhruv Negi win 88th Senior National Badminton titles",
+      "summary": "Anmol Kharb and Dhruv Negi secured victory at the 88th Senior National Badminton tournament.",
+      "date": "December 26, 2026",
+      "category": "sports",
+      "source": "gktoday",
+      "url": "https://www.gktoday.in/anmol-kharb-dhruv-negi-win-88th-senior-national-badminton-titles/",
+      "importance": 4,
+      "keywords": [
+        "Person: Anmol Kharb",
+        "Person: Dhruv Negi",
+        "Sports Event: 88th Senior National Badminton"
+      ],
+      "date_added": "2026-12-26"
+    },
+    {
+      "title": "Centre Approves Six-Laning of 226.30 km Stretch on National Highway-65",
+      "summary": "The Centre approved the expansion of a 226.30-km stretch of National Highway-65 into a six-lane, access-controlled highway. The project involves a total capital cost of ₹10,287.08 crore, as highlighted by Irrigation Minister Uttam Kumar Reddy.",
+      "date": "December 26, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece",
+      "importance": 4,
+      "keywords": [
+        "Highway: National Highway-65",
+        "Cost: ₹ 10,287.08 crore",
+        "Person: Uttam Kumar Reddy"
+      ],
+      "date_added": "2026-12-26"
+    },
+    {
+      "title": "EESL and APEPDCL Explore Battery Energy Storage Projects in Andhra Pradesh",
+      "summary": "Energy Efficiency Services Limited and APEPDCL are exploring two battery-energy storage projects in Andhra Pradesh with a combined capacity of 4 MW/16 MWh. The projects aim to improve distribution network efficiency, support peak demand, and replace temporary diesel power generation.",
+      "date": "December 26, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
+      "importance": 4,
+      "keywords": [
+        "Organisation: Energy Efficiency Services Limited",
+        "State: Andhra Pradesh",
+        "Capacity: 4 MW/16 MWh"
+      ],
+      "date_added": "2026-12-26"
+    },
+    {
+      "title": "Manusmriti Dahan Divas Commemorates Dr. Ambedkar’s 1927 Mahad Satyagraha",
+      "summary": "Manusmriti Dahan Divas marks Dr. B.R. Ambedkar’s 1927 act of defiance during the Mahad Satyagraha, where he publicly burned the Manusmriti to challenge caste-based oppression and gender discrimination.",
+      "date": "December 26, 2026",
+      "category": "national",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/dss-burns-copies-of-manusmriti-to-mark-99th-anniversary-of-manusmriti-dahan-divas/article71856415.ece",
+      "importance": 4,
+      "keywords": [
+        "Person: Dr. B.R. Ambedkar",
+        "Event: Mahad Satyagraha"
+      ],
+      "date_added": "2026-12-26"
+    },
+    {
+      "title": "Japan Approves Record $82.8 Billion Defense Budget for Coming Year",
+      "summary": "Japan’s Cabinet has approved a record defense budget of over $82.8 billion for the coming year. The funding focuses on ramping up national defense through drones and stealth capabilities.",
+      "date": "December 25, 2026",
+      "category": "international",
+      "source": "hindu",
+      "url": "https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece",
+      "importance": 4,
+      "keywords": [
+        "Country: Japan",
+        "Topic: Defense Budget"
+      ],
+      "date_added": "2026-12-26"
     }
   ]
 }
